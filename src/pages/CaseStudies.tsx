@@ -6,6 +6,20 @@ import { Badge } from "@/components/ui/badge";
 const CaseStudies = () => {
   const projects = [
     {
+      title: "Design through the decades",
+      description: "Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.",
+      tags: ["UX Research", "UI Design", "Design History"],
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
+      year: "2025",
+    },
+    {
+      title: "LaserCraft from flat to form",
+      description: "Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design with physical fabrication.",
+      tags: ["Product Design", "Innovation", "Fabrication"],
+      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop",
+      year: "2025",
+    },
+    {
       title: "ShambaTech",
       description: "How might we utilize IoT and cloud services to instill confidence in farmers when monitoring their crops?",
       tags: ["IoT", "UX Research", "Product Design"],
