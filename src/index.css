@@ -145,6 +145,89 @@ All colors MUST be HSL.
     background-position: 0 0, 0 0, 0 0, 0 0, 0 0;
   }
 
+  /* African-inspired tribal border pattern */
+  .tribal-border {
+    position: relative;
+    padding: 1.5rem 0;
+  }
+
+  .tribal-border::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 24px;
+    background-color: hsl(var(--secondary));
+    background-image: 
+      /* Triangles pointing down */
+      linear-gradient(135deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      linear-gradient(225deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      /* Circles/dots */
+      radial-gradient(circle at 50% 50%, hsl(var(--accent)) 25%, transparent 25%),
+      /* Triangles pointing up */
+      linear-gradient(45deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%),
+      linear-gradient(-45deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%);
+    background-size: 40px 24px, 40px 24px, 40px 24px, 40px 24px, 40px 24px;
+    background-position: 0 0, 0 0, 20px 0, 60px 0, 60px 0;
+  }
+
+  .tribal-border-bottom {
+    position: relative;
+  }
+
+  .tribal-border-bottom::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 24px;
+    background-color: hsl(var(--secondary));
+    background-image: 
+      /* Triangles pointing up */
+      linear-gradient(45deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      linear-gradient(-45deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      /* Circles/dots */
+      radial-gradient(circle at 50% 50%, hsl(var(--accent)) 25%, transparent 25%),
+      /* Triangles pointing down */
+      linear-gradient(135deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%),
+      linear-gradient(225deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%);
+    background-size: 40px 24px, 40px 24px, 40px 24px, 40px 24px, 40px 24px;
+    background-position: 0 0, 0 0, 20px 0, 60px 0, 60px 0;
+  }
+
+  .section-separator {
+    height: 24px;
+    background-color: hsl(var(--secondary));
+    background-image: 
+      /* Triangles pointing down */
+      linear-gradient(135deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      linear-gradient(225deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      /* Circles/dots */
+      radial-gradient(circle at 50% 50%, hsl(var(--accent)) 25%, transparent 25%),
+      /* Triangles pointing up */
+      linear-gradient(45deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%),
+      linear-gradient(-45deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%);
+    background-size: 40px 24px, 40px 24px, 40px 24px, 40px 24px, 40px 24px;
+    background-position: 0 0, 0 0, 20px 0, 60px 0, 60px 0;
+  }
+
+  .tribal-pattern {
+    background-color: hsl(var(--secondary));
+    background-image: 
+      /* Triangles pointing up */
+      linear-gradient(45deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      linear-gradient(-45deg, transparent 30%, hsl(var(--primary)) 30%, hsl(var(--primary)) 40%, transparent 40%),
+      /* Circles/dots */
+      radial-gradient(circle at 50% 50%, hsl(var(--accent)) 25%, transparent 25%),
+      /* Triangles pointing down */
+      linear-gradient(135deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%),
+      linear-gradient(225deg, transparent 30%, hsl(12 75% 45%) 30%, hsl(12 75% 45%) 40%, transparent 40%);
+    background-size: 40px 24px, 40px 24px, 40px 24px, 40px 24px, 40px 24px;
+    background-position: 0 0, 0 0, 20px 0, 60px 0, 60px 0;
+  }
+
   .pattern-border {
     position: relative;
   }

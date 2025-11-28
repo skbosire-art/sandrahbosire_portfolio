@@ -30,7 +30,7 @@ const Navigation = () => {
         ? "bg-background shadow-lg" 
         : "bg-background/80 backdrop-blur-md"
     )}>
-      <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-accent via-secondary to-primary"></div>
+      <div className="absolute bottom-0 left-0 right-0 h-6 bg-secondary tribal-pattern"></div>
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2">
