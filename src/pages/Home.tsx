@@ -5,6 +5,8 @@ import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import portfolioImage from "@/assets/portfolio.jpg";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
 const Home = () => {
   return (
@@ -72,108 +74,108 @@ const Home = () => {
 
           <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {/* Project 1 */}
-            <div className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:shadow-2xl transition-all duration-500 animate-in">
-              <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
+            <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer">
+              <div className="aspect-video overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
                   alt="Design through the decades"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-smooth hover:scale-105"
                 />
               </div>
-              <div className="p-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
-                    UX Research
-                  </span>
-                  <span className="px-3 py-1 bg-secondary/10 text-secondary text-xs font-semibold rounded-full">
-                    UI Design
-                  </span>
+              <CardHeader>
+                <div className="flex items-center justify-between mb-2">
+                  <CardTitle className="text-2xl">Design through the decades</CardTitle>
+                  <span className="text-sm text-muted-foreground">2025</span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">Design through the decades</h3>
-                <p className="text-muted-foreground mb-4">
+                <CardDescription className="text-base">
                   Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.
-                </p>
-                <div className="text-sm text-muted-foreground">2025</div>
-              </div>
-            </div>
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="flex flex-wrap gap-2">
+                  <Badge variant="secondary">UX Research</Badge>
+                  <Badge variant="secondary">UI Design</Badge>
+                </div>
+              </CardContent>
+            </Card>
 
             {/* Project 2 */}
-            <div className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:shadow-2xl transition-all duration-500 animate-in" style={{ animationDelay: "0.1s" }}>
-              <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
+            <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.1s" }}>
+              <div className="aspect-video overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
                   alt="LaserCraft from flat to form"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-smooth hover:scale-105"
                 />
               </div>
-              <div className="p-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="px-3 py-1 bg-accent/10 text-accent text-xs font-semibold rounded-full">
-                    Product Design
-                  </span>
-                  <span className="px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
-                    Innovation
-                  </span>
+              <CardHeader>
+                <div className="flex items-center justify-between mb-2">
+                  <CardTitle className="text-2xl">LaserCraft from flat to form</CardTitle>
+                  <span className="text-sm text-muted-foreground">2025</span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">LaserCraft from flat to form</h3>
-                <p className="text-muted-foreground mb-4">
+                <CardDescription className="text-base">
                   Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design with physical fabrication.
-                </p>
-                <div className="text-sm text-muted-foreground">2025</div>
-              </div>
-            </div>
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="flex flex-wrap gap-2">
+                  <Badge variant="secondary">Product Design</Badge>
+                  <Badge variant="secondary">Innovation</Badge>
+                </div>
+              </CardContent>
+            </Card>
 
             {/* Project 3 */}
-            <div className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:shadow-2xl transition-all duration-500 animate-in" style={{ animationDelay: "0.2s" }}>
-              <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
+            <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.2s" }}>
+              <div className="aspect-video overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
                   alt="ShambaTech"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-smooth hover:scale-105"
                 />
               </div>
-              <div className="p-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="px-3 py-1 bg-secondary/10 text-secondary text-xs font-semibold rounded-full">
-                    AgriTech
-                  </span>
-                  <span className="px-3 py-1 bg-accent/10 text-accent text-xs font-semibold rounded-full">
-                    Mobile App
-                  </span>
+              <CardHeader>
+                <div className="flex items-center justify-between mb-2">
+                  <CardTitle className="text-2xl">ShambaTech</CardTitle>
+                  <span className="text-sm text-muted-foreground">2023</span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">ShambaTech</h3>
-                <p className="text-muted-foreground mb-4">
+                <CardDescription className="text-base">
                   Empowering farmers with technology-driven solutions for sustainable agriculture, connecting farming communities with modern tools and resources.
-                </p>
-                <div className="text-sm text-muted-foreground">2023</div>
-              </div>
-            </div>
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="flex flex-wrap gap-2">
+                  <Badge variant="secondary">AgriTech</Badge>
+                  <Badge variant="secondary">Mobile App</Badge>
+                </div>
+              </CardContent>
+            </Card>
 
             {/* Project 4 */}
-            <div className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:shadow-2xl transition-all duration-500 animate-in" style={{ animationDelay: "0.3s" }}>
-              <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
+            <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.3s" }}>
+              <div className="aspect-video overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop"
                   alt="DeJure"
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-smooth hover:scale-105"
                 />
               </div>
-              <div className="p-6">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
-                    LegalTech
-                  </span>
-                  <span className="px-3 py-1 bg-secondary/10 text-secondary text-xs font-semibold rounded-full">
-                    Web Platform
-                  </span>
+              <CardHeader>
+                <div className="flex items-center justify-between mb-2">
+                  <CardTitle className="text-2xl">DeJure</CardTitle>
+                  <span className="text-sm text-muted-foreground">2022</span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">DeJure</h3>
-                <p className="text-muted-foreground mb-4">
+                <CardDescription className="text-base">
                   Democratizing access to legal information and services, making legal processes more accessible and understandable for everyday users.
-                </p>
-                <div className="text-sm text-muted-foreground">2022</div>
-              </div>
-            </div>
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="flex flex-wrap gap-2">
+                  <Badge variant="secondary">LegalTech</Badge>
+                  <Badge variant="secondary">Web Platform</Badge>
+                </div>
+              </CardContent>
+            </Card>
           </div>
 
           <div className="text-center mt-12">
