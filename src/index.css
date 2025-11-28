@@ -145,100 +145,19 @@ All colors MUST be HSL.
     background-position: 0 0, 0 0, 0 0, 0 0, 0 0;
   }
 
-  /* African-inspired tribal wave pattern */
-  .tribal-border {
-    position: relative;
-    padding: 2rem 0;
-  }
-
-  .tribal-border::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 32px;
-    background: 
-      /* Front wave layer */
-      radial-gradient(ellipse 60px 32px at 50% 0%, hsl(var(--primary)) 50%, transparent 50%),
-      /* Back wave layer */
-      radial-gradient(ellipse 60px 28px at 50% 0%, hsl(var(--secondary)) 50%, transparent 50%),
-      /* Triangle accents */
-      linear-gradient(135deg, transparent 45%, hsl(var(--accent)) 45%, hsl(var(--accent)) 55%, transparent 55%);
-    background-color: hsl(var(--muted));
-    background-size: 120px 32px, 120px 28px, 30px 32px;
-    background-position: 0 0, 60px 0, 45px 0;
-    background-repeat: repeat-x;
-    transition: transform 0.3s ease;
-  }
-
-  .tribal-border:hover::before {
-    transform: translateY(-2px);
-  }
-
-  .tribal-border-bottom {
-    position: relative;
-  }
-
-  .tribal-border-bottom::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 32px;
-    background: 
-      /* Front wave layer - inverted */
-      radial-gradient(ellipse 60px 32px at 50% 100%, hsl(var(--primary)) 50%, transparent 50%),
-      /* Back wave layer - inverted */
-      radial-gradient(ellipse 60px 28px at 50% 100%, hsl(var(--secondary)) 50%, transparent 50%),
-      /* Triangle accents */
-      linear-gradient(-135deg, transparent 45%, hsl(var(--accent)) 45%, hsl(var(--accent)) 55%, transparent 55%);
-    background-color: hsl(var(--muted));
-    background-size: 120px 32px, 120px 28px, 30px 32px;
-    background-position: 0 0, 60px 0, 45px 0;
-    background-repeat: repeat-x;
-    transition: transform 0.3s ease;
-  }
-
   .section-separator {
-    height: 32px;
-    background: 
-      /* Front wave layer */
-      radial-gradient(ellipse 60px 32px at 50% 0%, hsl(var(--primary)) 50%, transparent 50%),
-      /* Back wave layer */
-      radial-gradient(ellipse 60px 28px at 50% 0%, hsl(var(--secondary)) 50%, transparent 50%),
-      /* Triangle accents */
-      linear-gradient(135deg, transparent 45%, hsl(var(--accent)) 45%, hsl(var(--accent)) 55%, transparent 55%);
-    background-color: hsl(var(--muted));
-    background-size: 120px 32px, 120px 28px, 30px 32px;
-    background-position: 0 0, 60px 0, 45px 0;
-    background-repeat: repeat-x;
-    animation: wave-slide 20s linear infinite;
-  }
-
-  @keyframes wave-slide {
-    0% {
-      background-position: 0 0, 60px 0, 45px 0;
-    }
-    100% {
-      background-position: 120px 0, 180px 0, 165px 0;
-    }
-  }
-
-  .tribal-pattern {
-    background: 
-      /* Front wave layer - inverted for header */
-      radial-gradient(ellipse 60px 32px at 50% 100%, hsl(var(--primary)) 50%, transparent 50%),
-      /* Back wave layer - inverted */
-      radial-gradient(ellipse 60px 28px at 50% 100%, hsl(var(--secondary)) 50%, transparent 50%),
-      /* Triangle accents */
-      linear-gradient(-135deg, transparent 45%, hsl(var(--accent)) 45%, hsl(var(--accent)) 55%, transparent 55%);
-    background-color: hsl(var(--muted));
-    background-size: 120px 32px, 120px 28px, 30px 32px;
-    background-position: 0 0, 60px 0, 45px 0;
-    background-repeat: repeat-x;
-    transition: all 0.3s ease;
+    height: 4px;
+    background: linear-gradient(90deg, 
+      hsl(var(--primary)) 0%, 
+      hsl(var(--primary)) 25%, 
+      hsl(var(--accent)) 25%, 
+      hsl(var(--accent)) 50%, 
+      hsl(var(--secondary)) 50%, 
+      hsl(var(--secondary)) 75%,
+      hsl(var(--primary)) 75%,
+      hsl(var(--primary)) 100%
+    );
+    margin: 0 auto;
   }
 
   .pattern-border {
