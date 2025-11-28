@@ -2,22 +2,25 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { Link } from "react-router-dom";
 
 const CaseStudies = () => {
   const projects = [
     {
       title: "Design through the decades",
       description: "Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.",
-      tags: ["UX Research", "UI Design", "Design History"],
+      tags: ["UX Research", "UI Design", "Print", "Design History"],
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
       year: "2025",
+      link: "/case-studies/design-through-decades",
     },
     {
       title: "LaserCraft from flat to form",
       description: "Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design with physical fabrication.",
-      tags: ["Product Design", "Innovation", "Fabrication"],
+      tags: ["Product Design", "Innovation", "Print", "Fabrication"],
       image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop",
       year: "2025",
+      link: "/case-studies/lasercraft",
     },
     {
       title: "ShambaTech",
@@ -25,6 +28,7 @@ const CaseStudies = () => {
       tags: ["IoT", "UX Research", "Product Design"],
       image: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=400&fit=crop",
       year: "2023",
+      link: "/case-studies/shambatech",
     },
     {
       title: "De Jure Website",
@@ -32,6 +36,7 @@ const CaseStudies = () => {
       tags: ["Web Design", "Information Architecture", "Stakeholder Research"],
       image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop",
       year: "2023",
+      link: "/case-studies/de-jure",
     },
     {
       title: "E-Masomo",
@@ -39,6 +44,7 @@ const CaseStudies = () => {
       tags: ["EdTech", "User Research", "Interactive Design"],
       image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&h=400&fit=crop",
       year: "2022",
+      link: "/case-studies/e-masomo",
     },
     {
       title: "Automated Water Pumping System",
@@ -46,6 +52,7 @@ const CaseStudies = () => {
       tags: ["IoT", "System Design", "Sustainability"],
       image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop",
       year: "2022",
+      link: "/case-studies/water-pumping",
     },
   ];
 
@@ -65,37 +72,38 @@ const CaseStudies = () => {
 
           <div className="grid md:grid-cols-2 gap-8">
             {projects.map((project, index) => (
-              <Card 
-                key={index}
-                className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="aspect-video overflow-hidden">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover transition-smooth hover:scale-105"
-                  />
-                </div>
-                <CardHeader>
-                  <div className="flex items-center justify-between mb-2">
-                    <CardTitle className="text-2xl">{project.title}</CardTitle>
-                    <span className="text-sm text-muted-foreground">{project.year}</span>
+              <Link to={project.link} key={index}>
+                <Card 
+                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer"
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className="aspect-video overflow-hidden">
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-smooth hover:scale-105"
+                    />
                   </div>
-                  <CardDescription className="text-base">
-                    {project.description}
-                  </CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="flex flex-wrap gap-2">
-                    {project.tags.map((tag) => (
-                      <Badge key={tag} variant="secondary">
-                        {tag}
-                      </Badge>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
+                  <CardHeader>
+                    <div className="flex items-center justify-between mb-2">
+                      <CardTitle className="text-2xl">{project.title}</CardTitle>
+                      <span className="text-sm text-muted-foreground">{project.year}</span>
+                    </div>
+                    <CardDescription className="text-base">
+                      {project.description}
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="flex flex-wrap gap-2">
+                      {project.tags.map((tag) => (
+                        <Badge key={tag} variant="secondary">
+                          {tag}
+                        </Badge>
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+              </Link>
             ))}
           </div>
         </div>
