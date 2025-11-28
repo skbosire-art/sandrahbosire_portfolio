@@ -169,4 +169,22 @@ All colors MUST be HSL.
       hsl(var(--primary)) 100%
     );
   }
+
+  .section-separator {
+    height: 4px;
+    background: linear-gradient(90deg, 
+      hsl(var(--primary)) 0%, 
+      hsl(var(--primary)) 20%, 
+      hsl(var(--accent)) 20%, 
+      hsl(var(--accent)) 40%, 
+      hsl(var(--secondary)) 40%, 
+      hsl(var(--secondary)) 60%,
+      hsl(12 75% 45%) 60%,
+      hsl(12 75% 45%) 80%,
+      hsl(var(--primary)) 80%,
+      hsl(var(--primary)) 100%
+    );
+    margin: 0 auto;
+    max-width: 1200px;
+  }
 }

@@ -57,6 +57,9 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Section Separator */}
+      <div className="section-separator"></div>
+
       {/* Projects Section */}
       <section className="py-20 px-6">
         <div className="container mx-auto">
@@ -73,7 +76,7 @@ const Home = () => {
               <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
                 <img
                   src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
-                  alt="E-commerce Platform Redesign"
+                  alt="Design through the decades"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
@@ -86,11 +89,11 @@ const Home = () => {
                     UI Design
                   </span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">E-commerce Platform Redesign</h3>
+                <h3 className="text-2xl font-bold mb-2">Design through the decades</h3>
                 <p className="text-muted-foreground mb-4">
-                  Redesigned the shopping experience for a leading retail brand, increasing conversion rates by 45% through user research and iterative testing.
+                  Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.
                 </p>
-                <div className="text-sm text-muted-foreground">2023</div>
+                <div className="text-sm text-muted-foreground">2025</div>
               </div>
             </div>
 
@@ -99,24 +102,24 @@ const Home = () => {
               <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
                 <img
                   src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
-                  alt="Healthcare Mobile App"
+                  alt="LaserCraft from flat to form"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
               <div className="p-6">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="px-3 py-1 bg-accent/10 text-accent text-xs font-semibold rounded-full">
-                    Mobile Design
+                    Product Design
                   </span>
                   <span className="px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
-                    Accessibility
+                    Innovation
                   </span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">Healthcare Mobile App</h3>
+                <h3 className="text-2xl font-bold mb-2">LaserCraft from flat to form</h3>
                 <p className="text-muted-foreground mb-4">
-                  Created a patient-centered mobile health application that improved patient engagement by 60% through accessible design and intuitive workflows.
+                  Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design with physical fabrication.
                 </p>
-                <div className="text-sm text-muted-foreground">2023</div>
+                <div className="text-sm text-muted-foreground">2025</div>
               </div>
             </div>
 
@@ -125,24 +128,24 @@ const Home = () => {
               <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
                 <img
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
-                  alt="Financial Dashboard"
+                  alt="ShambaTech"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
               <div className="p-6">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="px-3 py-1 bg-secondary/10 text-secondary text-xs font-semibold rounded-full">
-                    Data Visualization
+                    AgriTech
                   </span>
                   <span className="px-3 py-1 bg-accent/10 text-accent text-xs font-semibold rounded-full">
-                    Dashboard
+                    Mobile App
                   </span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">Financial Dashboard</h3>
+                <h3 className="text-2xl font-bold mb-2">ShambaTech</h3>
                 <p className="text-muted-foreground mb-4">
-                  Designed an intuitive interface for complex financial data, reducing user task completion time by 35% through strategic information architecture.
+                  Empowering farmers with technology-driven solutions for sustainable agriculture, connecting farming communities with modern tools and resources.
                 </p>
-                <div className="text-sm text-muted-foreground">2022</div>
+                <div className="text-sm text-muted-foreground">2023</div>
               </div>
             </div>
 
@@ -151,22 +154,22 @@ const Home = () => {
               <div className="aspect-[4/3] overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
                 <img
                   src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop"
-                  alt="Educational Platform"
+                  alt="DeJure"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
               <div className="p-6">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
-                    User Research
+                    LegalTech
                   </span>
                   <span className="px-3 py-1 bg-secondary/10 text-secondary text-xs font-semibold rounded-full">
-                    Design System
+                    Web Platform
                   </span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">Educational Platform</h3>
+                <h3 className="text-2xl font-bold mb-2">DeJure</h3>
                 <p className="text-muted-foreground mb-4">
-                  Built an engaging learning experience for students that increased course completion rates by 50% through research-driven interaction design.
+                  Democratizing access to legal information and services, making legal processes more accessible and understandable for everyday users.
                 </p>
                 <div className="text-sm text-muted-foreground">2022</div>
               </div>
@@ -180,6 +183,9 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* Section Separator */}
+      <div className="section-separator"></div>
 
       {/* Contact Form Section */}
       <section className="py-20 px-6 bg-muted/30">
