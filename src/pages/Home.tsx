@@ -12,40 +12,45 @@ const Home = () => {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 px-6 overflow-hidden">
-        <div className="absolute inset-0 african-pattern-subtle"></div>
-        <div className="container mx-auto relative z-10">
+      <section className="pt-32 pb-20 px-6">
+        <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6 animate-in">
-              <div className="inline-block px-4 py-2 bg-primary/10 rounded-full mb-4">
-                <span className="text-sm font-semibold text-primary">5+ Years Experience</span>
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-2">
+                <span className="text-primary text-lg">✦</span>
+                <span className="text-sm font-medium text-accent">UX Designer & Researcher</span>
               </div>
-              <h1 className="text-foreground">
-                Crafting intentional research and design that matters
+              <h1 className="text-foreground leading-tight">
+                Crafting Intentional <span className="text-primary">Research & Design</span> That Matters
               </h1>
-              <p className="text-xl text-muted-foreground max-w-lg">
+              <p className="text-lg text-muted-foreground max-w-lg">
                 Sandrah Bosire is a fitness enthusiast passionate about the intersection of research, 
                 technology, and creativity. She transforms ideas into inclusive, data-driven solutions 
                 that make a real impact, driving social change while helping organizations achieve 
                 their business goals.
               </p>
-              <div className="flex gap-4">
+              <div className="flex gap-4 pt-4">
                 <Button 
                   size="lg"
+                  className="bg-primary hover:bg-primary/90 text-foreground font-semibold"
                   onClick={() => window.open('/Kwamboka_Bosire_Resume.pdf', '_blank')}
                 >
-                  Download Resume <Download className="ml-2 w-4 h-4" />
+                  Download Resume <Download className="ml-2 w-5 h-5" />
                 </Button>
               </div>
             </div>
             
             <div className="relative animate-in" style={{ animationDelay: "0.2s" }}>
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 overflow-hidden">
+              <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-muted">
                 <img
                   src={portfolioImage}
-                  alt="Kwamboka Bosire - UX Designer & Researcher"
+                  alt="Sandrah Bosire - UX Designer & Researcher"
                   className="w-full h-full object-cover"
                 />
+              </div>
+              <div className="absolute bottom-8 -left-4 bg-background border-4 border-primary rounded-2xl p-6 shadow-xl">
+                <div className="text-4xl font-bold text-primary mb-1">5+</div>
+                <div className="text-sm text-muted-foreground">Years of Experience</div>
               </div>
             </div>
           </div>
@@ -53,9 +58,8 @@ const Home = () => {
       </section>
 
       {/* Projects Section */}
-      <section className="relative py-20 px-6 overflow-hidden pattern-border">
-        <div className="absolute inset-0 african-pattern-subtle"></div>
-        <div className="container mx-auto relative z-10">
+      <section className="py-20 px-6">
+        <div className="container mx-auto">
           <div className="text-center mb-16 animate-in">
             <h2 className="mb-4">Featured Projects</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -178,17 +182,53 @@ const Home = () => {
       </section>
 
       {/* Contact Form Section */}
-      <section className="relative py-20 px-6 bg-secondary overflow-hidden">
-        <div className="absolute inset-0 african-pattern opacity-10"></div>
-        <div className="container mx-auto max-w-2xl relative z-10">
-          <div className="text-center mb-12">
-            <h2 className="mb-4">Let's Work Together</h2>
-            <p className="text-lg text-muted-foreground">
-              Have a project in mind? Let's discuss how we can collaborate.
-            </p>
-          </div>
-          <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
-            <ContactForm />
+      <section className="py-20 px-6 bg-muted/30">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-start">
+            <div className="space-y-8">
+              <div>
+                <h2 className="mb-4">Let's Work Together</h2>
+                <p className="text-lg text-muted-foreground">
+                  Have a project in mind? I'd love to hear about it. Send me a message and let's create something amazing together.
+                </p>
+              </div>
+              
+              <div className="space-y-6">
+                <div className="flex gap-4 items-start">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                    <span className="text-lg font-bold text-primary">01</span>
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-semibold mb-1">Discovery Call</h3>
+                    <p className="text-muted-foreground">Let's discuss your project goals</p>
+                  </div>
+                </div>
+                
+                <div className="flex gap-4 items-start">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center">
+                    <span className="text-lg font-bold text-secondary">02</span>
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-semibold mb-1">Research & Strategy</h3>
+                    <p className="text-muted-foreground">Deep dive into user needs</p>
+                  </div>
+                </div>
+                
+                <div className="flex gap-4 items-start">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center">
+                    <span className="text-lg font-bold text-accent">03</span>
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-semibold mb-1">Design & Deliver</h3>
+                    <p className="text-muted-foreground">Bring your vision to life</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
+              <ContactForm />
+            </div>
           </div>
         </div>
       </section>
