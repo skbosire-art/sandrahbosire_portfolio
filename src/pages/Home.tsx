@@ -22,9 +22,10 @@ const Home = () => {
                 Crafting intentional research and design that matters
               </h1>
               <p className="text-xl text-muted-foreground max-w-lg">
-                I am a fitness enthusiast passionate about the intersection of research, technology, 
-                and creativity. She transforms ideas into inclusive, data-driven solutions that make 
-                a real impact, driving social change while helping organizations achieve their business goals.
+                Sandrah Bosire is a fitness enthusiast passionate about the intersection of research, 
+                technology, and creativity. She transforms ideas into inclusive, data-driven solutions 
+                that make a real impact, driving social change while helping organizations achieve 
+                their business goals.
               </p>
               <div className="flex gap-4">
                 <Button 
