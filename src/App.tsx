@@ -8,6 +8,12 @@ import About from "./pages/About";
 import CaseStudies from "./pages/CaseStudies";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import DesignThroughDecades from "./pages/case-studies/DesignThroughDecades";
+import LaserCraft from "./pages/case-studies/LaserCraft";
+import ShambaTech from "./pages/case-studies/ShambaTech";
+import DeJure from "./pages/case-studies/DeJure";
+import EMasomo from "./pages/case-studies/EMasomo";
+import WaterPumping from "./pages/case-studies/WaterPumping";
 
 const queryClient = new QueryClient();
 
@@ -21,6 +27,12 @@ const App = () => (
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/case-studies" element={<CaseStudies />} />
+          <Route path="/case-studies/design-through-decades" element={<DesignThroughDecades />} />
+          <Route path="/case-studies/lasercraft" element={<LaserCraft />} />
+          <Route path="/case-studies/shambatech" element={<ShambaTech />} />
+          <Route path="/case-studies/de-jure" element={<DeJure />} />
+          <Route path="/case-studies/e-masomo" element={<EMasomo />} />
+          <Route path="/case-studies/water-pumping" element={<WaterPumping />} />
           <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
