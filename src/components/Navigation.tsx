@@ -16,14 +16,11 @@ const Navigation = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md pattern-border">
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-3">
-            <div className="text-2xl font-bold">
-              <span className="text-primary">S</span>
-              <span className="text-secondary">B</span>
-            </div>
-            <div className="flex flex-col leading-none">
-              <span className="text-xs font-medium text-muted-foreground">Sandrah</span>
-              <span className="text-xs font-medium text-muted-foreground">Bosire</span>
+          <Link to="/" className="flex items-center gap-2">
+            <div className="text-3xl font-black tracking-tight">
+              <span className="text-foreground">S</span>
+              <span className="text-primary">B</span>
+              <span className="text-primary text-4xl leading-none">•</span>
             </div>
           </Link>
           

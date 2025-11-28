@@ -135,40 +135,38 @@ All colors MUST be HSL.
   }
 
   .african-pattern {
-    background-image: 
-      radial-gradient(circle at 25% 25%, hsl(var(--accent)) 0%, hsl(var(--accent)) 22%, transparent 22%),
-      radial-gradient(circle at 75% 25%, hsl(12 75% 45%) 0%, hsl(12 75% 45%) 22%, transparent 22%),
-      radial-gradient(circle at 25% 75%, hsl(12 75% 45%) 0%, hsl(12 75% 45%) 22%, transparent 22%),
-      radial-gradient(circle at 75% 75%, hsl(var(--accent)) 0%, hsl(var(--accent)) 22%, transparent 22%);
-    background-color: hsl(var(--primary));
-    background-size: 100px 100px;
-    background-position: 0 0, 0 0, 0 0, 0 0;
-  }
-
-  .african-pattern-subtle {
-    background-image: 
-      radial-gradient(circle at 25% 25%, hsl(var(--primary) / 0.15) 0%, hsl(var(--primary) / 0.15) 22%, transparent 22%),
-      radial-gradient(circle at 75% 25%, hsl(var(--accent) / 0.1) 0%, hsl(var(--accent) / 0.1) 22%, transparent 22%),
-      radial-gradient(circle at 25% 75%, hsl(var(--accent) / 0.1) 0%, hsl(var(--accent) / 0.1) 22%, transparent 22%),
-      radial-gradient(circle at 75% 75%, hsl(var(--primary) / 0.15) 0%, hsl(var(--primary) / 0.15) 22%, transparent 22%);
-    background-size: 100px 100px;
+    background: 
+      radial-gradient(circle at 20% 20%, hsl(var(--primary)) 0%, hsl(var(--primary)) 18%, transparent 18%),
+      radial-gradient(circle at 80% 20%, hsl(var(--accent)) 0%, hsl(var(--accent)) 18%, transparent 18%),
+      radial-gradient(circle at 20% 80%, hsl(var(--secondary)) 0%, hsl(var(--secondary)) 18%, transparent 18%),
+      radial-gradient(circle at 80% 80%, hsl(var(--primary)) 0%, hsl(var(--primary)) 18%, transparent 18%),
+      conic-gradient(from 45deg at 50% 50%, hsl(12 75% 45%) 0deg 90deg, transparent 90deg 180deg, hsl(var(--accent)) 180deg 270deg, transparent 270deg 360deg);
+    background-size: 80px 80px, 80px 80px, 80px 80px, 80px 80px, 160px 160px;
+    background-position: 0 0, 0 0, 0 0, 0 0, 0 0;
   }
 
   .pattern-border {
     position: relative;
   }
 
-  .pattern-border::before {
+  .pattern-border::after {
     content: '';
     position: absolute;
-    top: 0;
+    bottom: 0;
     left: 0;
     right: 0;
-    height: 6px;
-    background-image: 
-      radial-gradient(circle at 25% 50%, hsl(var(--accent)) 0%, hsl(var(--accent)) 35%, transparent 35%),
-      radial-gradient(circle at 75% 50%, hsl(var(--primary)) 0%, hsl(var(--primary)) 35%, transparent 35%);
-    background-color: hsl(var(--secondary));
-    background-size: 50px 50px;
+    height: 4px;
+    background: linear-gradient(90deg, 
+      hsl(var(--primary)) 0%, 
+      hsl(var(--primary)) 20%, 
+      hsl(var(--accent)) 20%, 
+      hsl(var(--accent)) 40%, 
+      hsl(var(--secondary)) 40%, 
+      hsl(var(--secondary)) 60%,
+      hsl(12 75% 45%) 60%,
+      hsl(12 75% 45%) 80%,
+      hsl(var(--primary)) 80%,
+      hsl(var(--primary)) 100%
+    );
   }
 }

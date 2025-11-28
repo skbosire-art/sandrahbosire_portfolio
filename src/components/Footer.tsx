@@ -9,8 +9,8 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="relative bg-secondary py-12 mt-24 overflow-hidden">
-      <div className="absolute inset-0 african-pattern opacity-20"></div>
+    <footer className="relative bg-secondary py-12 mt-24 overflow-hidden pattern-border">
+      <div className="absolute inset-0 african-pattern opacity-15"></div>
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col items-center gap-6">
           <div className="flex gap-6">
