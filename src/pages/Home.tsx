@@ -1,9 +1,9 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
-import { ArrowRight } from "lucide-react";
+import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
+import portfolioImage from "@/assets/portfolio.jpg";
 
 const Home = () => {
   return (
@@ -15,21 +15,23 @@ const Home = () => {
         <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6 animate-in">
+              <div className="inline-block px-4 py-2 bg-primary/10 rounded-full mb-4">
+                <span className="text-sm font-semibold text-primary">5+ Years Experience</span>
+              </div>
               <h1 className="text-foreground">
-                UX Designer & Researcher
+                Crafting intentional research and design that matters
               </h1>
               <p className="text-xl text-muted-foreground max-w-lg">
-                Creating meaningful digital experiences through user-centered design and research. 
-                Passionate about solving complex problems with simple, elegant solutions.
+                I am a fitness enthusiast passionate about the intersection of research, technology, 
+                and creativity. She transforms ideas into inclusive, data-driven solutions that make 
+                a real impact, driving social change while helping organizations achieve their business goals.
               </p>
               <div className="flex gap-4">
-                <Button asChild size="lg">
-                  <Link to="/case-studies">
-                    View My Work <ArrowRight className="ml-2 w-4 h-4" />
-                  </Link>
-                </Button>
-                <Button asChild variant="outline" size="lg">
-                  <Link to="/about">About Me</Link>
+                <Button 
+                  size="lg"
+                  onClick={() => window.open('/Kwamboka_Bosire_Resume.pdf', '_blank')}
+                >
+                  Download Resume <Download className="ml-2 w-4 h-4" />
                 </Button>
               </div>
             </div>
@@ -37,8 +39,8 @@ const Home = () => {
             <div className="relative animate-in" style={{ animationDelay: "0.2s" }}>
               <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=600&fit=crop"
-                  alt="UX Designer"
+                  src={portfolioImage}
+                  alt="Kwamboka Bosire - UX Designer & Researcher"
                   className="w-full h-full object-cover"
                 />
               </div>
