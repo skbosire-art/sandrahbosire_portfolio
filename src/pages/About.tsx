@@ -1,5 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import gallery1 from "@/assets/gallery-1.jpeg";
 
 const About = () => {
   return (
@@ -61,8 +62,8 @@ const About = () => {
             <div className="grid md:grid-cols-3 gap-6">
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
                 <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=600&fit=crop"
-                  alt="Gallery image 1"
+                  src={gallery1}
+                  alt="Sandrah Bosire at ASU campus"
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                 />
               </div>
