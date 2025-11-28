@@ -23,7 +23,6 @@ const About = () => {
       <section className="py-12 px-6">
         <div className="container mx-auto max-w-4xl">
           <div className="animate-in" style={{ animationDelay: "0.1s" }}>
-            <h1 className="mb-8">About Me</h1>
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
               <p>
                 Sandrah Bosire is a designer and researcher passionate about the intersection of research, 
@@ -59,7 +58,6 @@ const About = () => {
       <section className="py-16 px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="animate-in" style={{ animationDelay: "0.2s" }}>
-            <h2 className="mb-8 text-center">Gallery</h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
                 <img
@@ -108,12 +106,75 @@ const About = () => {
         </div>
       </section>
 
+      {/* Personal Section */}
+      <section className="py-12 px-6">
+        <div className="container mx-auto max-w-4xl">
+          <div className="animate-in" style={{ animationDelay: "0.3s" }}>
+            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
+              <p>
+                Beyond her professional work, Sandrah is a fitness enthusiast who brings the same discipline 
+                and adaptability from her workouts into her design process. She views every project as a 
+                training cycle—starting with preparation and research, moving through the intensity of design 
+                and iteration, and ending with reflection and refinement. This rhythm helps her maintain a 
+                thoughtful, balanced approach to creativity and problem-solving.
+              </p>
+              <p>
+                Outside of work, Sandrah loves to travel and explore new cultures. She is an avid cook who 
+                enjoys experimenting with dishes, though she admits baking is less forgiving and not her 
+                preferred outlet. Her curiosity about people and places informs her practice and motivates 
+                her to create design that supports real-world needs and meaningful impact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Section Separator */}
+      <div className="section-separator"></div>
+
+      {/* Skills Section */}
+      <section className="py-16 px-6">
+        <div className="container mx-auto max-w-4xl">
+          <div className="text-center mb-12 animate-in" style={{ animationDelay: "0.2s" }}>
+            <p className="text-accent font-semibold mb-2 uppercase tracking-wider text-sm">Skills</p>
+            <h2 className="text-4xl font-bold mb-4">Tools & Expertise</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              I've developed a versatile skill set that allows me to tackle projects end-to-end, 
+              from initial research through final design delivery.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-3 justify-center animate-in" style={{ animationDelay: "0.3s" }}>
+            {[
+              "Figma",
+              "Miro",
+              "Illustrator",
+              "Photoshop",
+              "Lightroom",
+              "InDesign",
+              "Jira",
+              "Notion"
+            ].map((skill, index) => (
+              <span
+                key={index}
+                className="px-6 py-3 bg-muted rounded-full text-foreground font-medium hover:bg-accent hover:text-accent-foreground transition-colors duration-300"
+              >
+                {skill}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Separator */}
+      <div className="section-separator"></div>
+
       {/* Design Philosophy Section */}
       <section className="py-16 px-6 bg-muted/30">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 animate-in" style={{ animationDelay: "0.3s" }}>
-            <p className="text-primary font-semibold mb-2 uppercase tracking-wider text-sm">My Approach</p>
-            <h2 className="text-4xl font-bold">Design Philosophy</h2>
+            <p className="text-accent font-semibold mb-2 uppercase tracking-wider text-sm">My Approach</p>
+            <h2 className="text-4xl font-bold">My Approach</h2>
           </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
@@ -188,69 +249,6 @@ const About = () => {
               every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always 
               striving for progress over perfection.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Section Separator */}
-      <div className="section-separator"></div>
-
-      {/* Skills Section */}
-      <section className="py-16 px-6">
-        <div className="container mx-auto max-w-4xl">
-          <div className="text-center mb-12 animate-in" style={{ animationDelay: "0.2s" }}>
-            <p className="text-primary font-semibold mb-2 uppercase tracking-wider text-sm">Skills</p>
-            <h2 className="text-4xl font-bold mb-4">Tools & Expertise</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              I've developed a versatile skill set that allows me to tackle projects end-to-end, 
-              from initial research through final design delivery.
-            </p>
-          </div>
-
-          <div className="flex flex-wrap gap-3 justify-center animate-in" style={{ animationDelay: "0.3s" }}>
-            {[
-              "Figma",
-              "Miro",
-              "Illustrator",
-              "Photoshop",
-              "Lightroom",
-              "InDesign",
-              "Jira",
-              "Notion"
-            ].map((skill, index) => (
-              <span
-                key={index}
-                className="px-6 py-3 bg-muted rounded-full text-foreground font-medium hover:bg-primary hover:text-primary-foreground transition-colors duration-300"
-              >
-                {skill}
-              </span>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Section Separator */}
-      <div className="section-separator"></div>
-
-      {/* Personal Section */}
-      <section className="py-12 px-6">
-        <div className="container mx-auto max-w-4xl">
-          <div className="animate-in" style={{ animationDelay: "0.3s" }}>
-            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
-              <p>
-                Beyond her professional work, Sandrah is a fitness enthusiast who brings the same discipline 
-                and adaptability from her workouts into her design process. She views every project as a 
-                training cycle—starting with preparation and research, moving through the intensity of design 
-                and iteration, and ending with reflection and refinement. This rhythm helps her maintain a 
-                thoughtful, balanced approach to creativity and problem-solving.
-              </p>
-              <p>
-                Outside of work, Sandrah loves to travel and explore new cultures. She is an avid cook who 
-                enjoys experimenting with dishes, though she admits baking is less forgiving and not her 
-                preferred outlet. Her curiosity about people and places informs her practice and motivates 
-                her to create design that supports real-world needs and meaningful impact.
-              </p>
-            </div>
           </div>
         </div>
       </section>
