@@ -25,7 +25,7 @@ const WaterPumping = () => {
               <Badge variant="secondary">System Design</Badge>
               <Badge variant="secondary">Sustainability</Badge>
             </div>
-            <h1 className="mb-4">Automated Water Pumping System</h1>
+            <h3 className="mb-4">Automated Water Pumping System</h3>
             <p className="text-xl text-muted-foreground">
               How might we use IoT to automate home water pumping system in order to conserve 
               water and electricity?

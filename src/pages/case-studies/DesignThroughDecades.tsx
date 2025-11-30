@@ -28,7 +28,7 @@ const DesignThroughDecades = () => {
               <Badge variant="secondary">Print</Badge>
               <Badge variant="secondary">Editorial Design</Badge>
             </div>
-            <h1 className="mb-6">Design through the decades</h1>
+            <h3 className="mb-6">Design through the decades</h3>
             <p className="text-xl text-muted-foreground">
               Exploring the evolution of design principles and methodologies across different eras, 
               creating a comprehensive visual journey through design history.
