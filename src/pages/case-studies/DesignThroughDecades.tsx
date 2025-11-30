@@ -156,7 +156,7 @@ const DesignThroughDecades = () => {
                 typography, tone, and visual rhythm.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img src={spreadsImage} alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads." className="w-full h-full object-cover" />
+                <img alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads." className="w-full h-full object-cover" src="/lovable-uploads/17d7b859-8078-4734-9ab8-1b235e7789d5.png" />
               </div>
             </section>
 
