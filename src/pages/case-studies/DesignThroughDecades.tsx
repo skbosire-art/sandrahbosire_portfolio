@@ -83,19 +83,8 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
                <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Process overview</h3>
-              <p>
-                This project unfolded through several key stages, starting with extensive research and writing on Mr.
-                Brainwash (Thierry Guetta). I conducted a thorough literature review and gathered reference photographs
-                from his museum in Los Angeles, resulting in a scholarly paper that examined his background, artistic
-                philosophy, and contributions to the field of design history. My aim was to analyze how his work
-                reflects principles of accessibility, remix culture, and postmodern design. After finalizing the article
-                and incorporating feedback from two editors, I transitioned to the visual design phase. I began by
-                creating a typographic logo for "Design Through the Decades," exploring various logo variations that
-                captured the theme of design evolution. Once I finished the logo, I applied it to a series of magazine
-                 cover and back page concepts, utilizing distinct grid systems to assess hierarchy and composition.
-              </p>
-
-              <div className="mb-12 mt-12">
+              
+              <div className="mb-12">
                 <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Roadmap</h4>
                 <div className="relative pl-8">
                   {/* Vertical line */}
@@ -145,6 +134,17 @@ const DesignThroughDecades = () => {
                 </div>
               </div>
 
+              <p>
+                This project unfolded through several key stages, starting with extensive research and writing on Mr.
+                Brainwash (Thierry Guetta). I conducted a thorough literature review and gathered reference photographs
+                from his museum in Los Angeles, resulting in a scholarly paper that examined his background, artistic
+                philosophy, and contributions to the field of design history. My aim was to analyze how his work
+                reflects principles of accessibility, remix culture, and postmodern design. After finalizing the article
+                and incorporating feedback from two editors, I transitioned to the visual design phase. I began by
+                creating a typographic logo for "Design Through the Decades," exploring various logo variations that
+                captured the theme of design evolution. Once I finished the logo, I applied it to a series of magazine
+                 cover and back page concepts, utilizing distinct grid systems to assess hierarchy and composition.
+              </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
                 <img src={indesignImage} alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements." className="w-full h-full object-contain" />
               </div>
