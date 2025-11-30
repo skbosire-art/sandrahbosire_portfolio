@@ -4,6 +4,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import coverImage from "@/assets/design-decades-cover.jpg";
+import spreadImage from "@/assets/design-decades-spread.jpg";
 
 const DesignThroughDecades = () => {
   return (
@@ -36,8 +38,8 @@ const DesignThroughDecades = () => {
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">
             <img
-              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop"
-              alt="Design through the decades"
+              src={coverImage}
+              alt="Design through the decades magazine cover"
               className="w-full h-full object-cover"
             />
           </div>
@@ -61,8 +63,8 @@ const DesignThroughDecades = () => {
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img
-                  src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&h=600&fit=crop"
-                  alt="Magazine spread placeholder"
+                  src={spreadImage}
+                  alt="Magazine spread showing key works and design principles"
                   className="w-full h-full object-cover"
                 />
               </div>
