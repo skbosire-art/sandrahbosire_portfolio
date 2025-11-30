@@ -45,7 +45,7 @@ const DesignThroughDecades = () => {
           </div>
 
           <div className="prose max-w-none">
-            <section className="mb-4">
+            <section className="mb-12">
               <h2>Project Overview</h2>
               <p>
                 Design Through the Decades is a collaborative publication that highlights the evolution of design 
