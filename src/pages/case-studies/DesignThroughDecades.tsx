@@ -72,7 +72,7 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
               <h3 className="mb-6">Process Overview</h3>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+              <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
                 <img src={indesignImage} alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements." className="w-full h-full object-contain" />
               </div>
               <p>
