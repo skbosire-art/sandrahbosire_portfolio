@@ -9,7 +9,7 @@ import indesignImage from "@/assets/dtd-indesign.png";
 import lichtensteinImage from "@/assets/dtd-lichtenstein.jpeg";
 import readingImage from "@/assets/dtd-reading.png";
 import spreadsImage from "@/assets/dtd-spreads.png";
-import thinkerImage from "@/assets/dtd-thinker.jpeg";
+import thinkerImage from "@/assets/dtd-magazine-spreads.png";
 const DesignThroughDecades = () => {
   return <div className="min-h-screen">
       <Navigation />
@@ -171,7 +171,7 @@ const DesignThroughDecades = () => {
                 design decisions to the larger canvas of design movements and creative practices.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img src={thinkerImage} alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style." className="w-full h-full object-cover" />
+                <img src={thinkerImage} alt="Open magazine spreads showcasing Mr. Brainwash's Design Through the Decades project, featuring vibrant skateboard art with colorful graffiti-style designs and editorial layouts with pop-art imagery." className="w-full h-full object-cover" />
               </div>
             </section>
           </div>
