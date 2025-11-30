@@ -44,7 +44,7 @@ const DesignThroughDecades = () => {
             />
           </div>
 
-          <div className="prose prose-lg max-w-none">
+          <div className="prose max-w-none">
             <section className="mb-12">
               <h2>Project Overview</h2>
               <p>
