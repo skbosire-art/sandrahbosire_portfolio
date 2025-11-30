@@ -20,18 +20,20 @@ const EMasomo = () => {
           </Button>
 
           <div className="mb-8">
-            <div className="flex flex-wrap gap-2 mb-4">
-              <Badge variant="secondary">EdTech</Badge>
-              <Badge variant="secondary">User Research</Badge>
-              <Badge variant="secondary">Interactive Design</Badge>
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-2xl font-semibold leading-none tracking-tight">E-Masomo</h3>
+              <span className="text-sm text-muted-foreground">2022</span>
             </div>
-            <h3 className="mb-4">E-Masomo</h3>
-            <p className="text-xl text-muted-foreground">
+            <p className="text-xl text-muted-foreground mb-4">
               How might we address the issues concerning engagement of lecturers and instructors in 
               the virtual classroom environment in order to enhance the interactive nature of online 
               learning to mitigate the impact of the COVID-19 pandemic on students' educational experiences?
             </p>
-            <p className="text-sm text-muted-foreground mt-2">2022</p>
+            <div className="flex flex-wrap gap-2">
+              <Badge variant="secondary">EdTech</Badge>
+              <Badge variant="secondary">User Research</Badge>
+              <Badge variant="secondary">Interactive Design</Badge>
+            </div>
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">

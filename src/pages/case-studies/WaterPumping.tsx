@@ -20,17 +20,19 @@ const WaterPumping = () => {
           </Button>
 
           <div className="mb-8">
-            <div className="flex flex-wrap gap-2 mb-4">
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-2xl font-semibold leading-none tracking-tight">Automated Water Pumping System</h3>
+              <span className="text-sm text-muted-foreground">2022</span>
+            </div>
+            <p className="text-xl text-muted-foreground mb-4">
+              How might we use IoT to automate home water pumping system in order to conserve 
+              water and electricity?
+            </p>
+            <div className="flex flex-wrap gap-2">
               <Badge variant="secondary">IoT</Badge>
               <Badge variant="secondary">System Design</Badge>
               <Badge variant="secondary">Sustainability</Badge>
             </div>
-            <h3 className="mb-4">Automated Water Pumping System</h3>
-            <p className="text-xl text-muted-foreground">
-              How might we use IoT to automate home water pumping system in order to conserve 
-              water and electricity?
-            </p>
-            <p className="text-sm text-muted-foreground mt-2">2022</p>
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">

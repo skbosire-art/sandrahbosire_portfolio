@@ -20,18 +20,20 @@ const DeJure = () => {
           </Button>
 
           <div className="mb-8">
-            <div className="flex flex-wrap gap-2 mb-4">
-              <Badge variant="secondary">Web Design</Badge>
-              <Badge variant="secondary">Information Architecture</Badge>
-              <Badge variant="secondary">Stakeholder Research</Badge>
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-2xl font-semibold leading-none tracking-tight">De Jure Website</h3>
+              <span className="text-sm text-muted-foreground">2023</span>
             </div>
-            <h3 className="mb-4">De Jure Website</h3>
-            <p className="text-xl text-muted-foreground">
+            <p className="text-xl text-muted-foreground mb-4">
               How might we develop a dedicated website for De Jure that establishes an independent 
               online presence from the World Bank's main page to effectively communicate the 
               organization's mission and achievements?
             </p>
-            <p className="text-sm text-muted-foreground mt-2">2023</p>
+            <div className="flex flex-wrap gap-2">
+              <Badge variant="secondary">Web Design</Badge>
+              <Badge variant="secondary">Information Architecture</Badge>
+              <Badge variant="secondary">Stakeholder Research</Badge>
+            </div>
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">

@@ -20,18 +20,20 @@ const LaserCraft = () => {
           </Button>
 
           <div className="mb-8">
-            <div className="flex flex-wrap gap-2 mb-4">
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-2xl font-semibold leading-none tracking-tight">LaserCraft from flat to form</h3>
+              <span className="text-sm text-muted-foreground">2025</span>
+            </div>
+            <p className="text-xl text-muted-foreground mb-4">
+              Transforming 2D designs into 3D reality through laser cutting technology, bridging digital 
+              design with physical fabrication.
+            </p>
+            <div className="flex flex-wrap gap-2">
               <Badge variant="secondary">Product Design</Badge>
               <Badge variant="secondary">Innovation</Badge>
               <Badge variant="secondary">Print</Badge>
               <Badge variant="secondary">Technical Documentation</Badge>
             </div>
-            <h3 className="mb-4">LaserCraft from flat to form</h3>
-            <p className="text-xl text-muted-foreground">
-              Transforming 2D designs into 3D reality through laser cutting technology, bridging digital 
-              design with physical fabrication.
-            </p>
-            <p className="text-sm text-muted-foreground mt-2">2025</p>
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">
