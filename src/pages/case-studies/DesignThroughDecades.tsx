@@ -11,8 +11,7 @@ import readingImage from "@/assets/dtd-reading.png";
 import spreadsImage from "@/assets/dtd-spreads.png";
 import thinkerImage from "@/assets/dtd-thinker.jpeg";
 const DesignThroughDecades = () => {
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Navigation />
 
       <article className="pt-32 pb-20 px-6">
@@ -41,11 +40,7 @@ const DesignThroughDecades = () => {
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">
-            <img
-              alt="Magazine cover page titled 'Mr. Brainwash,' featuring his signature vibrant, graffiti-style artwork and a customized logo integrated into the design."
-              className="w-full h-full object-cover"
-              src="/lovable-uploads/efa8d10c-d8fa-44fb-a57d-1104f70b188b.png"
-            />
+            <img alt="Magazine cover page titled 'Mr. Brainwash,' featuring his signature vibrant, graffiti-style artwork and a customized logo integrated into the design." className="w-full h-full object-cover" src="/lovable-uploads/efa8d10c-d8fa-44fb-a57d-1104f70b188b.png" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
@@ -100,11 +95,7 @@ const DesignThroughDecades = () => {
                 cover and back page concepts, utilizing distinct grid systems to assess hierarchy and composition.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
-                <img
-                  src={indesignImage}
-                  alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements."
-                  className="w-full h-full object-contain"
-                />
+                <img src={indesignImage} alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements." className="w-full h-full object-contain" />
               </div>
             </section>
 
@@ -129,11 +120,7 @@ const DesignThroughDecades = () => {
                 aesthetic.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={lichtensteinImage}
-                  alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior."
-                  className="w-full h-full object-cover"
-                />
+                <img src={lichtensteinImage} alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior." className="w-full h-full object-cover" />
               </div>
             </section>
 
@@ -153,11 +140,7 @@ const DesignThroughDecades = () => {
                 distinct layout to maintain visual rhythm and guide the reader's movement naturally through the content.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={readingImage}
-                  alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine."
-                  className="w-full h-full object-cover"
-                />
+                <img alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine." className="w-full h-full object-cover" src="/lovable-uploads/b9c04ecf-e970-474f-a519-6aeb4c6deffe.png" />
               </div>
             </section>
 
@@ -173,11 +156,7 @@ const DesignThroughDecades = () => {
                 typography, tone, and visual rhythm.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={spreadsImage}
-                  alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads."
-                  className="w-full h-full object-cover"
-                />
+                <img src={spreadsImage} alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads." className="w-full h-full object-cover" />
               </div>
             </section>
 
@@ -192,11 +171,7 @@ const DesignThroughDecades = () => {
                 design decisions to the larger canvas of design movements and creative practices.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={thinkerImage}
-                  alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style."
-                  className="w-full h-full object-cover"
-                />
+                <img src={thinkerImage} alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style." className="w-full h-full object-cover" />
               </div>
             </section>
           </div>
@@ -204,7 +179,6 @@ const DesignThroughDecades = () => {
       </article>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
 export default DesignThroughDecades;
