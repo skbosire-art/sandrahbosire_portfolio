@@ -50,7 +50,7 @@ const DesignThroughDecades = () => {
 
           <div className="prose prose-lg max-w-none">
             <section className="mb-12">
-              <h3 className="text-2xl font-semibold leading-none tracking-tight">Project overview</h3>
+              <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Project overview</h3>
               <p>
                 Design Through the Decades is a collaborative publication that highlights the evolution of design and
                 its influence across time. The goal of the project was to select one designer or artist from an approved
@@ -62,7 +62,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-               <h3 className="text-2xl font-semibold leading-none tracking-tight">Problem definition</h3>
+               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Problem definition</h3>
               <p>
                 The challenge of this project began with selecting an artist from a catalog of pre-approved names
                 provided by the instructor. Each student was required to choose a unique figure and develop a
@@ -76,7 +76,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-               <h3 className="text-2xl font-semibold leading-none tracking-tight">Process overview</h3>
+               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Process overview</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
                 <img
                   src={indesignImage}
@@ -98,7 +98,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-               <h3 className="text-2xl font-semibold leading-none tracking-tight">Research highlights</h3>
+               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Research highlights</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img
                   src={lichtensteinImage}
@@ -127,7 +127,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-               <h3 className="text-2xl font-semibold leading-none tracking-tight">Deliverables</h3>
+               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Deliverables</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img
                   src={readingImage}
@@ -151,7 +151,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h3 className="text-2xl font-semibold leading-none tracking-tight">Results</h3>
+              <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Results</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img
                   src={spreadsImage}
@@ -171,7 +171,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-               <h3 className="text-2xl font-semibold leading-none tracking-tight">Reflections</h3>
+               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Reflections</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img
                   src={thinkerImage}
