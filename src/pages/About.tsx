@@ -1,6 +1,5 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import gallery1 from "@/assets/gallery-1.jpeg";
 const About = () => {
   return <div className="min-h-screen">
       <Navigation />
@@ -59,7 +58,7 @@ const About = () => {
         }}>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
-                <img src={gallery1} alt="Sandrah Bosire at ASU campus" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <img src="/src/assets/gallery-1.jpeg" alt="Sandrah Bosire at ASU campus" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-primary/20">
                 <img alt="Gallery image 2" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/8bacd5d9-66ee-44a7-886d-606c323a841d.jpg" />
