@@ -28,7 +28,7 @@ const DesignThroughDecades = () => {
               <Badge variant="secondary">Print</Badge>
               <Badge variant="secondary">Editorial Design</Badge>
             </div>
-            <h1 className="mb-4">Design through the decades</h1>
+            <h1 className="mb-6">Design through the decades</h1>
             <p className="text-xl text-muted-foreground">
               Exploring the evolution of design principles and methodologies across different eras, 
               creating a comprehensive visual journey through design history.
@@ -46,7 +46,7 @@ const DesignThroughDecades = () => {
 
           <div className="prose prose-lg max-w-none">
             <section className="mb-12">
-              <h2>Project Overview</h2>
+              <h2 className="mb-6">Project Overview</h2>
               <p>
                 Design Through the Decades is a collaborative publication that highlights the evolution of design 
                 and its influence across time. The goal of the project was to select one designer or artist from 
@@ -58,7 +58,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2>Problem Definition</h2>
+              <h2 className="mb-6">Problem Definition</h2>
               <p>
                 The challenge of this project began with selecting an artist from a catalog of pre-approved names 
                 provided by the instructor. Each student was required to choose a unique figure and develop a 
@@ -72,7 +72,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2>Process Overview</h2>
+              <h2 className="mb-6">Process Overview</h2>
               <p>
                 This project unfolded through several key stages, starting with extensive research and writing on 
                 Mr. Brainwash (Thierry Guetta). I conducted a thorough literature review and gathered reference 
@@ -87,7 +87,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2>Research Highlights</h2>
+              <h2 className="mb-6">Research Highlights</h2>
               <p>
                 The research and discovery phase combined both academic investigation and creative exploration. To build 
                 a foundation for my written article, I conducted an extensive literature review on Mr. Brainwash's 
@@ -115,7 +115,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2>Deliverables</h2>
+              <h2 className="mb-6">Deliverables</h2>
               <p>
                 This project integrated both research-driven insights and design-centric deliverables, showcasing a 
                 harmonious blend of academic rigor and creative expression. The first component was a scholarly article, 
@@ -132,7 +132,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2>Results</h2>
+              <h2 className="mb-6">Results</h2>
               <p>
                 I refined alignment, spacing, and visual balance across the magazine, ensuring a strong sense of structure 
                 while allowing for creative movement within each spread. I also incorporated the Design Through the Decades 
@@ -144,7 +144,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2>Reflections</h2>
+              <h2 className="mb-6">Reflections</h2>
               <p>
                 Incorporating collaborative design critique sessions earlier in the process could significantly enhance the 
                 research and design experience. Stepping away from your own work can be daunting, yet gaining fresh eyes on 
