@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
-import coverImage from "@/assets/design-decades-cover.jpg";
+import coverImage from "@/assets/madonna-magazine.png";
 import spreadImage from "@/assets/design-decades-spread.jpg";
 
 const DesignThroughDecades = () => {
