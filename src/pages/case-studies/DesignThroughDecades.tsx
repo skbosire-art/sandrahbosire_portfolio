@@ -54,6 +54,39 @@ const DesignThroughDecades = () => {
             </div>
           </div>
 
+          <div className="mb-12">
+            <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Timeline</h4>
+            <div className="space-y-4">
+              <div className="flex items-start gap-4">
+                <div className="flex-shrink-0 w-24 text-sm font-medium text-foreground">September</div>
+                <div className="flex-1">
+                  <div className="h-2 bg-primary/20 rounded-full overflow-hidden">
+                    <div className="h-full bg-primary rounded-full" style={{ width: '100%' }}></div>
+                  </div>
+                  <p className="text-sm text-muted-foreground mt-2">Research Paper</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="flex-shrink-0 w-24 text-sm font-medium text-foreground">October</div>
+                <div className="flex-1">
+                  <div className="h-2 bg-primary/20 rounded-full overflow-hidden">
+                    <div className="h-full bg-primary rounded-full" style={{ width: '100%' }}></div>
+                  </div>
+                  <p className="text-sm text-muted-foreground mt-2">Logo Design & Magazine Design</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="flex-shrink-0 w-24 text-sm font-medium text-foreground">November</div>
+                <div className="flex-1">
+                  <div className="h-2 bg-primary/20 rounded-full overflow-hidden">
+                    <div className="h-full bg-primary rounded-full" style={{ width: '100%' }}></div>
+                  </div>
+                  <p className="text-sm text-muted-foreground mt-2">Magazine Design (continued)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div className="prose prose-lg max-w-none">
             <section className="mb-12">
               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Project overview</h3>
