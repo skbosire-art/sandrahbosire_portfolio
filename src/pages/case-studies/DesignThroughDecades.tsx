@@ -48,6 +48,17 @@ const DesignThroughDecades = () => {
             />
           </div>
 
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div>
+              <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Role</h4>
+              <p className="text-lg">UX Researcher & Editorial Designer</p>
+            </div>
+            <div>
+              <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Tools Used</h4>
+              <p className="text-lg">Adobe InDesign, Photoshop, Illustrator</p>
+            </div>
+          </div>
+
           <div className="prose prose-lg max-w-none">
             <section className="mb-12">
               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Project overview</h3>
