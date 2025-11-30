@@ -71,7 +71,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2 className="mb-6">Process Overview</h2>
+              <h3 className="mb-6">Process Overview</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img src={indesignImage} alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements." className="w-full h-full object-cover" />
               </div>
@@ -89,7 +89,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2 className="mb-6">Research Highlights</h2>
+              <h3 className="mb-6">Research Highlights</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img src={lichtensteinImage} alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior." className="w-full h-full object-cover" />
               </div>
@@ -113,7 +113,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2 className="mb-6">Deliverables</h2>
+              <h3 className="mb-6">Deliverables</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img src={readingImage} alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine." className="w-full h-full object-cover" />
               </div>
@@ -148,7 +148,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2 className="mb-6">Reflections</h2>
+              <h3 className="mb-6">Reflections</h3>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
                 <img src={thinkerImage} alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style." className="w-full h-full object-cover" />
               </div>
