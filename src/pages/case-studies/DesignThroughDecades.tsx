@@ -45,7 +45,7 @@ const DesignThroughDecades = () => {
 
           <div className="prose prose-lg max-w-none">
             <section className="mb-12">
-              <h2 className="mb-6">Project Overview</h2>
+              <h2 className="mb-6 text-xl">Project Overview</h2>
               <p>
                 Design Through the Decades is a collaborative publication that highlights the evolution of design 
                 and its influence across time. The goal of the project was to select one designer or artist from 
