@@ -22,18 +22,20 @@ const DesignThroughDecades = () => {
           </Button>
 
           <div className="mb-8">
-            <div className="flex flex-wrap gap-2 mb-4">
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-2xl font-semibold leading-none tracking-tight">Design through the decades</h3>
+              <span className="text-sm text-muted-foreground">2025</span>
+            </div>
+            <p className="text-xl text-muted-foreground mb-4">
+              Exploring the evolution of design principles and methodologies across different eras, 
+              creating a comprehensive visual journey through design history.
+            </p>
+            <div className="flex flex-wrap gap-2">
               <Badge variant="secondary">UX Research</Badge>
               <Badge variant="secondary">UI Design</Badge>
               <Badge variant="secondary">Print</Badge>
               <Badge variant="secondary">Editorial Design</Badge>
             </div>
-            <h3 className="mb-6">Design through the decades</h3>
-            <p className="text-xl text-muted-foreground">
-              Exploring the evolution of design principles and methodologies across different eras, 
-              creating a comprehensive visual journey through design history.
-            </p>
-            <p className="text-sm text-muted-foreground mt-2">2025</p>
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">
