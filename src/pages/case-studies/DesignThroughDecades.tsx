@@ -54,56 +54,6 @@ const DesignThroughDecades = () => {
             </div>
           </div>
 
-          <div className="mb-12">
-            <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Roadmap</h4>
-            <div className="relative pl-8">
-              {/* Vertical line */}
-              <div className="absolute left-3 top-6 bottom-6 w-0.5 bg-border"></div>
-              
-              {/* Milestone 1 */}
-              <div className="relative mb-8 animate-fade-in">
-                <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
-                <div className="ml-4">
-                  <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
-                    September
-                  </div>
-                  <h5 className="text-lg font-semibold text-foreground mb-1">Research Paper</h5>
-                  <p className="text-sm text-muted-foreground">
-                    Conducted extensive literature review and research on Mr. Brainwash
-                  </p>
-                </div>
-              </div>
-
-              {/* Milestone 2 */}
-              <div className="relative mb-8 animate-fade-in" style={{ animationDelay: '0.1s' }}>
-                <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
-                <div className="ml-4">
-                  <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
-                    October
-                  </div>
-                  <h5 className="text-lg font-semibold text-foreground mb-1">Logo Design</h5>
-                  <p className="text-sm text-muted-foreground">
-                    Created custom typographic logo variations for Design Through the Decades
-                  </p>
-                </div>
-              </div>
-
-              {/* Milestone 3 */}
-              <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
-                <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
-                <div className="ml-4">
-                  <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
-                    October - November
-                  </div>
-                  <h5 className="text-lg font-semibold text-foreground mb-1">Magazine Design</h5>
-                  <p className="text-sm text-muted-foreground">
-                    Designed and finalized 18-page magazine spread with unique layouts
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <div className="prose prose-lg max-w-none">
             <section className="mb-12">
               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Project overview</h3>
@@ -142,8 +92,59 @@ const DesignThroughDecades = () => {
                 and incorporating feedback from two editors, I transitioned to the visual design phase. I began by
                 creating a typographic logo for "Design Through the Decades," exploring various logo variations that
                 captured the theme of design evolution. Once I finished the logo, I applied it to a series of magazine
-                cover and back page concepts, utilizing distinct grid systems to assess hierarchy and composition.
+                 cover and back page concepts, utilizing distinct grid systems to assess hierarchy and composition.
               </p>
+
+              <div className="mb-12 mt-12">
+                <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Roadmap</h4>
+                <div className="relative pl-8">
+                  {/* Vertical line */}
+                  <div className="absolute left-3 top-6 bottom-6 w-0.5 bg-border"></div>
+                  
+                  {/* Milestone 1 */}
+                  <div className="relative mb-8 animate-fade-in">
+                    <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
+                    <div className="ml-4">
+                      <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
+                        September
+                      </div>
+                      <h5 className="text-lg font-semibold text-foreground mb-1">Research Paper</h5>
+                      <p className="text-sm text-muted-foreground">
+                        Conducted extensive literature review and research on Mr. Brainwash
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Milestone 2 */}
+                  <div className="relative mb-8 animate-fade-in" style={{ animationDelay: '0.1s' }}>
+                    <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
+                    <div className="ml-4">
+                      <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
+                        October
+                      </div>
+                      <h5 className="text-lg font-semibold text-foreground mb-1">Logo Design</h5>
+                      <p className="text-sm text-muted-foreground">
+                        Created custom typographic logo variations for Design Through the Decades
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Milestone 3 */}
+                  <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
+                    <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
+                    <div className="ml-4">
+                      <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
+                        October - November
+                      </div>
+                      <h5 className="text-lg font-semibold text-foreground mb-1">Magazine Design</h5>
+                      <p className="text-sm text-muted-foreground">
+                        Designed and finalized 18-page magazine spread with unique layouts
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
               <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
                 <img src={indesignImage} alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements." className="w-full h-full object-contain" />
               </div>
