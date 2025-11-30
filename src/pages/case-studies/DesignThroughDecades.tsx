@@ -57,7 +57,7 @@ const DesignThroughDecades = () => {
             </section>
 
             <section className="mb-12">
-              <h2 className="mb-6">Problem Definition</h2>
+              <h3 className="mb-6">Problem Definition</h3>
               <p>
                 The challenge of this project began with selecting an artist from a catalog of pre-approved names 
                 provided by the instructor. Each student was required to choose a unique figure and develop a 
