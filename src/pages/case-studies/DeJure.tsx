@@ -25,7 +25,7 @@ const DeJure = () => {
               <Badge variant="secondary">Information Architecture</Badge>
               <Badge variant="secondary">Stakeholder Research</Badge>
             </div>
-            <h1 className="mb-4">De Jure Website</h1>
+            <h3 className="mb-4">De Jure Website</h3>
             <p className="text-xl text-muted-foreground">
               How might we develop a dedicated website for De Jure that establishes an independent 
               online presence from the World Bank's main page to effectively communicate the 

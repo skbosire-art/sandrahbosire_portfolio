@@ -26,7 +26,7 @@ const LaserCraft = () => {
               <Badge variant="secondary">Print</Badge>
               <Badge variant="secondary">Technical Documentation</Badge>
             </div>
-            <h1 className="mb-4">LaserCraft from flat to form</h1>
+            <h3 className="mb-4">LaserCraft from flat to form</h3>
             <p className="text-xl text-muted-foreground">
               Transforming 2D designs into 3D reality through laser cutting technology, bridging digital 
               design with physical fabrication.

@@ -25,7 +25,7 @@ const EMasomo = () => {
               <Badge variant="secondary">User Research</Badge>
               <Badge variant="secondary">Interactive Design</Badge>
             </div>
-            <h1 className="mb-4">E-Masomo</h1>
+            <h3 className="mb-4">E-Masomo</h3>
             <p className="text-xl text-muted-foreground">
               How might we address the issues concerning engagement of lecturers and instructors in 
               the virtual classroom environment in order to enhance the interactive nature of online 
