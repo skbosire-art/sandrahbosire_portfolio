@@ -195,7 +195,7 @@ const DesignThroughDecades = () => {
                 distinct layout to maintain visual rhythm and guide the reader's movement naturally through the content.
               </p>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine." className="w-full h-full object-cover" src="/lovable-uploads/b9c04ecf-e970-474f-a519-6aeb4c6deffe.png" />
+                <img alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine." src="/lovable-uploads/b9c04ecf-e970-474f-a519-6aeb4c6deffe.png" className="w-full h-full object-contain" />
               </div>
             </section>
 
