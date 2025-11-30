@@ -5,7 +5,11 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import coverImage from "@/assets/madonna-magazine.png";
-import spreadImage from "@/assets/design-decades-spread.jpg";
+import indesignImage from "@/assets/dtd-indesign.png";
+import lichtensteinImage from "@/assets/dtd-lichtenstein.jpeg";
+import readingImage from "@/assets/dtd-reading.png";
+import spreadsImage from "@/assets/dtd-spreads.png";
+import thinkerImage from "@/assets/dtd-thinker.jpeg";
 
 const DesignThroughDecades = () => {
   return (
@@ -40,7 +44,7 @@ const DesignThroughDecades = () => {
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">
             <img
               src={coverImage}
-              alt="Design through the decades magazine cover"
+              alt="Magazine cover page titled 'Mr. Brainwash,' featuring his signature vibrant, graffiti-style artwork and a customized logo integrated into the design."
               className="w-full h-full object-cover"
             />
           </div>
@@ -74,8 +78,15 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
               <h2 className="mb-6">Process Overview</h2>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={indesignImage}
+                  alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements."
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <p>
-                This project unfolded through several key stages, starting with extensive research and writing on 
+                This project unfolded through several key stages, starting with extensive research and writing on
                 Mr. Brainwash (Thierry Guetta). I conducted a thorough literature review and gathered reference 
                 photographs from his museum in Los Angeles, resulting in a scholarly paper that examined his background, 
                 artistic philosophy, and contributions to the field of design history. My aim was to analyze how his 
@@ -89,8 +100,15 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
               <h2 className="mb-6">Research Highlights</h2>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={lichtensteinImage}
+                  alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior."
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <p>
-                The research and discovery phase combined both academic investigation and creative exploration. To build 
+                The research and discovery phase combined both academic investigation and creative exploration. To build
                 a foundation for my written article, I conducted an extensive literature review on Mr. Brainwash's 
                 background, artistic influences, and contributions to contemporary art and design. I analysed gallery 
                 archives, interviews, and critical reviews of his major exhibitions. To gain a more personal understanding 
@@ -101,15 +119,8 @@ const DesignThroughDecades = () => {
                 the Mona Lisa) or the Great Wave of Kanagawa, reiterated his democratization of art, making it accessible 
                 to everyone.
               </p>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={spreadImage}
-                  alt="Magazine spread showing key works and design principles"
-                  className="w-full h-full object-cover"
-                />
-              </div>
               <p>
-                Alongside the academic research, I explored the creative side of the project through visual experimentation. 
+                Alongside the academic research, I explored the creative side of the project through visual experimentation.
                 I developed multiple typographic logo concepts for Design Through the Decades and designed several magazine 
                 covers and layout drafts inspired by Mr. Brainwash's expressive, collage-like aesthetic.
               </p>
@@ -117,8 +128,15 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
               <h2 className="mb-6">Deliverables</h2>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={readingImage}
+                  alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine."
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <p>
-                This project integrated both research-driven insights and design-centric deliverables, showcasing a 
+                This project integrated both research-driven insights and design-centric deliverables, showcasing a
                 harmonious blend of academic rigor and creative expression. The first component was a scholarly article, 
                 comprising 1,200 to 1,500 words, meticulously crafted in APA format. This piece delved into the artistic 
                 journey of Mr. Brainwash, highlighting his unique design principles and cultural impact within the 
@@ -134,8 +152,15 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
               <h2 className="mb-6">Results</h2>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={spreadsImage}
+                  alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads."
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <p>
-                I refined alignment, spacing, and visual balance across the magazine, ensuring a strong sense of structure 
+                I refined alignment, spacing, and visual balance across the magazine, ensuring a strong sense of structure
                 while allowing for creative movement within each spread. I also incorporated the Design Through the Decades 
                 logo directly into the cover imagery, echoing how Mr. Brainwash creates life-sized installations that invite 
                 people to step into the artwork itself. The final result was a high-fidelity, professional magazine that 
@@ -146,8 +171,15 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
               <h2 className="mb-6">Reflections</h2>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={thinkerImage}
+                  alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style."
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <p>
-                Incorporating collaborative design critique sessions earlier in the process could significantly enhance the 
+                Incorporating collaborative design critique sessions earlier in the process could significantly enhance the
                 research and design experience. Stepping away from your own work can be daunting, yet gaining fresh eyes on 
                 your project is often the key to uncovering hidden flaws. After pouring countless hours into crafting every 
                 detail, it's easy for your perspective to become blurred. Early collaboration would foster richer dialogues 
