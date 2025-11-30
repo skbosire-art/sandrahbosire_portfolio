@@ -97,7 +97,7 @@ const Home = () => {
                   <div className="flex flex-wrap gap-2">
                     <Badge variant="secondary">UX Research</Badge>
                     <Badge variant="secondary">UI Design</Badge>
-                    <Badge variant="secondary">Print</Badge>
+                    <Badge variant="secondary">Editorial Design</Badge>
                   </div>
                 </CardContent>
               </Card>

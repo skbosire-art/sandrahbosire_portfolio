@@ -10,7 +10,7 @@ const CaseStudies = () => {
     {
       title: "Design through the decades",
       description: "Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.",
-      tags: ["UX Research", "UI Design", "Print", "Design History"],
+      tags: ["UX Research", "UI Design", "Editorial Design", "Design History"],
       image: designDecadesCover,
       year: "2025",
       link: "/case-studies/design-through-decades",
