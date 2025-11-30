@@ -77,13 +77,6 @@ const DesignThroughDecades = () => {
 
             <section className="mb-12">
                <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Process overview</h3>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
-                <img
-                  src={indesignImage}
-                  alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements."
-                  className="w-full h-full object-contain"
-                />
-              </div>
               <p>
                 This project unfolded through several key stages, starting with extensive research and writing on Mr.
                 Brainwash (Thierry Guetta). I conducted a thorough literature review and gathered reference photographs
@@ -95,17 +88,17 @@ const DesignThroughDecades = () => {
                 captured the theme of design evolution. Once I finished the logo, I applied it to a series of magazine
                 cover and back page concepts, utilizing distinct grid systems to assess hierarchy and composition.
               </p>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden my-6">
+                <img
+                  src={indesignImage}
+                  alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements."
+                  className="w-full h-full object-contain"
+                />
+              </div>
             </section>
 
             <section className="mb-12">
                <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Research highlights</h3>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={lichtensteinImage}
-                  alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior."
-                  className="w-full h-full object-cover"
-                />
-              </div>
               <p>
                 The research and discovery phase combined both academic investigation and creative exploration. To build
                 a foundation for my written article, I conducted an extensive literature review on Mr. Brainwash's
@@ -124,17 +117,17 @@ const DesignThroughDecades = () => {
                 designed several magazine covers and layout drafts inspired by Mr. Brainwash's expressive, collage-like
                 aesthetic.
               </p>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={lichtensteinImage}
+                  alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior."
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </section>
 
             <section className="mb-12">
                <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Deliverables</h3>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={readingImage}
-                  alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine."
-                  className="w-full h-full object-cover"
-                />
-              </div>
               <p>
                 This project integrated both research-driven insights and design-centric deliverables, showcasing a
                 harmonious blend of academic rigor and creative expression. The first component was a scholarly article,
@@ -148,17 +141,17 @@ const DesignThroughDecades = () => {
                 and typographic flow. I then created a complete 18-page magazine spread, ensuring each spread featured a
                 distinct layout to maintain visual rhythm and guide the reader's movement naturally through the content.
               </p>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={readingImage}
+                  alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine."
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </section>
 
             <section className="mb-12">
               <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Results</h3>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={spreadsImage}
-                  alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads."
-                  className="w-full h-full object-cover"
-                />
-              </div>
               <p>
                 I refined alignment, spacing, and visual balance across the magazine, ensuring a strong sense of
                 structure while allowing for creative movement within each spread. I also incorporated the Design
@@ -168,17 +161,17 @@ const DesignThroughDecades = () => {
                 dynamic, with varied spreads that kept readers visually engaged while maintaining consistency in
                 typography, tone, and visual rhythm.
               </p>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={spreadsImage}
+                  alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads."
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </section>
 
             <section className="mb-12">
                <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Reflections</h3>
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={thinkerImage}
-                  alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style."
-                  className="w-full h-full object-cover"
-                />
-              </div>
               <p>
                 Incorporating collaborative design critique sessions earlier in the process could significantly enhance
                 the research and design experience. Stepping away from your own work can be daunting, yet gaining fresh
@@ -187,6 +180,13 @@ const DesignThroughDecades = () => {
                 foster richer dialogues between research and visual storytelling, helping one connect their individual
                 design decisions to the larger canvas of design movements and creative practices.
               </p>
+              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
+                <img
+                  src={thinkerImage}
+                  alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style."
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </section>
           </div>
         </div>
