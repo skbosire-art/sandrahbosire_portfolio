@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 import portfolioImage from "@/assets/portfolio.jpg";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import designDecadesCover from "@/assets/design-decades-cover.jpg";
+import designDecadesCover from "@/assets/madonna-magazine.png";
 
 const Home = () => {
   return (
