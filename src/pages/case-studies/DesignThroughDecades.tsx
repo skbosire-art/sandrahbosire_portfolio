@@ -10,10 +10,8 @@ import lichtensteinImage from "@/assets/dtd-lichtenstein.jpeg";
 import readingImage from "@/assets/dtd-reading.png";
 import spreadsImage from "@/assets/dtd-spreads.png";
 import thinkerImage from "@/assets/dtd-thinker.jpeg";
-
 const DesignThroughDecades = () => {
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Navigation />
       
       <article className="pt-32 pb-20 px-6">
@@ -42,11 +40,7 @@ const DesignThroughDecades = () => {
           </div>
 
           <div className="aspect-video rounded-2xl overflow-hidden bg-muted mb-12">
-            <img
-              src={coverImage}
-              alt="Magazine cover page titled 'Mr. Brainwash,' featuring his signature vibrant, graffiti-style artwork and a customized logo integrated into the design."
-              className="w-full h-full object-cover"
-            />
+            <img alt="Magazine cover page titled 'Mr. Brainwash,' featuring his signature vibrant, graffiti-style artwork and a customized logo integrated into the design." className="w-full h-full object-cover" src="/lovable-uploads/efa8d10c-d8fa-44fb-a57d-1104f70b188b.png" />
           </div>
 
           <div className="prose prose-lg max-w-none">
@@ -79,11 +73,7 @@ const DesignThroughDecades = () => {
             <section className="mb-12">
               <h2 className="mb-6">Process Overview</h2>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={indesignImage}
-                  alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements."
-                  className="w-full h-full object-cover"
-                />
+                <img src={indesignImage} alt="Sample InDesign workspace showing the layered process used to build the magazine layout, including visible panels for text, images, and graphic elements." className="w-full h-full object-cover" />
               </div>
               <p>
                 This project unfolded through several key stages, starting with extensive research and writing on
@@ -101,11 +91,7 @@ const DesignThroughDecades = () => {
             <section className="mb-12">
               <h2 className="mb-6">Research Highlights</h2>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={lichtensteinImage}
-                  alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior."
-                  className="w-full h-full object-cover"
-                />
+                <img src={lichtensteinImage} alt="Life-size installation inspired by Roy Lichtenstein's Living Room, designed with bold black outlines, Ben-Day dots, and bright pop-art colors. Sandrah Bosire is seated on the patterned sofa within the cartoon-like room, surrounded by stylized furniture and graphic decor that recreate the iconic Lichtenstein interior." className="w-full h-full object-cover" />
               </div>
               <p>
                 The research and discovery phase combined both academic investigation and creative exploration. To build
@@ -129,11 +115,7 @@ const DesignThroughDecades = () => {
             <section className="mb-12">
               <h2 className="mb-6">Deliverables</h2>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={readingImage}
-                  alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine."
-                  className="w-full h-full object-cover"
-                />
+                <img src={readingImage} alt="A man seated and reading a copy of Mr. Brainwash's Design Through the Decades magazine." className="w-full h-full object-cover" />
               </div>
               <p>
                 This project integrated both research-driven insights and design-centric deliverables, showcasing a
@@ -153,11 +135,7 @@ const DesignThroughDecades = () => {
             <section className="mb-12">
               <h2 className="mb-6">Results</h2>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={spreadsImage}
-                  alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads."
-                  className="w-full h-full object-cover"
-                />
+                <img src={spreadsImage} alt="Sample pages from the Mr. Brainwash: Design Through the Decades magazine, showing a mix of typography, and graphics across the spreads." className="w-full h-full object-cover" />
               </div>
               <p>
                 I refined alignment, spacing, and visual balance across the magazine, ensuring a strong sense of structure
@@ -172,11 +150,7 @@ const DesignThroughDecades = () => {
             <section className="mb-12">
               <h2 className="mb-6">Reflections</h2>
               <div className="aspect-[4/3] rounded-xl overflow-hidden bg-muted my-6">
-                <img
-                  src={thinkerImage}
-                  alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style."
-                  className="w-full h-full object-cover"
-                />
+                <img src={thinkerImage} alt="A white sculpture styled after Rodin's The Thinker sits inside a display case, holding an open book titled 'How to Get Control of Your Time and Your Life,' with a retro blue Hitachi television placed at its base. Behind the sculpture, a gallery wall is filled with multiple framed pop-art portraits in Mr. Brainwash's signature style." className="w-full h-full object-cover" />
               </div>
               <p>
                 Incorporating collaborative design critique sessions earlier in the process could significantly enhance the
@@ -192,8 +166,6 @@ const DesignThroughDecades = () => {
       </article>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default DesignThroughDecades;
