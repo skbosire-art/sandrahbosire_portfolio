@@ -55,33 +55,50 @@ const DesignThroughDecades = () => {
           </div>
 
           <div className="mb-12">
-            <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Timeline</h4>
-            <div className="space-y-4">
-              <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-24 text-sm font-medium text-foreground">September</div>
-                <div className="flex-1">
-                  <div className="h-2 bg-primary/20 rounded-full overflow-hidden">
-                    <div className="h-full bg-primary rounded-full" style={{ width: '100%' }}></div>
+            <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Roadmap</h4>
+            <div className="relative pl-8">
+              {/* Vertical line */}
+              <div className="absolute left-3 top-6 bottom-6 w-0.5 bg-border"></div>
+              
+              {/* Milestone 1 */}
+              <div className="relative mb-8 animate-fade-in">
+                <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
+                <div className="ml-4">
+                  <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
+                    September
                   </div>
-                  <p className="text-sm text-muted-foreground mt-2">Research Paper</p>
+                  <h5 className="text-lg font-semibold text-foreground mb-1">Research Paper</h5>
+                  <p className="text-sm text-muted-foreground">
+                    Conducted extensive literature review and research on Mr. Brainwash
+                  </p>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-24 text-sm font-medium text-foreground">October</div>
-                <div className="flex-1">
-                  <div className="h-2 bg-primary/20 rounded-full overflow-hidden">
-                    <div className="h-full bg-primary rounded-full" style={{ width: '100%' }}></div>
+
+              {/* Milestone 2 */}
+              <div className="relative mb-8 animate-fade-in" style={{ animationDelay: '0.1s' }}>
+                <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
+                <div className="ml-4">
+                  <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
+                    October
                   </div>
-                  <p className="text-sm text-muted-foreground mt-2">Logo Design & Magazine Design</p>
+                  <h5 className="text-lg font-semibold text-foreground mb-1">Logo Design</h5>
+                  <p className="text-sm text-muted-foreground">
+                    Created custom typographic logo variations for Design Through the Decades
+                  </p>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-24 text-sm font-medium text-foreground">November</div>
-                <div className="flex-1">
-                  <div className="h-2 bg-primary/20 rounded-full overflow-hidden">
-                    <div className="h-full bg-primary rounded-full" style={{ width: '100%' }}></div>
+
+              {/* Milestone 3 */}
+              <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
+                <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
+                <div className="ml-4">
+                  <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
+                    October - November
                   </div>
-                  <p className="text-sm text-muted-foreground mt-2">Magazine Design (continued)</p>
+                  <h5 className="text-lg font-semibold text-foreground mb-1">Magazine Design</h5>
+                  <p className="text-sm text-muted-foreground">
+                    Designed and finalized 18-page magazine spread with unique layouts
+                  </p>
                 </div>
               </div>
             </div>
