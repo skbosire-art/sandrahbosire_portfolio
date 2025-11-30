@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
+import designDecadesCover from "@/assets/design-decades-cover.jpg";
 
 const CaseStudies = () => {
   const projects = [
@@ -10,7 +11,7 @@ const CaseStudies = () => {
       title: "Design through the decades",
       description: "Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.",
       tags: ["UX Research", "UI Design", "Print", "Design History"],
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
+      image: designDecadesCover,
       year: "2025",
       link: "/case-studies/design-through-decades",
     },

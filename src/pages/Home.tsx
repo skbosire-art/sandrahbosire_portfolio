@@ -7,6 +7,7 @@ import { Link } from "react-router-dom";
 import portfolioImage from "@/assets/portfolio.jpg";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import designDecadesCover from "@/assets/design-decades-cover.jpg";
 
 const Home = () => {
   return (
@@ -78,8 +79,8 @@ const Home = () => {
               <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer">
                 <div className="aspect-video overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
-                    alt="Design through the decades"
+                    src={designDecadesCover}
+                    alt="Design through the decades magazine cover"
                     className="w-full h-full object-cover transition-smooth hover:scale-105"
                   />
                 </div>
