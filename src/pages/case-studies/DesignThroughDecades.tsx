@@ -85,7 +85,7 @@ const DesignThroughDecades = () => {
                <h3 className="text-2xl font-semibold leading-none tracking-tight mb-9">Process overview</h3>
               
               <div className="mb-12">
-                <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-6">Project Roadmap</h4>
+                
                 <div className="relative pl-8">
                   {/* Vertical line */}
                   <div className="absolute left-3 top-6 bottom-6 w-0.5 bg-border"></div>
@@ -105,7 +105,9 @@ const DesignThroughDecades = () => {
                   </div>
 
                   {/* Milestone 2 */}
-                  <div className="relative mb-8 animate-fade-in" style={{ animationDelay: '0.1s' }}>
+                  <div className="relative mb-8 animate-fade-in" style={{
+                  animationDelay: '0.1s'
+                }}>
                     <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
                     <div className="ml-4">
                       <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
@@ -119,7 +121,9 @@ const DesignThroughDecades = () => {
                   </div>
 
                   {/* Milestone 3 */}
-                  <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
+                  <div className="relative animate-fade-in" style={{
+                  animationDelay: '0.2s'
+                }}>
                     <div className="absolute left-[-2rem] top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow-lg"></div>
                     <div className="ml-4">
                       <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">
