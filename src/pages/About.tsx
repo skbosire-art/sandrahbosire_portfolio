@@ -67,7 +67,7 @@ const About = () => {
                 <img alt="Gallery image 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/3497523f-db83-4551-ab79-595cb91f3fd4.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
-                <img alt="Gallery image 4" src="/lovable-uploads/6f1a78f1-5b01-4e7f-9095-64a82b03726c.jpg" className="w-full h-full hover:scale-110 transition-transform duration-500 object-scale-down" />
+                <img alt="Gallery image 4" src="/lovable-uploads/6f1a78f1-5b01-4e7f-9095-64a82b03726c.jpg" className="w-full h-full hover:scale-110 transition-transform duration-500 object-cover" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
                 <img alt="Gallery image 5" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/a42df216-92d9-413a-955c-a57963c72fc6.png" />
