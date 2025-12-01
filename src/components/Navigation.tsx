@@ -21,6 +21,7 @@ const Navigation = () => {
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Case Studies", path: "/case-studies" },
+    { name: "Contact", path: "/contact" },
   ];
 
   return (
