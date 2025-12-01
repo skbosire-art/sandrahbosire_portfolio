@@ -22,7 +22,7 @@ const About = () => {
                   User Experience, she is driven by curiosity about how people interact with technology and how design
                   can enable more inclusive outcomes.
                 </p>
-                <p>At EdPlus at Arizona State University, Sandrah supports the development and launch of online programs through market research, data analysis, research synthesis, and strategy. She previously worked with Rohde & Schwarz Asia, where she worked with cross-functional teams and helped streamline the design process for a network analytics web application.</p>
+                <p>At EdPlus at Arizona State University, Sandrah supports the development and launch of online programs through market research, data analysis, research synthesis, and strategic planning. She collaborates with academic units and cross-functional teams to uncover insights that guide program positioning and help prospect and aspiring students prepare for their application. Previously at Rohde & Schwarz Asia, Sandrah worked closely with engineers, product managers, and designers to enhance the user experience of a network analytics web application. She improved the design turnaround time from three sprint cycles to one.</p>
                 <p>
                   Her experience also includes research with the World Bank's DE JURE initiative, where she explored the
                   role of artificial intelligence in judicial systems, and fieldwork with Digital Matatus, a
@@ -147,7 +147,7 @@ const About = () => {
                   <h3 className="font-bold text-lg">The Workout</h3>
                 </div>
               </AccordionTrigger>
-              <p className="text-muted-foreground leading-relaxed pb-4">Where intention meets effort—research, ideation, and testing with focus and discipline, refining with each iteration.</p>
+              <p className="text-muted-foreground leading-relaxed pb-4">Where intention meets effort; research, ideation, and testing with focus and discipline, refining with each iteration.</p>
               <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
                 <p>The workout itself is where intention meets effort. Every phase, whether it's research, ideation, or testing, demands focus and discipline. I treat each iteration of the design process as an opportunity to refine form and build strength, gathering data, synthesizing insights, prototyping, and iterating. However, I've learned that progress isn't solely about intensity; it's about consistency, balance, and awareness. Just as every movement in the gym contributes to total performance, every small design decision shapes the overall user experience.</p>
               </AccordionContent>
@@ -160,7 +160,7 @@ const About = () => {
                   <h3 className="font-bold text-lg">Accessory Work</h3>
                 </div>
               </AccordionTrigger>
-              <p className="text-muted-foreground leading-relaxed pb-4">Reflective work that strengthens the foundation—documenting findings, revisiting assumptions, and refining systems.</p>
+              <p className="text-muted-foreground leading-relaxed pb-4">Reflective work that strengthens the foundation; documenting findings, revisiting assumptions, and refining systems.</p>
               <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
                 <p>In training, accessory work strengthens the smaller muscles that support the bigger lifts; in design, it represents the reflective work, documenting findings, revisiting assumptions, and refining systems that support innovation. These moments of reflection ensure that the process remains human-centered, adaptive, and sustainable.</p>
               </AccordionContent>
