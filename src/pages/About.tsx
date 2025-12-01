@@ -1,5 +1,7 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { Button } from "@/components/ui/button";
+import { Download } from "lucide-react";
 const About = () => {
   return <div className="min-h-screen">
       <Navigation />
@@ -202,12 +204,27 @@ const About = () => {
             <p>
               Through this rhythm of warm-up, workout, accessory work, and cooldown, I've learned that design, like 
               fitness, is a continuous practice of growth. Each project builds endurance, empathy, and clarity of 
-              thought. Whether I'm developing UX strategies, conducting research, or designing for impact, I approach 
-              every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always 
-              striving for progress over perfection.
-            </p>
-          </div>
-        </div>
+                  thought. Whether I'm developing UX strategies, conducting research, or designing for impact, I approach 
+                  every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always 
+                  striving for progress over perfection.
+                </p>
+              </div>
+              
+              <Button 
+                asChild 
+                className="mt-8 w-full sm:w-auto"
+                size="lg"
+              >
+                <a 
+                  href="/Kwamboka_Bosire_Resume.pdf" 
+                  download
+                  className="inline-flex items-center gap-2"
+                >
+                  <Download className="h-4 w-4" />
+                  Download Resume
+                </a>
+              </Button>
+            </div>
       </section>
 
       <Footer />
