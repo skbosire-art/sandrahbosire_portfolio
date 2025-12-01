@@ -108,42 +108,42 @@ const About = () => {
             <div className="grid md:grid-cols-3 gap-6">
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
                 <img
-                  alt="Sandrah Bosire at ASU campus aiding with usability testing for the Dreamscape experience for Geography major students"
+                  alt="Sandrah Bosire at Zambezi river for a sunset cruise"
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   src="/lovable-uploads/5ad9745d-9a14-4aef-9ea1-bb919ab4374f.jpg"
                 />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-primary/20">
                 <img
-                  alt="Gallery image 2"
+                  alt="Sandrah Bosire doing her boxing workout"
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   src="/lovable-uploads/8bacd5d9-66ee-44a7-886d-606c323a841d.jpg"
                 />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-secondary/20">
                 <img
-                  alt="Gallery image 3"
+                  alt="Sandrah Bosire at ASU campus aiding with usability testing for the Dreamscape experience for Geography major students"
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   src="/lovable-uploads/3497523f-db83-4551-ab79-595cb91f3fd4.jpg"
                 />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
                 <img
-                  alt="Gallery image 4"
+                  alt="Sandrah Bosire at River Nile about to bungee jump"
                   className="w-full h-full hover:scale-110 transition-transform duration-500 object-cover"
                   src="/lovable-uploads/1bb01d29-3169-4d5b-a471-a7f180ca4a84.jpg"
                 />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
                 <img
-                  alt="Gallery image 5"
+                  alt="Sandrah Bosire with her colleagues at her previous work place in Rohde&Schwarz"
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   src="/lovable-uploads/81775a1a-785b-4b52-a9a1-4ff3e005e355.jpg"
                 />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
                 <img
-                  alt="Gallery image 6"
+                  alt="Sandrah Bosire judging at the annual CrossFit competition in Rwanda"
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                   src="/lovable-uploads/b26ea8e1-615e-4b91-9b2a-c26acdfb0c95.png"
                 />
