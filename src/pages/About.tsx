@@ -7,8 +7,17 @@ const About = () => {
   return <div className="min-h-screen">
       <Navigation />
 
+      {/* Page Subtitle */}
+      <div className="pt-32 pb-8 px-6">
+        <div className="container mx-auto max-w-4xl">
+          <h3 className="text-xl md:text-2xl text-center text-muted-foreground font-normal leading-relaxed">
+            Designing with curiosity, powered by research, and grounded in real human stories.
+          </h3>
+        </div>
+      </div>
+
       {/* Hero Image and About Content Section */}
-      <section className="pt-32 pb-12 px-6">
+      <section className="pt-8 pb-12 px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
             {/* About Content */}
