@@ -4,44 +4,45 @@ const About = () => {
   return <div className="min-h-screen">
       <Navigation />
       
-      {/* Hero Image Section */}
+      {/* Hero Image and About Content Section */}
       <section className="pt-32 pb-12 px-6">
-        <div className="container mx-auto max-w-5xl">
-          <div className="aspect-[21/9] rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 animate-in">
-            <img alt="Sandrah Bosire" className="w-full h-full object-cover" src="/lovable-uploads/3a2a924a-419b-407f-a780-e6efdb3d970d.jpg" />
-          </div>
-        </div>
-      </section>
-
-      {/* About Content Section */}
-      <section className="py-12 px-6">
-        <div className="container mx-auto max-w-4xl">
-          <div className="animate-in" style={{
-          animationDelay: "0.1s"
-        }}>
-            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
-              <p>
-                Sandrah Bosire is a designer and researcher passionate about the intersection of research, 
-                technology, and creativity. With a background in Computer Science and currently pursuing a 
-                Master of Science in User Experience, she is driven by curiosity about how people interact 
-                with technology and how design can enable more inclusive outcomes.
-              </p>
-              <p>
-                At EdPlus at Arizona State University, Sandrah supports the development and launch of online 
-                programs through data analysis, research synthesis, and strategy. She previously worked with 
-                Rohde & Schwarz Asia, where she helped streamline the design process for a network analytics 
-                web application by aligning technical teams around user needs.
-              </p>
-              <p>
-                Her experience also includes research with the World Bank's DE JURE initiative, where she 
-                explored the role of artificial intelligence in judicial systems, and fieldwork with Digital 
-                Matatus, a collaboration between the University of Nairobi and MIT focused on accessible 
-                public transport systems in Kenya.
-              </p>
-              <p>
-                Across these roles, Sandrah has consistently used design thinking to translate complex 
-                problems into actionable, user-focused solutions.
-              </p>
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+            {/* Hero Image */}
+            <div className="animate-in">
+              <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 sticky top-32">
+                <img alt="Sandrah Bosire" className="w-full h-full object-cover" src="/lovable-uploads/3a2a924a-419b-407f-a780-e6efdb3d970d.jpg" />
+              </div>
+            </div>
+            
+            {/* About Content */}
+            <div className="animate-in" style={{
+              animationDelay: "0.1s"
+            }}>
+              <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
+                <p>
+                  Sandrah Bosire is a designer and researcher passionate about the intersection of research, 
+                  technology, and creativity. With a background in Computer Science and currently pursuing a 
+                  Master of Science in User Experience, she is driven by curiosity about how people interact 
+                  with technology and how design can enable more inclusive outcomes.
+                </p>
+                <p>
+                  At EdPlus at Arizona State University, Sandrah supports the development and launch of online 
+                  programs through data analysis, research synthesis, and strategy. She previously worked with 
+                  Rohde & Schwarz Asia, where she helped streamline the design process for a network analytics 
+                  web application by aligning technical teams around user needs.
+                </p>
+                <p>
+                  Her experience also includes research with the World Bank's DE JURE initiative, where she 
+                  explored the role of artificial intelligence in judicial systems, and fieldwork with Digital 
+                  Matatus, a collaboration between the University of Nairobi and MIT focused on accessible 
+                  public transport systems in Kenya.
+                </p>
+                <p>
+                  Across these roles, Sandrah has consistently used design thinking to translate complex 
+                  problems into actionable, user-focused solutions.
+                </p>
+              </div>
             </div>
           </div>
         </div>
