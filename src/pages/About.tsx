@@ -8,7 +8,7 @@ const About = () => {
       <section className="pt-32 pb-12 px-6">
         <div className="container mx-auto max-w-5xl">
           <div className="aspect-[21/9] rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 animate-in">
-            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&h=600&fit=crop" alt="Sandrah Bosire" className="w-full h-full object-cover" />
+            <img alt="Sandrah Bosire" className="w-full h-full object-cover" src="/lovable-uploads/3a2a924a-419b-407f-a780-e6efdb3d970d.jpg" />
           </div>
         </div>
       </section>
@@ -58,7 +58,7 @@ const About = () => {
         }}>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
-                <img src="/src/assets/gallery-1.jpeg" alt="Sandrah Bosire at ASU campus" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <img alt="Sandrah Bosire at ASU campus" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/5ad9745d-9a14-4aef-9ea1-bb919ab4374f.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-primary/20">
                 <img alt="Gallery image 2" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/8bacd5d9-66ee-44a7-886d-606c323a841d.jpg" />
@@ -67,10 +67,10 @@ const About = () => {
                 <img alt="Gallery image 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/3497523f-db83-4551-ab79-595cb91f3fd4.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
-                <img alt="Gallery image 4" src="/lovable-uploads/6f1a78f1-5b01-4e7f-9095-64a82b03726c.jpg" className="w-full h-full hover:scale-110 transition-transform duration-500 object-cover" />
+                <img alt="Gallery image 4" className="w-full h-full hover:scale-110 transition-transform duration-500 object-cover" src="/lovable-uploads/1bb01d29-3169-4d5b-a471-a7f180ca4a84.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
-                <img alt="Gallery image 5" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/a42df216-92d9-413a-955c-a57963c72fc6.png" />
+                <img alt="Gallery image 5" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/81775a1a-785b-4b52-a9a1-4ff3e005e355.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
                 <img alt="Gallery image 6" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/b26ea8e1-615e-4b91-9b2a-c26acdfb0c95.png" />
