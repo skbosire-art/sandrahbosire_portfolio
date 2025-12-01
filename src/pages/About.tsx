@@ -116,7 +116,10 @@ const About = () => {
       </section>
 
 
-      {/* Design Philosophy Section */}
+            {/* Section Separator */}
+      <div className="section-separator"></div>
+    
+    {/* Design Philosophy Section */}
       <section className="py-16 px-6 bg-muted/30">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 animate-in" style={{
