@@ -28,12 +28,7 @@ const About = () => {
                   User Experience, she is driven by curiosity about how people interact with technology and how design
                   can enable more inclusive outcomes.
                 </p>
-                <p>
-                  At EdPlus at Arizona State University, Sandrah supports the development and launch of online programs
-                  through market research, data analysis, research synthesis, and strategy. She previously worked with
-                  Rohde & Schwarz Asia, where she helped streamline the design process for a network analytics web
-                  application by aligning technical teams around user needs.
-                </p>
+                <p>At EdPlus at Arizona State University, Sandrah supports the development and launch of online programs through market research, data analysis, research synthesis, and strategy. She previously worked with Rohde & Schwarz Asia, where she worked with cross-functional teams and helped streamline the design process for a network analytics web application.</p>
                 <p>
                   Her experience also includes research with the World Bank's DE JURE initiative, where she explored the
                   role of artificial intelligence in judicial systems, and fieldwork with Digital Matatus, a
@@ -120,7 +115,7 @@ const About = () => {
       <div className="section-separator"></div>
     
     {/* Design Philosophy Section */}
-      <section className="py-16 px-6 bg-muted/30">
+      <section className="py-16 px-6 bg-destructive-foreground">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 animate-in" style={{
           animationDelay: "0.3s"
@@ -146,10 +141,10 @@ const About = () => {
             icon: "🧘",
             title: "Cooldown",
             description: "Evaluation and feedback, pausing to assess outcomes and recovering insights for the next cycle of growth."
-          }].map((phase, index) => <div key={index} className="bg-background rounded-2xl p-6 hover:scale-105 transition-transform duration-300 animate-in" style={{
+          }].map((phase, index) => <div key={index} style={{
             animationDelay: `${0.4 + index * 0.1}s`
-          }}>
-                <div className="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-4 text-2xl">
+          }} className="rounded-2xl p-6 hover:scale-105 transition-transform duration-300 animate-in bg-sidebar">
+                <div className="w-14 h-14 rounded-xl flex items-center justify-center mb-4 text-2xl bg-muted">
                   {phase.icon}
                 </div>
                 <h3 className="font-bold text-lg mb-3">{phase.title}</h3>
@@ -160,15 +155,7 @@ const About = () => {
           <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed animate-in" style={{
           animationDelay: "0.8s"
         }}>
-            <p>
-              I approach research and design the same way I approach my workouts: with curiosity, structure, and
-              adaptability. Every project is a training cycle, a macrocycle built from smaller mesocycles and
-              microcycles, each contributing to a larger goal. Before diving into the heavy lifts of research and
-              prototyping, I begin with a warm-up, understanding the context, defining the challenge, and stretching my
-              perspective to uncover the "how might we" question at the heart of the problem. Just like in fitness,
-              skipping the warm-up can lead to injury; in design, it risks building on assumptions, overlooking critical
-              insights, and developing blind spots that limit both creativity and impact.
-            </p>
+            <p>I approach research and design the same way I approach my workouts: with curiosity, structure, and adaptability. Every project is a training cycle, a macrocycle built from smaller mesocycles and microcycles, each contributing to a larger goal. Before diving into the heavy lifts of research and prototyping, I begin with a warm-up, understanding the context, defining the challenge, and stretching my perspective to uncover the "how might we" question at the heart of the problem. Just like in fitness, skipping the warm-up can lead to injury; in research and design, it risks building on assumptions, overlooking critical insights, and developing blind spots that limit both creativity and impact.</p>
             <p>
               The workout itself is where intention meets effort. Every phase, whether it's research, ideation, or
               testing, demands focus and discipline. I treat each iteration of the design process as an opportunity to
