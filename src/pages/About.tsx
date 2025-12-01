@@ -10,7 +10,7 @@ const About = () => {
       {/* Page Subtitle */}
       <div className="pt-32 pb-8 px-6">
         <div className="container mx-auto max-w-4xl">
-          <h3 className="text-xl md:text-2xl text-center text-muted-foreground font-normal leading-relaxed">
+          <h3 className="text-xl md:text-2xl text-center text-foreground font-bold leading-relaxed animate-fade-in">
             Designing with curiosity, powered by research, and grounded in real human stories.
           </h3>
         </div>
