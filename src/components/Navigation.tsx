@@ -79,7 +79,7 @@ const Navigation = () => {
               >
                 <Linkedin className="w-5 h-5" />
               </a>
-              <Button asChild size="sm">
+              <Button asChild={location.pathname !== "/contact"} size="sm" disabled={location.pathname === "/contact"}>
                 <Link to="/contact">Let's Collaborate</Link>
               </Button>
             </div>
