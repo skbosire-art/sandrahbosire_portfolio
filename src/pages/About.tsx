@@ -40,6 +40,21 @@ const About = () => {
                   problems into actionable, user-focused solutions.
                 </p>
               </div>
+              
+              <Button 
+                asChild 
+                className="mt-8 w-full sm:w-auto"
+                size="lg"
+              >
+                <a 
+                  href="/Kwamboka_Bosire_Resume.pdf" 
+                  download
+                  className="inline-flex items-center gap-2"
+                >
+                  <Download className="h-4 w-4" />
+                  Download Resume
+                </a>
+              </Button>
             </div>
           </div>
         </div>
@@ -209,21 +224,6 @@ const About = () => {
                   striving for progress over perfection.
                 </p>
               </div>
-              
-              <Button 
-                asChild 
-                className="mt-8 w-full sm:w-auto"
-                size="lg"
-              >
-                <a 
-                  href="/Kwamboka_Bosire_Resume.pdf" 
-                  download
-                  className="inline-flex items-center gap-2"
-                >
-                  <Download className="h-4 w-4" />
-                  Download Resume
-                </a>
-              </Button>
             </div>
       </section>
 
