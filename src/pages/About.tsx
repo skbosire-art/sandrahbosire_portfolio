@@ -134,8 +134,8 @@ const About = () => {
                   <h3 className="font-bold text-lg">Warm-Up</h3>
                 </div>
               </AccordionTrigger>
+              <p className="text-muted-foreground leading-relaxed pb-4">Understanding context, defining the challenge, and stretching perspective to uncover the core problem before diving into solutions.</p>
               <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p className="mb-4">Understanding context, defining the challenge, and stretching perspective to uncover the core problem before diving into solutions.</p>
                 <p>Before diving into the heavy lifts of research and prototyping, I begin with a warm-up, understanding the context, defining the challenge, and stretching my perspective to uncover the "how might we" question at the heart of the problem. Just like in fitness, skipping the warm-up can lead to injury; in research and design, it risks building on assumptions, overlooking critical insights, and developing blind spots that limit both creativity and impact.</p>
               </AccordionContent>
             </AccordionItem>
@@ -147,8 +147,8 @@ const About = () => {
                   <h3 className="font-bold text-lg">The Workout</h3>
                 </div>
               </AccordionTrigger>
+              <p className="text-muted-foreground leading-relaxed pb-4">Where intention meets effort—research, ideation, and testing with focus and discipline, refining with each iteration.</p>
               <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p className="mb-4">Where intention meets effort—research, ideation, and testing with focus and discipline, refining with each iteration.</p>
                 <p>The workout itself is where intention meets effort. Every phase, whether it's research, ideation, or testing, demands focus and discipline. I treat each iteration of the design process as an opportunity to refine form and build strength, gathering data, synthesizing insights, prototyping, and iterating. However, I've learned that progress isn't solely about intensity; it's about consistency, balance, and awareness. Just as every movement in the gym contributes to total performance, every small design decision shapes the overall user experience.</p>
               </AccordionContent>
             </AccordionItem>
@@ -160,8 +160,8 @@ const About = () => {
                   <h3 className="font-bold text-lg">Accessory Work</h3>
                 </div>
               </AccordionTrigger>
+              <p className="text-muted-foreground leading-relaxed pb-4">Reflective work that strengthens the foundation—documenting findings, revisiting assumptions, and refining systems.</p>
               <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p className="mb-4">Reflective work that strengthens the foundation—documenting findings, revisiting assumptions, and refining systems.</p>
                 <p>In training, accessory work strengthens the smaller muscles that support the bigger lifts; in design, it represents the reflective work, documenting findings, revisiting assumptions, and refining systems that support innovation. These moments of reflection ensure that the process remains human-centered, adaptive, and sustainable.</p>
               </AccordionContent>
             </AccordionItem>
@@ -173,8 +173,8 @@ const About = () => {
                   <h3 className="font-bold text-lg">Cooldown</h3>
                 </div>
               </AccordionTrigger>
+              <p className="text-muted-foreground leading-relaxed pb-4">Evaluation and feedback, pausing to assess outcomes and recovering insights for the next cycle of growth.</p>
               <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p className="mb-4">Evaluation and feedback, pausing to assess outcomes and recovering insights for the next cycle of growth.</p>
                 <p>The cooldown mirrors evaluation and feedback: pausing to breathe, assessing outcomes, and recovering insights for the next cycle. Through this rhythm of warm-up, workout, accessory work, and cooldown, I've learned that design, like fitness, is a continuous practice of growth. Each project builds endurance, empathy, and clarity of thought. Whether I'm developing UX strategies, conducting research, or designing for impact, I approach every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always striving for progress over perfection.</p>
               </AccordionContent>
             </AccordionItem>
