@@ -19,22 +19,22 @@ const Contact = () => {
           </div>
 
           {/* Content Grid - Form and Steps side by side */}
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-12 items-stretch">
             <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
               <ContactForm />
             </div>
             
-            <div className="relative space-y-8 pl-2">
+            <div className="relative flex flex-col justify-between py-4 pl-2 min-h-[600px]">
               {/* Vertical connecting line */}
-              <div className="absolute left-8 top-6 bottom-6 w-0.5 bg-border" />
+              <div className="absolute left-8 top-10 bottom-10 w-0.5 bg-border" />
               
               <div className="flex gap-4 items-start relative z-10">
                 <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border-4 border-background">
                   <span className="text-lg font-bold text-primary">01</span>
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold mb-1">Discovery Call</h3>
-                  <p className="text-muted-foreground">Let's discuss your project goals</p>
+                  <h3 className="text-lg font-semibold mb-2">Discovery Call</h3>
+                  <p className="text-muted-foreground">Let's discuss your project goals and understand your vision. We'll explore your requirements and define success metrics.</p>
                 </div>
               </div>
               
@@ -43,8 +43,8 @@ const Contact = () => {
                   <span className="text-lg font-bold text-secondary">02</span>
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold mb-1">Research & Strategy</h3>
-                  <p className="text-muted-foreground">Deep dive into user needs</p>
+                  <h3 className="text-lg font-semibold mb-2">Research & Strategy</h3>
+                  <p className="text-muted-foreground">Deep dive into user needs and market research. We'll develop a comprehensive strategy tailored to your audience.</p>
                 </div>
               </div>
               
@@ -53,8 +53,8 @@ const Contact = () => {
                   <span className="text-lg font-bold text-accent">03</span>
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold mb-1">Design & Deliver</h3>
-                  <p className="text-muted-foreground">Bring your vision to life</p>
+                  <h3 className="text-lg font-semibold mb-2">Design & Deliver</h3>
+                  <p className="text-muted-foreground">Bring your vision to life with beautiful designs and seamless implementation. We'll iterate until perfection.</p>
                 </div>
               </div>
             </div>
