@@ -24,9 +24,12 @@ const Contact = () => {
               <ContactForm />
             </div>
             
-            <div className="space-y-6">
-              <div className="flex gap-4 items-start">
-                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+            <div className="relative space-y-8 pl-2">
+              {/* Vertical connecting line */}
+              <div className="absolute left-8 top-6 bottom-6 w-0.5 bg-border" />
+              
+              <div className="flex gap-4 items-start relative z-10">
+                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border-4 border-background">
                   <span className="text-lg font-bold text-primary">01</span>
                 </div>
                 <div>
@@ -35,8 +38,8 @@ const Contact = () => {
                 </div>
               </div>
               
-              <div className="flex gap-4 items-start">
-                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center">
+              <div className="flex gap-4 items-start relative z-10">
+                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center border-4 border-background">
                   <span className="text-lg font-bold text-secondary">02</span>
                 </div>
                 <div>
@@ -45,8 +48,8 @@ const Contact = () => {
                 </div>
               </div>
               
-              <div className="flex gap-4 items-start">
-                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center">
+              <div className="flex gap-4 items-start relative z-10">
+                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center border-4 border-background">
                   <span className="text-lg font-bold text-accent">03</span>
                 </div>
                 <div>
