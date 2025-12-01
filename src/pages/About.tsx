@@ -2,6 +2,12 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 const About = () => {
   return <div className="min-h-screen">
       <Navigation />
@@ -120,66 +126,72 @@ const About = () => {
           <div className="text-center mb-12 animate-in" style={{
           animationDelay: "0.3s"
         }}>
-            
             <h2 className="text-4xl font-bold">My Approach</h2>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-            {[{
-            icon: "🏃",
-            title: "Warm-Up",
-            description: "Understanding context, defining the challenge, and stretching perspective to uncover the core problem before diving into solutions."
-          }, {
-            icon: "💪",
-            title: "The Workout",
-            description: "Where intention meets effort—research, ideation, and testing with focus and discipline, refining with each iteration."
-          }, {
-            icon: "🔧",
-            title: "Accessory Work",
-            description: "Reflective work that strengthens the foundation—documenting findings, revisiting assumptions, and refining systems."
-          }, {
-            icon: "🧘",
-            title: "Cooldown",
-            description: "Evaluation and feedback, pausing to assess outcomes and recovering insights for the next cycle of growth."
-          }].map((phase, index) => <div key={index} style={{
-            animationDelay: `${0.4 + index * 0.1}s`
-          }} className="rounded-2xl p-6 hover:scale-105 transition-transform duration-300 animate-in bg-sidebar">
-                <div className="w-14 h-14 rounded-xl flex items-center justify-center mb-4 text-2xl bg-muted">
-                  {phase.icon}
-                </div>
-                <h3 className="font-bold text-lg mb-3">{phase.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{phase.description}</p>
-              </div>)}
-          </div>
-
-          <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed animate-in" style={{
-          animationDelay: "0.8s"
+          <Accordion type="single" collapsible className="w-full space-y-4 animate-in" style={{
+          animationDelay: "0.4s"
         }}>
-            <p>I approach research and design the same way I approach my workouts: with curiosity, structure, and adaptability. Every project is a training cycle, a macrocycle built from smaller mesocycles and microcycles, each contributing to a larger goal. Before diving into the heavy lifts of research and prototyping, I begin with a warm-up, understanding the context, defining the challenge, and stretching my perspective to uncover the "how might we" question at the heart of the problem. Just like in fitness, skipping the warm-up can lead to injury; in research and design, it risks building on assumptions, overlooking critical insights, and developing blind spots that limit both creativity and impact.</p>
-            <p>
-              The workout itself is where intention meets effort. Every phase, whether it's research, ideation, or
-              testing, demands focus and discipline. I treat each iteration of the design process as an opportunity to
-              refine form and build strength, gathering data, synthesizing insights, prototyping, and iterating.
-              However, I've learned that progress isn't solely about intensity; it's about consistency, balance, and
-              awareness. Just as every movement in the gym contributes to total performance, every small design decision
-              shapes the overall user experience.
-            </p>
-            <p>
-              Then come the accessory work and cooldown, the often-overlooked yet essential stages that sustain growth.
-              In training, accessory work strengthens the smaller muscles that support the bigger lifts; in design, it
-              represents the reflective work, documenting findings, revisiting assumptions, and refining systems that
-              support innovation. The cooldown mirrors evaluation and feedback: pausing to breathe, assessing outcomes,
-              and recovering insights for the next cycle. These moments of reflection ensure that the process remains
-              human-centered, adaptive, and sustainable.
-            </p>
-            <p>
-              Through this rhythm of warm-up, workout, accessory work, and cooldown, I've learned that design, like
-              fitness, is a continuous practice of growth. Each project builds endurance, empathy, and clarity of
-              thought. Whether I'm developing UX strategies, conducting research, or designing for impact, I approach
-              every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always
-              striving for progress over perfection.
-            </p>
-          </div>
+            <AccordionItem value="warmup" className="border-none bg-sidebar rounded-2xl px-6">
+              <AccordionTrigger className="hover:no-underline py-6">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
+                    🏃
+                  </div>
+                  <h3 className="font-bold text-lg">Warm-Up</h3>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
+                <p className="mb-4">Understanding context, defining the challenge, and stretching perspective to uncover the core problem before diving into solutions.</p>
+                <p>Before diving into the heavy lifts of research and prototyping, I begin with a warm-up, understanding the context, defining the challenge, and stretching my perspective to uncover the "how might we" question at the heart of the problem. Just like in fitness, skipping the warm-up can lead to injury; in research and design, it risks building on assumptions, overlooking critical insights, and developing blind spots that limit both creativity and impact.</p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="workout" className="border-none bg-sidebar rounded-2xl px-6">
+              <AccordionTrigger className="hover:no-underline py-6">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
+                    💪
+                  </div>
+                  <h3 className="font-bold text-lg">The Workout</h3>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
+                <p className="mb-4">Where intention meets effort—research, ideation, and testing with focus and discipline, refining with each iteration.</p>
+                <p>The workout itself is where intention meets effort. Every phase, whether it's research, ideation, or testing, demands focus and discipline. I treat each iteration of the design process as an opportunity to refine form and build strength, gathering data, synthesizing insights, prototyping, and iterating. However, I've learned that progress isn't solely about intensity; it's about consistency, balance, and awareness. Just as every movement in the gym contributes to total performance, every small design decision shapes the overall user experience.</p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="accessory" className="border-none bg-sidebar rounded-2xl px-6">
+              <AccordionTrigger className="hover:no-underline py-6">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
+                    🔧
+                  </div>
+                  <h3 className="font-bold text-lg">Accessory Work</h3>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
+                <p className="mb-4">Reflective work that strengthens the foundation—documenting findings, revisiting assumptions, and refining systems.</p>
+                <p>In training, accessory work strengthens the smaller muscles that support the bigger lifts; in design, it represents the reflective work, documenting findings, revisiting assumptions, and refining systems that support innovation. These moments of reflection ensure that the process remains human-centered, adaptive, and sustainable.</p>
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="cooldown" className="border-none bg-sidebar rounded-2xl px-6">
+              <AccordionTrigger className="hover:no-underline py-6">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
+                    🧘
+                  </div>
+                  <h3 className="font-bold text-lg">Cooldown</h3>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
+                <p className="mb-4">Evaluation and feedback, pausing to assess outcomes and recovering insights for the next cycle of growth.</p>
+                <p>The cooldown mirrors evaluation and feedback: pausing to breathe, assessing outcomes, and recovering insights for the next cycle. Through this rhythm of warm-up, workout, accessory work, and cooldown, I've learned that design, like fitness, is a continuous practice of growth. Each project builds endurance, empathy, and clarity of thought. Whether I'm developing UX strategies, conducting research, or designing for impact, I approach every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always striving for progress over perfection.</p>
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
         </div>
       </section>
 
