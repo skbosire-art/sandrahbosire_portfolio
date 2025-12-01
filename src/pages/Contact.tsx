@@ -18,8 +18,12 @@ const Contact = () => {
             </p>
           </div>
 
-          {/* Content Grid - Steps and Form side by side */}
+          {/* Content Grid - Form and Steps side by side */}
           <div className="grid md:grid-cols-2 gap-12 items-start">
+            <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
+              <ContactForm />
+            </div>
+            
             <div className="space-y-6">
               <div className="flex gap-4 items-start">
                 <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
@@ -50,10 +54,6 @@ const Contact = () => {
                   <p className="text-muted-foreground">Bring your vision to life</p>
                 </div>
               </div>
-            </div>
-            
-            <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
-              <ContactForm />
             </div>
           </div>
         </div>
