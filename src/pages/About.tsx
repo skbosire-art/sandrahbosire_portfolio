@@ -11,14 +11,14 @@ const About = () => {
             {/* Hero Image */}
             <div className="animate-in">
               <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 sticky top-32">
-                <img alt="Sandrah Bosire" className="w-full h-full object-cover" src="/lovable-uploads/3a2a924a-419b-407f-a780-e6efdb3d970d.jpg" />
+                <img alt="Sandrah Bosire" className="w-full h-full object-cover" src="/lovable-uploads/931c6541-17af-4277-8bfc-c2099d7be184.jpg" />
               </div>
             </div>
             
             {/* About Content */}
             <div className="animate-in" style={{
-              animationDelay: "0.1s"
-            }}>
+            animationDelay: "0.1s"
+          }}>
               <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
                 <p>
                   Sandrah Bosire is a designer and researcher passionate about the intersection of research, 
@@ -26,12 +26,7 @@ const About = () => {
                   Master of Science in User Experience, she is driven by curiosity about how people interact 
                   with technology and how design can enable more inclusive outcomes.
                 </p>
-                <p>
-                  At EdPlus at Arizona State University, Sandrah supports the development and launch of online 
-                  programs through data analysis, research synthesis, and strategy. She previously worked with 
-                  Rohde & Schwarz Asia, where she helped streamline the design process for a network analytics 
-                  web application by aligning technical teams around user needs.
-                </p>
+                <p>At EdPlus at Arizona State University, Sandrah supports the development and launch of online programs through market research, data analysis, research synthesis, and strategy. She previously worked with Rohde & Schwarz Asia, where she helped streamline the design process for a network analytics web application by aligning technical teams around user needs.</p>
                 <p>
                   Her experience also includes research with the World Bank's DE JURE initiative, where she 
                   explored the role of artificial intelligence in judicial systems, and fieldwork with Digital 
