@@ -64,16 +64,16 @@ const About = () => {
                 <img alt="Gallery image 2" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/8bacd5d9-66ee-44a7-886d-606c323a841d.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-secondary/20">
-                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=600&fit=crop" alt="Gallery image 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <img alt="Gallery image 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/3497523f-db83-4551-ab79-595cb91f3fd4.jpg" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=600&fit=crop" alt="Gallery image 4" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <img alt="Gallery image 4" src="/lovable-uploads/6f1a78f1-5b01-4e7f-9095-64a82b03726c.jpg" className="w-full h-full hover:scale-110 transition-transform duration-500 object-scale-down" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
-                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&h=600&fit=crop" alt="Gallery image 5" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <img alt="Gallery image 5" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/a42df216-92d9-413a-955c-a57963c72fc6.png" />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
-                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&h=600&fit=crop" alt="Gallery image 6" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <img alt="Gallery image 6" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/b26ea8e1-615e-4b91-9b2a-c26acdfb0c95.png" />
               </div>
             </div>
           </div>
