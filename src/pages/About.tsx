@@ -7,10 +7,10 @@ const About = () => {
       {/* Hero Image and About Content Section */}
       <section className="pt-32 pb-12 px-6">
         <div className="container mx-auto max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
             {/* Hero Image */}
-            <div className="animate-in">
-              <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 sticky top-32">
+            <div className="animate-in h-full">
+              <div className="h-full rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 sticky top-32">
                 <img alt="Sandrah Bosire" className="w-full h-full object-cover" src="/lovable-uploads/931c6541-17af-4277-8bfc-c2099d7be184.jpg" />
               </div>
             </div>
@@ -46,6 +46,31 @@ const About = () => {
       {/* Section Separator */}
       <div className="section-separator"></div>
 
+      {/* Personal Section */}
+      <section className="py-12 px-6">
+        <div className="container mx-auto max-w-4xl">
+          <div className="animate-in" style={{
+          animationDelay: "0.3s"
+        }}>
+            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
+              <p>
+                Beyond her professional work, Sandrah is a fitness enthusiast who brings the same discipline 
+                and adaptability from her workouts into her design process. She views every project as a 
+                training cycle—starting with preparation and research, moving through the intensity of design 
+                and iteration, and ending with reflection and refinement. This rhythm helps her maintain a 
+                thoughtful, balanced approach to creativity and problem-solving.
+              </p>
+              <p>
+                Outside of work, Sandrah loves to travel and explore new cultures. She is an avid cook who 
+                enjoys experimenting with dishes, though she admits baking is less forgiving and not her 
+                preferred outlet. Her curiosity about people and places informs her practice and motivates 
+                her to create design that supports real-world needs and meaningful impact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Image Gallery Section */}
       <section className="py-16 px-6">
         <div className="container mx-auto max-w-6xl">
@@ -71,31 +96,6 @@ const About = () => {
               <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
                 <img alt="Gallery image 6" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/b26ea8e1-615e-4b91-9b2a-c26acdfb0c95.png" />
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Personal Section */}
-      <section className="py-12 px-6">
-        <div className="container mx-auto max-w-4xl">
-          <div className="animate-in" style={{
-          animationDelay: "0.3s"
-        }}>
-            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
-              <p>
-                Beyond her professional work, Sandrah is a fitness enthusiast who brings the same discipline 
-                and adaptability from her workouts into her design process. She views every project as a 
-                training cycle—starting with preparation and research, moving through the intensity of design 
-                and iteration, and ending with reflection and refinement. This rhythm helps her maintain a 
-                thoughtful, balanced approach to creativity and problem-solving.
-              </p>
-              <p>
-                Outside of work, Sandrah loves to travel and explore new cultures. She is an avid cook who 
-                enjoys experimenting with dishes, though she admits baking is less forgiving and not her 
-                preferred outlet. Her curiosity about people and places informs her practice and motivates 
-                her to create design that supports real-world needs and meaningful impact.
-              </p>
             </div>
           </div>
         </div>
