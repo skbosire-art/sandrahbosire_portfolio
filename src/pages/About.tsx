@@ -2,12 +2,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 const About = () => {
   return <div className="min-h-screen">
       <Navigation />
@@ -135,9 +130,7 @@ const About = () => {
             <AccordionItem value="warmup" className="border-none bg-sidebar rounded-2xl px-6">
               <AccordionTrigger className="hover:no-underline py-6">
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
-                    🏃
-                  </div>
+                  
                   <h3 className="font-bold text-lg">Warm-Up</h3>
                 </div>
               </AccordionTrigger>
@@ -150,9 +143,7 @@ const About = () => {
             <AccordionItem value="workout" className="border-none bg-sidebar rounded-2xl px-6">
               <AccordionTrigger className="hover:no-underline py-6">
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
-                    💪
-                  </div>
+                  
                   <h3 className="font-bold text-lg">The Workout</h3>
                 </div>
               </AccordionTrigger>
@@ -165,9 +156,7 @@ const About = () => {
             <AccordionItem value="accessory" className="border-none bg-sidebar rounded-2xl px-6">
               <AccordionTrigger className="hover:no-underline py-6">
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
-                    🔧
-                  </div>
+                  
                   <h3 className="font-bold text-lg">Accessory Work</h3>
                 </div>
               </AccordionTrigger>
@@ -180,9 +169,7 @@ const About = () => {
             <AccordionItem value="cooldown" className="border-none bg-sidebar rounded-2xl px-6">
               <AccordionTrigger className="hover:no-underline py-6">
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl bg-muted">
-                    🧘
-                  </div>
+                  
                   <h3 className="font-bold text-lg">Cooldown</h3>
                 </div>
               </AccordionTrigger>
