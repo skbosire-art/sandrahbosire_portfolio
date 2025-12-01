@@ -79,7 +79,7 @@ const Navigation = () => {
                 <Linkedin className="w-5 h-5" />
               </a>
               <Button asChild size="sm">
-                <Link to="/contact">Contact Us</Link>
+                <Link to="/contact">Let's Collaborate</Link>
               </Button>
             </div>
           </div>
