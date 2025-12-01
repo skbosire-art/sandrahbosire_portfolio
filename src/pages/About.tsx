@@ -115,35 +115,6 @@ const About = () => {
         </div>
       </section>
 
-      {/* Section Separator */}
-      <div className="section-separator"></div>
-
-      {/* Skills Section */}
-      <section className="py-16 px-6">
-        <div className="container mx-auto max-w-4xl">
-          <div className="text-center mb-12 animate-in" style={{
-          animationDelay: "0.2s"
-        }}>
-            <p className="text-accent font-semibold mb-2 uppercase tracking-wider text-sm">Skills</p>
-            <h2 className="text-4xl font-bold mb-4">Tools & Expertise</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              I've developed a versatile skill set that allows me to tackle projects end-to-end, from initial research
-              through final design delivery.
-            </p>
-          </div>
-
-          <div className="flex flex-wrap gap-3 justify-center animate-in" style={{
-          animationDelay: "0.3s"
-        }}>
-            {["Figma", "Miro", "Illustrator", "Photoshop", "Lightroom", "InDesign", "Jira", "Notion"].map((skill, index) => <span key={index} className="px-6 py-3 bg-muted rounded-full text-foreground font-medium hover:bg-accent hover:text-accent-foreground transition-colors duration-300">
-                  {skill}
-                </span>)}
-          </div>
-        </div>
-      </section>
-
-      {/* Section Separator */}
-      <div className="section-separator"></div>
 
       {/* Design Philosophy Section */}
       <section className="py-16 px-6 bg-muted/30">
