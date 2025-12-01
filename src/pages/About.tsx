@@ -120,7 +120,7 @@ const About = () => {
           <div className="text-center mb-12 animate-in" style={{
           animationDelay: "0.3s"
         }}>
-            <p className="text-accent font-semibold mb-2 uppercase tracking-wider text-sm">My Approach</p>
+            
             <h2 className="text-4xl font-bold">My Approach</h2>
           </div>
 
