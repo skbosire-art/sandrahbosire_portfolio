@@ -54,7 +54,7 @@ const About = () => {
             {/* Hero Image */}
             <div className="animate-in h-full">
               <div className="h-full rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 sticky top-32">
-                <img alt="Sandrah Bosire standing next to a canal in Amsterdam" src="/lovable-uploads/931c6541-17af-4277-8bfc-c2099d7be184.jpg" className="w-full h-full object-contain" />
+                <img alt="Sandrah Bosire standing next to a canal in Amsterdam" src="/lovable-uploads/931c6541-17af-4277-8bfc-c2099d7be184.jpg" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
