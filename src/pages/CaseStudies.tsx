@@ -81,7 +81,7 @@ const CaseStudies = () => {
             {projects.map((project, index) => (
               <Link to={project.link} key={index}>
                 <Card 
-                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer"
+                  className={`overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer ${project.comingSoon ? 'opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0' : ''}`}
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
                   <div className="aspect-video overflow-hidden relative">
