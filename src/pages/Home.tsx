@@ -105,7 +105,7 @@ const Home = () => {
 
             {/* Project 2 */}
             <Link to="/case-studies/lasercraft">
-              <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.1s" }}>
+              <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0" style={{ animationDelay: "0.1s" }}>
                 <div className="aspect-video overflow-hidden relative">
                   <img
                     src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
@@ -137,7 +137,7 @@ const Home = () => {
 
             {/* Project 3 */}
             <Link to="/case-studies/shambatech">
-              <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.2s" }}>
+              <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0" style={{ animationDelay: "0.2s" }}>
                 <div className="aspect-video overflow-hidden relative">
                   <img
                     src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
@@ -168,7 +168,7 @@ const Home = () => {
 
             {/* Project 4 */}
             <Link to="/case-studies/de-jure">
-              <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.3s" }}>
+              <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0" style={{ animationDelay: "0.3s" }}>
                 <div className="aspect-video overflow-hidden relative">
                   <img
                     src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop"
