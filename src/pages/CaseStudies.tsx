@@ -77,11 +77,11 @@ const CaseStudies = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 items-stretch">
             {projects.map((project, index) => (
               <Link to={project.link} key={index}>
                 <Card 
-                  className={`overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer ${project.comingSoon ? 'opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0' : ''}`}
+                  className={`overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer h-full flex flex-col ${project.comingSoon ? 'opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0' : ''}`}
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
                   <div className="aspect-video overflow-hidden relative">
@@ -105,7 +105,7 @@ const CaseStudies = () => {
                       {project.description}
                     </CardDescription>
                   </CardHeader>
-                  <CardContent>
+                  <CardContent className="mt-auto">
                     <div className="flex flex-wrap gap-2">
                       {project.tags.map((tag) => (
                         <Badge key={tag} variant="secondary">
