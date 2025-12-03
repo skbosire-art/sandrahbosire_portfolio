@@ -14,6 +14,7 @@ const CaseStudies = () => {
       image: designDecadesCover,
       year: "2025",
       link: "/case-studies/design-through-decades",
+      comingSoon: false,
     },
     {
       title: "LaserCraft from flat to form",
@@ -22,6 +23,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop",
       year: "2025",
       link: "/case-studies/lasercraft",
+      comingSoon: true,
     },
     {
       title: "ShambaTech",
@@ -30,6 +32,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=400&fit=crop",
       year: "2023",
       link: "/case-studies/shambatech",
+      comingSoon: true,
     },
     {
       title: "De Jure Website",
@@ -38,6 +41,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop",
       year: "2023",
       link: "/case-studies/de-jure",
+      comingSoon: true,
     },
     {
       title: "E-Masomo",
@@ -46,6 +50,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&h=400&fit=crop",
       year: "2022",
       link: "/case-studies/e-masomo",
+      comingSoon: true,
     },
     {
       title: "Automated Water Pumping System",
@@ -54,6 +59,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop",
       year: "2022",
       link: "/case-studies/water-pumping",
+      comingSoon: true,
     },
   ];
 
@@ -78,12 +84,17 @@ const CaseStudies = () => {
                   className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
-                  <div className="aspect-video overflow-hidden">
+                  <div className="aspect-video overflow-hidden relative">
                     <img
                       src={project.image}
                       alt={project.title}
                       className="w-full h-full object-cover transition-smooth hover:scale-105"
                     />
+                    {project.comingSoon && (
+                      <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">
+                        Coming Soon
+                      </Badge>
+                    )}
                   </div>
                   <CardHeader>
                     <div className="flex items-center justify-between mb-2">

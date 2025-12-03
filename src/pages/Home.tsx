@@ -106,12 +106,15 @@ const Home = () => {
             {/* Project 2 */}
             <Link to="/case-studies/lasercraft">
               <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.1s" }}>
-                <div className="aspect-video overflow-hidden">
+                <div className="aspect-video overflow-hidden relative">
                   <img
                     src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
                     alt="LaserCraft from flat to form"
                     className="w-full h-full object-cover transition-smooth hover:scale-105"
                   />
+                  <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">
+                    Coming Soon
+                  </Badge>
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between mb-2">
@@ -135,12 +138,15 @@ const Home = () => {
             {/* Project 3 */}
             <Link to="/case-studies/shambatech">
               <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.2s" }}>
-                <div className="aspect-video overflow-hidden">
+                <div className="aspect-video overflow-hidden relative">
                   <img
                     src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
                     alt="ShambaTech"
                     className="w-full h-full object-cover transition-smooth hover:scale-105"
                   />
+                  <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">
+                    Coming Soon
+                  </Badge>
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between mb-2">
@@ -163,12 +169,15 @@ const Home = () => {
             {/* Project 4 */}
             <Link to="/case-studies/de-jure">
               <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer" style={{ animationDelay: "0.3s" }}>
-                <div className="aspect-video overflow-hidden">
+                <div className="aspect-video overflow-hidden relative">
                   <img
                     src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop"
                     alt="DeJure"
                     className="w-full h-full object-cover transition-smooth hover:scale-105"
                   />
+                  <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">
+                    Coming Soon
+                  </Badge>
                 </div>
                 <CardHeader>
                   <div className="flex items-center justify-between mb-2">
