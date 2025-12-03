@@ -15,46 +15,6 @@ const CaseStudies = () => {
       year: "2025",
       link: "/case-studies/design-through-decades",
     },
-    {
-      title: "LaserCraft from flat to form",
-      description: "Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design with physical fabrication.",
-      tags: ["Product Design", "Innovation", "Print", "Fabrication"],
-      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop",
-      year: "2025",
-      link: "/case-studies/lasercraft",
-    },
-    {
-      title: "ShambaTech",
-      description: "How might we utilize IoT and cloud services to instill confidence in farmers when monitoring their crops?",
-      tags: ["IoT", "UX Research", "Product Design"],
-      image: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=400&fit=crop",
-      year: "2023",
-      link: "/case-studies/shambatech",
-    },
-    {
-      title: "De Jure Website",
-      description: "How might we develop a dedicated website for De Jure that establishes an independent online presence from the World Bank's main page to effectively communicate the organization's mission and achievements?",
-      tags: ["Web Design", "Information Architecture", "Stakeholder Research"],
-      image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop",
-      year: "2023",
-      link: "/case-studies/de-jure",
-    },
-    {
-      title: "E-Masomo",
-      description: "How might we address the issues concerning engagement of lecturers and instructors in the virtual classroom environment in order to enhance the interactive nature of online learning to mitigate the impact of the COVID-19 pandemic on students' educational experiences?",
-      tags: ["EdTech", "User Research", "Interactive Design"],
-      image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&h=400&fit=crop",
-      year: "2022",
-      link: "/case-studies/e-masomo",
-    },
-    {
-      title: "Automated Water Pumping System",
-      description: "How might we use IoT to automate home water pumping system in order to conserve water and electricity?",
-      tags: ["IoT", "System Design", "Sustainability"],
-      image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop",
-      year: "2022",
-      link: "/case-studies/water-pumping",
-    },
   ];
 
   return (
