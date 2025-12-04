@@ -17,6 +17,12 @@ const Contact = () => {
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Have a project in mind? I'd love to hear about it. Send me a message and let's create something amazing together.
             </p>
+            <p className="text-lg text-muted-foreground mt-4">
+              Or email me directly at{" "}
+              <a href="mailto:info@sandrahbosire.com" className="text-primary hover:underline font-medium">
+                info@sandrahbosire.com
+              </a>
+            </p>
           </div>
 
           {/* Content Grid - Form and Steps side by side */}
