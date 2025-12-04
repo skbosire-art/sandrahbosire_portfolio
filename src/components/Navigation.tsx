@@ -69,9 +69,7 @@ const Navigation = () => {
 
             <div className="flex items-center gap-4">
               <a
-                href="mailto:sandrah.bosire@example.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:info@sandrahbosire.com"
                 className="text-muted-foreground hover:text-primary transition-smooth"
                 aria-label="Email"
               >
@@ -125,9 +123,7 @@ const Navigation = () => {
 
             <div className="flex items-center gap-4 mt-4 pt-4 border-t border-border">
               <a
-                href="mailto:sandrah.bosire@example.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:info@sandrahbosire.com"
                 className="text-muted-foreground hover:text-primary transition-smooth"
                 aria-label="Email"
               >
