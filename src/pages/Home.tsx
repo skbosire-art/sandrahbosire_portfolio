@@ -14,8 +14,9 @@ const Home = () => {
     <div className="min-h-screen">
       <Navigation />
       
-      {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6">
+      <main>
+        {/* Hero Section */}
+        <section className="pt-32 pb-20 px-6">
         <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6 animate-in">
@@ -35,7 +36,7 @@ const Home = () => {
               <div className="flex gap-4 pt-4">
                 <Button 
                   size="lg"
-                  className="bg-primary hover:bg-primary/90 text-foreground font-semibold"
+                  className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
                   onClick={() => window.open('/Kwamboka_Bosire_Resume.pdf', '_blank')}
                 >
                   Download Resume <Download className="ml-2 w-5 h-5" />
@@ -210,7 +211,7 @@ const Home = () => {
       <div className="section-separator"></div>
 
       {/* Contact Form Section */}
-      <section className="py-20 px-6 bg-muted/30">
+      <section className="py-20 px-6 bg-muted">
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="space-y-8">
@@ -259,7 +260,8 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+        </section>
+      </main>
 
       <Footer />
     </div>

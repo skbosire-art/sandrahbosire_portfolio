@@ -7,8 +7,9 @@ const Contact = () => {
     <div className="min-h-screen">
       <Navigation />
       
-      {/* Contact Form Section */}
-      <section className="pt-32 pb-20 px-6 bg-muted/30">
+      <main>
+        {/* Contact Form Section */}
+        <section className="pt-32 pb-20 px-6 bg-muted">
         <div className="container mx-auto max-w-6xl">
           {/* Header Section - Centered */}
           <div className="text-center mb-16">
@@ -60,7 +61,8 @@ const Contact = () => {
             </div>
           </div>
         </div>
-      </section>
+        </section>
+      </main>
 
       <Footer />
     </div>

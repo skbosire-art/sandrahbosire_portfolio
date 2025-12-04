@@ -67,7 +67,8 @@ const CaseStudies = () => {
     <div className="min-h-screen">
       <Navigation />
       
-      <section className="pt-32 pb-20 px-6">
+      <main>
+        <section className="pt-32 pb-20 px-6">
         <div className="container mx-auto">
           <div className="mb-16 animate-in">
             <h1 className="mb-4">Case Studies</h1>
@@ -119,7 +120,8 @@ const CaseStudies = () => {
             ))}
           </div>
         </div>
-      </section>
+        </section>
+      </main>
 
       <Footer />
     </div>

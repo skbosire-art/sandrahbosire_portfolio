@@ -17,16 +17,16 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 25 40% 15%;
 
-    --primary: 35 95% 55%;
-    --primary-foreground: 25 40% 15%;
+    --primary: 35 90% 40%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 28 85% 60%;
-    --secondary-foreground: 25 40% 15%;
+    --secondary: 28 80% 42%;
+    --secondary-foreground: 0 0% 100%;
 
     --muted: 45 100% 96%;
-    --muted-foreground: 25 30% 40%;
+    --muted-foreground: 25 30% 35%;
 
-    --accent: 12 85% 55%;
+    --accent: 12 80% 40%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
