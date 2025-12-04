@@ -32,8 +32,6 @@ const Contact = () => {
             </div>
             
             <div className="relative flex flex-col justify-between py-4 pl-2 min-h-[600px]">
-              {/* Vertical connecting line */}
-              <div className="absolute left-8 top-10 bottom-10 w-1 bg-border z-0" />
               
               <div className="flex gap-4 items-start relative z-10">
                 <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border-4 border-background">
