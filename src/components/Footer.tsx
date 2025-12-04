@@ -4,7 +4,7 @@ const Footer = () => {
   const socialLinks = [
     { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
     { icon: Github, href: "https://github.com", label: "GitHub" },
-    { icon: Mail, href: "mailto:hello@example.com", label: "Email" },
+    { icon: Mail, href: "mailto:info@sandrahbosire.com", label: "Email" },
   ];
 
   return (
