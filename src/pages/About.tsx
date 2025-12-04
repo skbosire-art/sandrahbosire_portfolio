@@ -7,8 +7,9 @@ const About = () => {
   return <div className="min-h-screen">
       <Navigation />
 
-      {/* Page Subtitle */}
-      <div className="pt-24 pb-8 px-6">
+      <main>
+        {/* Page Subtitle */}
+        <div className="pt-24 pb-8 px-6">
         <div className="container mx-auto max-w-6xl">
           <h3 className="text-lg md:text-xl text-foreground font-bold leading-relaxed animate-fade-in whitespace-nowrap lg:text-4xl text-center">Designing with curiosity, 
  powered by research, and grounded in real human stories.</h3>
@@ -188,7 +189,8 @@ const About = () => {
             </AccordionItem>
           </Accordion>
         </div>
-      </section>
+        </section>
+      </main>
 
       <Footer />
     </div>;
