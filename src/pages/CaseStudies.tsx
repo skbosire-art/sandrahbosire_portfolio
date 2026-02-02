@@ -32,7 +32,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=400&fit=crop",
       year: "2023",
       link: "/case-studies/shambatech",
-      comingSoon: true,
+      comingSoon: false,
     },
     {
       title: "De Jure Website",
