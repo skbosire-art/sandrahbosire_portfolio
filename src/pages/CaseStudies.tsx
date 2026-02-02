@@ -59,7 +59,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=400&fit=crop",
       year: "2022",
       link: "/case-studies/water-pumping",
-      comingSoon: true,
+      comingSoon: false,
     },
   ];
 
