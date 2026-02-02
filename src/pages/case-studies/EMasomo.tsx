@@ -102,21 +102,21 @@ const EMasomo = () => {
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="font-bold text-primary text-xl">1</span>
                 </div>
-                <h3 className="font-semibold mb-2">Interactive System</h3>
+                <h3 className="font-semibold mb-2 text-xl">Interactive System</h3>
                 <p className="text-sm text-muted-foreground">Design an interactive system for the learner</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="font-bold text-primary text-xl">2</span>
                 </div>
-                <h3 className="font-semibold mb-2">Assessment Method</h3>
+                <h3 className="font-semibold mb-2 text-xl">Assessment Method</h3>
                 <p className="text-sm text-muted-foreground">Design an assessment method for the classes</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="font-bold text-primary text-xl">3</span>
                 </div>
-                <h3 className="font-semibold mb-2">Classroom Management</h3>
+                <h3 className="font-semibold mb-2 text-xl">Classroom Management</h3>
                 <p className="text-sm text-muted-foreground">Design a classroom management system</p>
               </div>
             </div>
@@ -131,7 +131,7 @@ const EMasomo = () => {
                   <Monitor className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Desktop Research</h2>
+                  <h2 className="font-semibold text-xl">Desktop Research</h2>
                   <p className="text-sm text-muted-foreground">Online learning landscape analysis</p>
                 </div>
               </div>
@@ -140,7 +140,7 @@ const EMasomo = () => {
                   <Users className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Interviews</h2>
+                  <h2 className="font-semibold text-xl">Interviews</h2>
                   <p className="text-sm text-muted-foreground">Direct user engagement</p>
                 </div>
               </div>
@@ -149,7 +149,7 @@ const EMasomo = () => {
                   <Eye className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Observation</h2>
+                  <h2 className="font-semibold text-xl">Observation</h2>
                   <p className="text-sm text-muted-foreground">User behavior study</p>
                 </div>
               </div>
@@ -158,7 +158,7 @@ const EMasomo = () => {
                   <LayoutGrid className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Affinity Mapping</h2>
+                  <h2 className="font-semibold text-xl">Affinity Mapping</h2>
                   <p className="text-sm text-muted-foreground">Data synthesis & patterns</p>
                 </div>
               </div>
@@ -167,7 +167,7 @@ const EMasomo = () => {
                   <UserCircle className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Persona</h2>
+                  <h2 className="font-semibold text-xl">Persona</h2>
                   <p className="text-sm text-muted-foreground">User archetype creation</p>
                 </div>
               </div>
@@ -176,7 +176,7 @@ const EMasomo = () => {
                   <ClipboardList className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Surveys</h2>
+                  <h2 className="font-semibold text-xl">Surveys</h2>
                   <p className="text-sm text-muted-foreground">Quantitative data collection</p>
                 </div>
               </div>
