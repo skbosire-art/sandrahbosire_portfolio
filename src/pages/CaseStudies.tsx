@@ -41,7 +41,7 @@ const CaseStudies = () => {
       image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop",
       year: "2023",
       link: "/case-studies/de-jure",
-      comingSoon: true,
+      comingSoon: false,
     },
     {
       title: "E-Masomo",
