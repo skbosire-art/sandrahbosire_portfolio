@@ -143,7 +143,7 @@ const DeJure = () => {
                   <Users className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h3 className="font-semibold">Stakeholder Interviews</h3>
+                  <h2 className="font-semibold">Stakeholder Interviews</h2>
                   <p className="text-sm text-muted-foreground">Direct engagement with department leadership and staff</p>
                 </div>
               </div>
