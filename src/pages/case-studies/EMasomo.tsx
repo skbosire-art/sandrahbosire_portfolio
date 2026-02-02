@@ -46,7 +46,7 @@ const EMasomo = () => {
 
           {/* Project Overview */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Project Description</h2>
+            <h4 className="text-3xl font-semibold mb-6">Project Description</h4>
             <p className="text-muted-foreground leading-relaxed">
               Amidst the disruptions caused by the COVID-19 pandemic, traditional in-person learning has given way to online education. While certain institutions smoothly embraced this shift, others encountered obstacles during the adaptation process. In response to these challenges, my friends and I initiated a personal project to design an innovative, interactive learning platform tailored to meet the diverse needs of both graduate and undergraduate students. I acted as the project lead throughout the entire process.
             </p>
@@ -54,7 +54,7 @@ const EMasomo = () => {
 
           {/* Tools Used */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Tools Used</h2>
+            <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
             <div className="flex flex-wrap gap-6">
               <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
                 <svg width="24" height="24" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -88,7 +88,7 @@ const EMasomo = () => {
 
           {/* Problem Statement */}
           <section className="mb-16 bg-muted/50 p-8 rounded-lg">
-            <h2 className="text-2xl font-semibold mb-6">Problem Statement</h2>
+            <h4 className="text-3xl font-semibold mb-6">Problem Statement</h4>
             <p className="text-lg text-muted-foreground leading-relaxed">
               The shift from traditional face-to-face learning to online education due to the COVID-19 pandemic has presented challenges for students and institutions alike. While some seamlessly transitioned to virtual platforms, others faced difficulties, leading to a widespread declaration of academic years being conducted purely online. As students strive to adapt, they grapple with creating conducive learning environments amidst household responsibilities, time-zone disparities, and the need for self-motivation. Moreover, the increase of students refraining from turning on their cameras during online classes to conserve bandwidth has resulted in reduced interactive learning. Consequently, there is a pressing need to address how to enhance interactivity in virtual classrooms that mirrors the physical experience as well as assess the engagement of lecturers and instructors in this online learning landscape.
             </p>
@@ -96,7 +96,7 @@ const EMasomo = () => {
 
           {/* Objectives */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Objectives</h2>
+            <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -124,7 +124,7 @@ const EMasomo = () => {
 
           {/* Research Methods */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Research Methods</h2>
+            <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
                 <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
@@ -185,7 +185,7 @@ const EMasomo = () => {
 
           {/* Findings from Research */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Findings from Research</h2>
+            <h4 className="text-3xl font-semibold mb-6">Findings from Research</h4>
             <div className="space-y-4">
               <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
                 <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">1</div>
@@ -234,7 +234,7 @@ const EMasomo = () => {
 
           {/* Solution */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Proposed Solution</h2>
+            <h4 className="text-3xl font-semibold mb-6">Proposed Solution</h4>
             <p className="text-muted-foreground leading-relaxed mb-6">
               The proposed solution was to design an online learning platform named E-Masomo that would cater to the specific needs of undergraduate and graduate students. Recognizing that both groups have similar yet distinct requirements, the platform would offer separate logins for each category. Furthermore, the design of E-Masomo would incorporate the features that were recommended based on user research.
             </p>
@@ -248,7 +248,7 @@ const EMasomo = () => {
 
           {/* Learnings */}
           <section className="mb-16 bg-muted/50 p-8 rounded-lg">
-            <h2 className="text-2xl font-semibold mb-6">Learnings</h2>
+            <h4 className="text-3xl font-semibold mb-6">Learnings</h4>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Online learning has provided a great deal of flexibility for learners and instructors. However, many of us have been missing out on the interactions and engagement that a physical classroom offers. Despite efforts like turning on cameras and engaging in games, it simply isn't the same as being able to experience someone's gestures and expressions in person. With the advent of COVID, online learning has undergone a lot of adaptation, and there are still many nuances to be explored in order to improve virtual interaction.
             </p>
