@@ -40,7 +40,7 @@ const DeJure = () => {
 
           {/* Project Overview */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Project Overview</h2>
+            <h4 className="text-3xl font-semibold mb-6">Project Overview</h4>
             <p className="text-muted-foreground leading-relaxed mb-6">
               During my internship at the World Bank, I was given the responsibility of designing and creating prototypes for the De Jure department's independent website. The goal was to develop a separate website that would enable easy accessibility and discovery of the department's information online.
             </p>
@@ -54,7 +54,7 @@ const DeJure = () => {
 
           {/* Tools Used */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Tools Used</h2>
+            <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
             <div className="flex flex-wrap gap-6">
               <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
                 <svg width="24" height="24" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -88,7 +88,7 @@ const DeJure = () => {
 
           {/* Problem Statement */}
           <section className="mb-16 bg-muted/50 p-8 rounded-lg">
-            <h2 className="text-2xl font-semibold mb-6">Problem Statement</h2>
+            <h4 className="text-3xl font-semibold mb-6">Problem Statement</h4>
             <p className="text-lg text-muted-foreground leading-relaxed">
               The existing De Jure content on the World Bank and DIME pages were not easily accessible and majority of the content was generic, outdated and unhelpful.
             </p>
@@ -96,7 +96,7 @@ const DeJure = () => {
 
           {/* Objectives */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Objectives</h2>
+            <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
             <p className="text-muted-foreground mb-8">
               To build a centralized presence for people with a targeted interest in justice reform to directly access the most relevant material. Create a web presence that will amplify De Jure's web presence in the following 3 ways:
             </p>
@@ -105,21 +105,21 @@ const DeJure = () => {
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="font-bold text-primary text-xl">1</span>
                 </div>
-                <h3 className="font-semibold mb-2">Make Other Players More Effective</h3>
+                <h3 className="font-semibold mb-2 text-xl">Make Other Players More Effective</h3>
                 <p className="text-sm text-muted-foreground">Enable stakeholders to leverage De Jure's resources and expertise</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="font-bold text-primary text-xl">2</span>
                 </div>
-                <h3 className="font-semibold mb-2">Spark Unexpected Connections</h3>
+                <h3 className="font-semibold mb-2 text-xl">Spark Unexpected Connections</h3>
                 <p className="text-sm text-muted-foreground">Foster meaningful collaborations across the justice reform ecosystem</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="font-bold text-primary text-xl">3</span>
                 </div>
-                <h3 className="font-semibold mb-2">Build De Jure Ethos</h3>
+                <h3 className="font-semibold mb-2 text-xl">Build De Jure Ethos</h3>
                 <p className="text-sm text-muted-foreground">Establish credibility and trust in the justice reform space</p>
               </div>
             </div>
@@ -127,14 +127,14 @@ const DeJure = () => {
 
           {/* Research Methods */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Research Methods</h2>
+            <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
             <div className="grid md:grid-cols-2 gap-6 mb-8 text-lg">
               <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
                 <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
                   <Monitor className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h3 className="font-semibold">Desktop Research</h3>
+                  <h3 className="font-semibold text-xl">Desktop Research</h3>
                   <p className="text-sm text-muted-foreground">Analysis of existing content and competitor sites</p>
                 </div>
               </div>
@@ -143,7 +143,7 @@ const DeJure = () => {
                   <Users className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h3 className="font-semibold">Stakeholder Interviews</h3>
+                  <h3 className="font-semibold text-xl">Stakeholder Interviews</h3>
                   <p className="text-sm text-muted-foreground">Direct engagement with department leadership and staff</p>
                 </div>
               </div>
@@ -155,7 +155,7 @@ const DeJure = () => {
 
           {/* Solution */}
           <section className="mb-16">
-            <h2 className="text-2xl font-semibold mb-6">Solution</h2>
+            <h4 className="text-3xl font-semibold mb-6">Solution</h4>
             <p className="text-muted-foreground leading-relaxed mb-8">
               The proposed solution for De Jure is to create a dedicated web page. This page would consist of 5-6 content areas, each contributing to the achievement of key objectives:
             </p>
