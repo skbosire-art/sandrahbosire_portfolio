@@ -128,7 +128,7 @@ const DeJure = () => {
           {/* Research Methods */}
           <section className="mb-16">
             <h2 className="text-2xl font-semibold mb-6">Research Methods</h2>
-            <div className="grid md:grid-cols-2 gap-6 mb-8 text-xl">
+            <div className="grid md:grid-cols-2 gap-6 mb-8 text-lg">
               <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
                 <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
                   <Monitor className="w-7 h-7 text-primary" />
