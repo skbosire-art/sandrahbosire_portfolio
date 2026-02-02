@@ -128,13 +128,13 @@ const DeJure = () => {
           {/* Research Methods */}
           <section className="mb-16">
             <h2 className="text-2xl font-semibold mb-6">Research Methods</h2>
-            <div className="grid md:grid-cols-2 gap-6 mb-8">
+            <div className="grid md:grid-cols-2 gap-6 mb-8 text-xl">
               <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
                 <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
                   <Monitor className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Desktop Research</h2>
+                  <h3 className="font-semibold">Desktop Research</h3>
                   <p className="text-sm text-muted-foreground">Analysis of existing content and competitor sites</p>
                 </div>
               </div>
@@ -143,7 +143,7 @@ const DeJure = () => {
                   <Users className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="font-semibold">Stakeholder Interviews</h2>
+                  <h3 className="font-semibold">Stakeholder Interviews</h3>
                   <p className="text-sm text-muted-foreground">Direct engagement with department leadership and staff</p>
                 </div>
               </div>
