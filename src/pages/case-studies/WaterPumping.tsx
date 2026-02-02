@@ -165,61 +165,41 @@ const WaterPumping = () => {
           {/* Solution */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Solution</h4>
-            <Card>
-              <CardContent className="p-6">
-                <p className="text-lg leading-relaxed">
-                  The proposed solution suggests having two stations for the homeowner's convenience. One station would be located locally at home, allowing the homeowner to physically manipulate it. This local station would provide a hands-on approach for the homeowner to control and manage water pumping operations. On the other hand, the second station would be a remote station accessible through SMS notifications. This remote station would enable the homeowner to monitor and receive alerts about water levels from a distance, providing convenience and flexibility. With this setup, the homeowner could efficiently manage their water system both on-site and remotely, ensuring optimal water and energy conservation.
-                </p>
-              </CardContent>
-            </Card>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              The proposed solution suggests having two stations for the homeowner's convenience. One station would be located locally at home, allowing the homeowner to physically manipulate it. This local station would provide a hands-on approach for the homeowner to control and manage water pumping operations. On the other hand, the second station would be a remote station accessible through SMS notifications. This remote station would enable the homeowner to monitor and receive alerts about water levels from a distance, providing convenience and flexibility. With this setup, the homeowner could efficiently manage their water system both on-site and remotely, ensuring optimal water and energy conservation.
+            </p>
           </section>
 
           {/* Design Methods */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Design Methods</h4>
-            <Card>
-              <CardContent className="p-6">
-                <p className="text-lg leading-relaxed">
-                  The proposed solution led to a comprehensive requirements analysis for the system, followed by the creation of system design elements such as use case models, flow of events, sequence flow models, and more. These steps were taken to provide clear guidance for the systematic development of the system. A lot of iteration was involved throughout the process.
-                </p>
-              </CardContent>
-            </Card>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              The proposed solution led to a comprehensive requirements analysis for the system, followed by the creation of system design elements such as use case models, flow of events, sequence flow models, and more. These steps were taken to provide clear guidance for the systematic development of the system. A lot of iteration was involved throughout the process.
+            </p>
           </section>
 
           {/* Outcomes */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Outcomes</h4>
-            <Card>
-              <CardContent className="p-6">
-                <p className="text-lg leading-relaxed">
-                  In this water management system, a water reservoir positioned at the bottom is equipped with a pump to lift water to a topmost tank. A 2-channel relay, serving as a contact breaker between an Arduino and the pump, is employed to initiate pump activation or deactivation based on water levels. When the liquid level falls below 20%, the Arduino triggers the relay to switch on the pump and sends a GSM message alerting users that the water level is below 20%. An ultrasonic sensor within the topmost tank continually communicates the liquid level to the Arduino in percentage and is also displayed on the serial monitor. Conversely, when the water level surpasses 80%, the Arduino instructs the relay to turn off the pump and sends a message through GSM notifying the user that the pumping process has ended. Additionally, a 16*2 LCD display linked to the Arduino visually displays the current water percentage in the tank, providing a comprehensive monitoring solution for water levels. It should be noted that during the pumping process, the GSM alerts the user when the pumping reaches 50%, and users can inquire about the water level at any time by sending the word "Status."
-                </p>
-              </CardContent>
-            </Card>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              In this water management system, a water reservoir positioned at the bottom is equipped with a pump to lift water to a topmost tank. A 2-channel relay, serving as a contact breaker between an Arduino and the pump, is employed to initiate pump activation or deactivation based on water levels. When the liquid level falls below 20%, the Arduino triggers the relay to switch on the pump and sends a GSM message alerting users that the water level is below 20%. An ultrasonic sensor within the topmost tank continually communicates the liquid level to the Arduino in percentage and is also displayed on the serial monitor. Conversely, when the water level surpasses 80%, the Arduino instructs the relay to turn off the pump and sends a message through GSM notifying the user that the pumping process has ended. Additionally, a 16*2 LCD display linked to the Arduino visually displays the current water percentage in the tank, providing a comprehensive monitoring solution for water levels. It should be noted that during the pumping process, the GSM alerts the user when the pumping reaches 50%, and users can inquire about the water level at any time by sending the word "Status."
+            </p>
           </section>
 
           {/* Learnings */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Learnings</h4>
-            <Card>
-              <CardContent className="p-6">
-                <p className="text-lg leading-relaxed">
-                  In this project a contactless, easy to use ultrasonic and GSM based water level monitoring system was presented. The system took advantage of the reflective property of ultrasonic waves as well as the long distance the ultrasonic waves covers. The system was successfully designed and implemented. The system notified the user of the water level whenever it was prompted. During the pumping process it notified the user at the beginning of the pumping process, when the water level was halfway and when the tank was full.
-                </p>
-              </CardContent>
-            </Card>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              In this project a contactless, easy to use ultrasonic and GSM based water level monitoring system was presented. The system took advantage of the reflective property of ultrasonic waves as well as the long distance the ultrasonic waves covers. The system was successfully designed and implemented. The system notified the user of the water level whenever it was prompted. During the pumping process it notified the user at the beginning of the pumping process, when the water level was halfway and when the tank was full.
+            </p>
           </section>
 
           {/* Recommendations */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Recommendations</h4>
-            <Card>
-              <CardContent className="p-6">
-                <p className="text-lg leading-relaxed">
-                  Recommendations include incorporating the HC-05 Bluetooth module to enable wireless transmission of readings from the ultrasonic sensor. Additionally, integrating the system with solar power is suggested to enhance energy efficiency and reduce electricity consumption.
-                </p>
-              </CardContent>
-            </Card>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Recommendations include incorporating the HC-05 Bluetooth module to enable wireless transmission of readings from the ultrasonic sensor. Additionally, integrating the system with solar power is suggested to enhance energy efficiency and reduce electricity consumption.
+            </p>
           </section>
 
           {/* Navigation */}
