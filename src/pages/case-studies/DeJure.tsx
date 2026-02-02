@@ -4,10 +4,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, Monitor, Users } from "lucide-react";
 import { Link } from "react-router-dom";
-
 const DeJure = () => {
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Navigation />
       
       <article className="pt-32 pb-20 px-6">
@@ -37,11 +35,7 @@ const DeJure = () => {
 
           {/* Hero Image */}
           <div className="mb-16 rounded-lg overflow-hidden">
-            <img
-              src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=600&fit=crop"
-              alt="De Jure Website Project"
-              className="w-full h-auto"
-            />
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=600&fit=crop" alt="De Jure Website Project" className="w-full h-auto" />
           </div>
 
           {/* Project Overview */}
@@ -64,26 +58,28 @@ const DeJure = () => {
             <div className="flex flex-wrap gap-6">
               <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
                 <svg width="24" height="24" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE"/>
-                  <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83"/>
-                  <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262"/>
-                  <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E"/>
-                  <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF"/>
+                  <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE" />
+                  <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83" />
+                  <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262" />
+                  <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E" />
+                  <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF" />
                 </svg>
                 <span className="font-medium">Figma</span>
               </div>
               <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="24" height="24" rx="4" fill="#FFD02F"/>
-                  <path d="M6 17L9 7L12 14L15 7L18 17" stroke="#050038" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  <rect width="24" height="24" rx="4" fill="#FFD02F" />
+                  <path d="M5 8.5C5 7.11929 6.11929 6 7.5 6C8.88071 6 10 7.11929 10 8.5C10 9.88071 8.88071 11 7.5 11C6.11929 11 5 9.88071 5 8.5Z" fill="#050038" />
+                  <path d="M14 8.5C14 7.11929 15.1193 6 16.5 6C17.8807 6 19 7.11929 19 8.5C19 9.88071 17.8807 11 16.5 11C15.1193 11 14 9.88071 14 8.5Z" fill="#050038" />
+                  <path d="M9.5 15.5C9.5 14.1193 10.6193 13 12 13C13.3807 13 14.5 14.1193 14.5 15.5C14.5 16.8807 13.3807 18 12 18C10.6193 18 9.5 16.8807 9.5 15.5Z" fill="#050038" />
                 </svg>
                 <span className="font-medium">Miro</span>
               </div>
               <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#F96B13"/>
-                  <path d="M2 17L12 22L22 17" stroke="#282C33" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  <path d="M2 12L12 17L22 12" stroke="#282C33" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#F96B13" />
+                  <path d="M2 17L12 22L22 17" stroke="#282C33" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M2 12L12 17L22 12" stroke="#282C33" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
                 <span className="font-medium">Lucidchart</span>
               </div>
@@ -107,21 +103,21 @@ const DeJure = () => {
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-primary">1</span>
+                  <span className="font-bold text-primary text-xl">1</span>
                 </div>
                 <h3 className="font-semibold mb-2">Make Other Players More Effective</h3>
                 <p className="text-sm text-muted-foreground">Enable stakeholders to leverage De Jure's resources and expertise</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-primary">2</span>
+                  <span className="font-bold text-primary text-xl">2</span>
                 </div>
                 <h3 className="font-semibold mb-2">Spark Unexpected Connections</h3>
                 <p className="text-sm text-muted-foreground">Foster meaningful collaborations across the justice reform ecosystem</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-primary">3</span>
+                  <span className="font-bold text-primary text-xl">3</span>
                 </div>
                 <h3 className="font-semibold mb-2">Build De Jure Ethos</h3>
                 <p className="text-sm text-muted-foreground">Establish credibility and trust in the justice reform space</p>
@@ -210,8 +206,6 @@ const DeJure = () => {
       </article>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default DeJure;
