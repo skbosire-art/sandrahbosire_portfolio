@@ -153,13 +153,9 @@ const WaterPumping = () => {
                 </Card>
               ))}
             </div>
-            <Card className="bg-muted/50">
-              <CardContent className="p-6">
-                <p className="text-lg leading-relaxed">
-                  In my research, I extensively reviewed previous academic works and examined the solutions proposed by previous scholars. Additionally, I conducted interviews and administered questionnaires to homeowners in order to gain a better understanding of the problem at hand. Based on the information gathered, I developed a main persona to represent the target audience and used this as a foundation to devise a solution.
-                </p>
-              </CardContent>
-            </Card>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              In my research, I extensively reviewed previous academic works and examined the solutions proposed by previous scholars. Additionally, I conducted interviews and administered questionnaires to homeowners in order to gain a better understanding of the problem at hand. Based on the information gathered, I developed a main persona to represent the target audience and used this as a foundation to devise a solution.
+            </p>
           </section>
 
           {/* Solution */}
