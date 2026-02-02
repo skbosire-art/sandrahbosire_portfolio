@@ -134,7 +134,7 @@ const DeJure = () => {
                   <Monitor className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h3 className="font-semibold">Desktop Research</h3>
+                  <h2 className="font-semibold">Desktop Research</h2>
                   <p className="text-sm text-muted-foreground">Analysis of existing content and competitor sites</p>
                 </div>
               </div>
