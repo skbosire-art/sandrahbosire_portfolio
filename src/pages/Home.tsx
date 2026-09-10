@@ -50,7 +50,7 @@ const Home = () => {
                 />
               </div>
               <div className="absolute bottom-8 -left-4 bg-background border-4 border-primary rounded-2xl p-6 shadow-xl">
-                <div className="text-4xl font-bold text-primary mb-1">5+</div>
+                <div className="text-4xl font-bold text-primary mb-1">3+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </div>
             </div>
