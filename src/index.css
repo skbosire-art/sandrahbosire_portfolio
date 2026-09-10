@@ -145,21 +145,6 @@ All colors MUST be HSL.
     background-position: 0 0, 0 0, 0 0, 0 0, 0 0;
   }
 
-  .section-separator {
-    height: 4px;
-    background: linear-gradient(90deg, 
-      hsl(var(--primary)) 0%, 
-      hsl(var(--primary)) 25%, 
-      hsl(var(--accent)) 25%, 
-      hsl(var(--accent)) 50%, 
-      hsl(var(--secondary)) 50%, 
-      hsl(var(--secondary)) 75%,
-      hsl(var(--primary)) 75%,
-      hsl(var(--primary)) 100%
-    );
-    margin: 0 auto;
-  }
-
   .pattern-border {
     position: relative;
   }
@@ -200,6 +185,7 @@ All colors MUST be HSL.
       hsl(var(--primary)) 100%
     );
     margin: 0 auto;
-    max-width: 1200px;
+    max-width: 1152px;
+    padding: 0 1.5rem;
   }
 }
