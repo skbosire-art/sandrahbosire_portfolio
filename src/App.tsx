@@ -14,6 +14,7 @@ import ShambaTech from "./pages/case-studies/ShambaTech";
 import DeJure from "./pages/case-studies/DeJure";
 import EMasomo from "./pages/case-studies/EMasomo";
 import WaterPumping from "./pages/case-studies/WaterPumping";
+import SportX from "./pages/case-studies/SportX";
 
 const queryClient = new QueryClient();
 
