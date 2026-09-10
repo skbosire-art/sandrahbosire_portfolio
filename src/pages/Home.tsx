@@ -22,16 +22,13 @@ const Home = () => {
             <div className="space-y-6 animate-in">
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-2">
                 <span className="text-primary text-lg">✦</span>
-                <span className="text-sm font-medium text-accent">UX Designer & Researcher</span>
+                <span className="text-sm font-medium text-accent">UX Design · Research · SaaS · AI Products</span>
               </div>
               <h1 className="text-foreground leading-tight">
-                Crafting Intentional <span className="text-primary">Research & Design</span> That Matters
+                Building <span className="text-primary">AI products</span> people actually trust
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg">
-                Sandrah Bosire is a fitness enthusiast passionate about the intersection of research, 
-                technology, and creativity. She transforms ideas into inclusive, data-driven solutions 
-                that make a real impact, driving social change while helping organizations achieve 
-                their business goals.
+                Sandrah Bosire designs and ships end-to-end SaaS and AI-powered products, from petroglyph classification pipelines to athlete brand-deal platforms. She's a UX Engineer at ASU's AI Cloud Innovation Center and a fitness enthusiast who treats every project like a training cycle: prepare, iterate, refine.
               </p>
               <div className="flex gap-4 pt-4">
                 <Button 
@@ -53,7 +50,7 @@ const Home = () => {
                 />
               </div>
               <div className="absolute bottom-8 -left-4 bg-background border-4 border-primary rounded-2xl p-6 shadow-xl">
-                <div className="text-4xl font-bold text-primary mb-1">5+</div>
+                <div className="text-4xl font-bold text-primary mb-1">3+</div>
                 <div className="text-sm text-muted-foreground">Years of Experience</div>
               </div>
             </div>
