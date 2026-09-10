@@ -21,11 +21,11 @@ const Home = () => {
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6 animate-in">
                 <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-2">
-                  <span className="text-primary text-lg">✦</span>
                   <span className="text-sm font-medium text-accent">UX Design · Research · SaaS · AI Products</span>
                 </div>
                 <h1 className="text-foreground leading-tight">
-                  Crafting <span className="text-primary">Human_Centred Products</span> that matters
+                  Crafting <span className="text-primary">Human_Centred</span>{" "}
+                  <span className="text-primary">Products</span>that matters
                 </h1>
                 <p className="text-lg text-muted-foreground max-w-lg">
                   Sandrah Bosire fuses technical depth with UX strategy to craft end-to-end SaaS and AI-powered
