@@ -25,7 +25,7 @@ const Home = () => {
                 <span className="text-sm font-medium text-accent">UX Design · Research · SaaS · AI Products</span>
               </div>
               <h1 className="text-foreground leading-tight">
-                Fusing technical depth with UX strategy to craft data-driven AI and SaaS solutions.
+                Crafting <span className="text-primary">Intentional Products</span> that matters
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg">
                 Sandrah Bosire bridges engineering rigor and human-centered design to craft end-to-end SaaS and AI-powered products. Currently a UX Designer and Engineer at ASU's AI Cloud Innovation Center while pursuing her Master's in User Experience, she combines a Computer Science foundation with deep research to transform complex technical ideas into inclusive, data-driven solutions. A fitness enthusiast at heart, Sandrah treats every product build like a training cycle: prepare, iterate, and refine to achieve peak performance.
