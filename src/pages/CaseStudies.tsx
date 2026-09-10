@@ -61,6 +61,15 @@ const CaseStudies = () => {
       link: "/case-studies/water-pumping",
       comingSoon: false,
     },
+    {
+      title: "SportX Athlete Brand Studio",
+      description: "How might we help student-athletes discover brand partnership and career opportunities, connect with the right contacts, and confidently pitch themselves, without the process feeling like paperwork?",
+      tags: ["UX Design", "Product Strategy", "AI/SaaS"],
+      image: "https://images.unsplash.com/photo-1551958219-acbc608c6377?w=600&h=400&fit=crop",
+      year: "2026",
+      link: "/case-studies/sportx",
+      comingSoon: false,
+    },
   ];
 
   return (
