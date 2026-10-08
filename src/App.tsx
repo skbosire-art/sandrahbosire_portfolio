@@ -15,6 +15,8 @@ import DeJure from "./pages/case-studies/DeJure";
 import EMasomo from "./pages/case-studies/EMasomo";
 import WaterPumping from "./pages/case-studies/WaterPumping";
 import SportX from "./pages/case-studies/SportX";
+import CDAPetroglyph from "./pages/case-studies/CDAPetroglyph";
+import DPN from "./pages/case-studies/DPN";
 
 const queryClient = new QueryClient();
 
@@ -35,6 +37,8 @@ const App = () => (
           <Route path="/case-studies/e-masomo" element={<EMasomo />} />
           <Route path="/case-studies/water-pumping" element={<WaterPumping />} />
           <Route path="/case-studies/sportx" element={<SportX />} />
+          <Route path="/case-studies/cda-petroglyph" element={<CDAPetroglyph />} />
+          <Route path="/case-studies/dpn" element={<DPN />} />
           <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
