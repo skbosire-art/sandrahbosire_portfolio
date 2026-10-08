@@ -70,6 +70,24 @@ const CaseStudies = () => {
       link: "/case-studies/sportx",
       comingSoon: false,
     },
+    {
+      title: "Petroglyph Analyzer",
+      description: "How might we lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua?",
+      tags: ["UX Design", "AI/ML", "Research Tool"],
+      image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&h=400&fit=crop",
+      year: "2026",
+      link: "/case-studies/cda-petroglyph",
+      comingSoon: false,
+    },
+    {
+      title: "Development Process Navigator",
+      description: "How might we lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua?",
+      tags: ["UX Design", "EdTech", "Product Spec"],
+      image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
+      year: "2026",
+      link: "/case-studies/dpn",
+      comingSoon: false,
+    },
   ];
 
   return (
