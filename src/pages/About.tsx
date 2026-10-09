@@ -63,7 +63,11 @@ const About = () => {
       </section>
 
       {/* Section Separator */}
-      <div className="section-separator"></div>
+      <div className="px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="section-separator"></div>
+        </div>
+      </div>
 
       {/* Personal Section */}
       <section className="py-12 px-6">
@@ -122,7 +126,11 @@ const About = () => {
 
 
             {/* Section Separator */}
-      <div className="section-separator"></div>
+      <div className="px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="section-separator"></div>
+        </div>
+      </div>
     
     {/* Design Philosophy Section */}
       <section className="py-16 px-6 bg-destructive-foreground">
