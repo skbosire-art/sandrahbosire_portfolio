@@ -60,7 +60,7 @@ const designs = [
   {
     src: design1Asset.url,
     alt: "Two Winnie the Pooh silhouettes side by side, each drawn as a red cut outline with interior window cut paths",
-    caption: "Cut lines and peek-through windows",
+    caption: "   Cut lines and peek-through windows",
   },
   {
     src: design3Asset.url,
@@ -70,7 +70,7 @@ const designs = [
   {
     src: design2Asset.url,
     alt: "Illustrator spread with red dielines and blue line art: Winnie the Pooh, Piglet and Tigger in a hot air balloon basket above, Pooh on a tricycle carrying Piglet below",
-    caption: "Scene layer: hot air balloon and tricycle",
+    caption: "  Scene layer: hot air balloon and tricycle",
   },
 ];
 
