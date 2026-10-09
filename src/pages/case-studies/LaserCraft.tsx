@@ -61,11 +61,11 @@ const LaserCraft = () => {
               </p>
             </header>
 
-            <div className="mb-16 flex justify-center">
+            <div className="mb-16">
               <img
                 src={coverAsset.url}
-                alt="Cover of the Intro to Laser Cutting manual for the ASU Makerspace at Hayden Library, written by Sandrah Bosire"
-                className="w-full max-w-md rounded-lg border object-contain"
+                alt="Intro to Laser Cutting manual for the ASU Makerspace at Hayden Library, written by Sandrah Bosire, shown on two tablet screens"
+                className="w-full rounded-lg border object-contain"
               />
             </div>
 
