@@ -177,7 +177,7 @@ const LaserCraft = () => {
                       src={design.src}
                       alt={design.alt}
                       loading="lazy"
-                      className="w-full aspect-[4/3] object-cover rounded-lg"
+                      className="w-full aspect-[4/3] object-contain rounded-lg"
                     />
                     <figcaption className="text-sm text-muted-foreground mt-2">{design.caption}</figcaption>
                   </figure>
