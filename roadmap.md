@@ -9,4 +9,5 @@
 - [x] Add the uploaded manual cover as the LaserCraft hero image.
 - [x] Replace the LaserCraft cover with the tablet mockup image.
 - [x] Use the ASU Library Makerspace banner photo as the LaserCraft card image on the Case Studies listing.
+- [x] Add the three Winnie the Pooh laser-cut photos to the LaserCraft Final Solution section.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
