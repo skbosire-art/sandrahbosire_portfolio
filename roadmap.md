@@ -8,4 +8,5 @@
 - [x] Change the home headline to "Designed for Humans, Engineered for Impact".
 - [x] Add the uploaded manual cover as the LaserCraft hero image.
 - [x] Replace the LaserCraft cover with the tablet mockup image.
+- [x] Use the uploaded makerspace photo as the LaserCraft card image on the Case Studies listing.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
