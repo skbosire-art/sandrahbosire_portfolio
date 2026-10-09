@@ -64,7 +64,11 @@ const Home = () => {
         </section>
 
         {/* Section Separator */}
-        <div className="section-separator"></div>
+        <div className="px-6">
+          <div className="container mx-auto">
+            <div className="section-separator"></div>
+          </div>
+        </div>
 
         {/* Projects Section */}
         <section className="py-20 px-6">
@@ -217,7 +221,11 @@ const Home = () => {
         </section>
 
         {/* Section Separator */}
-        <div className="section-separator"></div>
+        <div className="px-6">
+          <div className="container mx-auto">
+            <div className="section-separator"></div>
+          </div>
+        </div>
 
         {/* Contact Form Section */}
         <section className="py-20 px-6 bg-muted">
