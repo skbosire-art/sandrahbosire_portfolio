@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import coverAsset from "@/assets/lasercraft-manual-cover.png.asset.json";
 
 const summary = [
   { label: "Role", text: "Technical writer, researcher and information designer. I rebuilt the manual for my TWC501 technical communication course at ASU." },
@@ -60,8 +61,12 @@ const LaserCraft = () => {
               </p>
             </header>
 
-            <div className="mb-16 rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
-              <span className="text-muted-foreground">Add manual cover image</span>
+            <div className="mb-16 flex justify-center">
+              <img
+                src={coverAsset.url}
+                alt="Cover of the Intro to Laser Cutting manual for the ASU Makerspace at Hayden Library, written by Sandrah Bosire"
+                className="w-full max-w-md rounded-lg border object-contain"
+              />
             </div>
 
             <section className="mb-16">
