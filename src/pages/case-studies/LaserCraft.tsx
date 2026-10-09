@@ -179,7 +179,7 @@ const LaserCraft = () => {
                       loading="lazy"
                       className="w-full aspect-[4/3] object-contain rounded-lg"
                     />
-                    <figcaption className="text-sm text-muted-foreground mt-2">{design.caption}</figcaption>
+                    <figcaption className="text-sm text-muted-foreground mt-2 text-center">{design.caption}</figcaption>
                   </figure>
                 ))}
               </div>
@@ -205,7 +205,7 @@ const LaserCraft = () => {
                       loading="lazy"
                       className="w-full aspect-[3/4] object-cover rounded-lg"
                     />
-                    <figcaption className="text-sm text-muted-foreground mt-2">{photo.caption}</figcaption>
+                    <figcaption className="text-sm text-muted-foreground mt-2 text-center">{photo.caption}</figcaption>
                   </figure>
                 ))}
               </div>
