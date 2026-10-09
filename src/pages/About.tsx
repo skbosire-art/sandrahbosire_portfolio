@@ -64,7 +64,7 @@ const About = () => {
 
       {/* Section Separator */}
       <div className="px-6">
-        <div className="container mx-auto">
+        <div className="container mx-auto max-w-6xl">
           <div className="section-separator"></div>
         </div>
       </div>
@@ -127,7 +127,7 @@ const About = () => {
 
             {/* Section Separator */}
       <div className="px-6">
-        <div className="container mx-auto">
+        <div className="container mx-auto max-w-6xl">
           <div className="section-separator"></div>
         </div>
       </div>
