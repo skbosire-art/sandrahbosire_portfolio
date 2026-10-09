@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import designDecadesCover from "@/assets/madonna-magazine.png";
 import laserCraftCardAsset from "@/assets/Makerspace_Hayden.jpg.asset.json";
 import sportxCardAsset from "@/assets/sportx.jpg.asset.json";
+import petroglyphCardAsset from "@/assets/cda.webp.asset.json";
 
 type Category = "Customer-Facing" | "Academic" | "Personal";
 
@@ -101,7 +102,7 @@ const CaseStudies = () => {
       description: "How might we lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua?",
       tags: ["UX Design", "AI/ML", "Research Tool"],
       category: "Customer-Facing" as Category,
-      image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&h=400&fit=crop",
+      image: petroglyphCardAsset.url,
       year: "2026",
       link: "/case-studies/cda-petroglyph",
       comingSoon: false,
