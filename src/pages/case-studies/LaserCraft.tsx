@@ -53,14 +53,14 @@ const photos = [
 
 const designs = [
   {
+    src: design4Asset.url,
+    alt: "Illustrator spread with red outlines: the left panel is a solid outer bear silhouette, the right panel adds several interior cutout window paths",
+    caption: "Outer shell and window cut paths",
+  },
+  {
     src: design1Asset.url,
     alt: "Two Winnie the Pooh silhouettes side by side, each drawn as a red cut outline with interior window cut paths",
     caption: "Cut lines and peek-through windows",
-  },
-  {
-    src: design2Asset.url,
-    alt: "Illustrator spread with red dielines and blue line art: Winnie the Pooh, Piglet and Tigger in a hot air balloon basket above, Pooh on a tricycle carrying Piglet below",
-    caption: "Scene layer: hot air balloon and tricycle",
   },
   {
     src: design3Asset.url,
@@ -68,9 +68,9 @@ const designs = [
     caption: "Scene layer: resting together and the toy train",
   },
   {
-    src: design4Asset.url,
-    alt: "Illustrator spread with red outlines: the left panel is a solid outer bear silhouette, the right panel adds several interior cutout window paths",
-    caption: "Outer shell and window cut paths",
+    src: design2Asset.url,
+    alt: "Illustrator spread with red dielines and blue line art: Winnie the Pooh, Piglet and Tigger in a hot air balloon basket above, Pooh on a tricycle carrying Piglet below",
+    caption: "Scene layer: hot air balloon and tricycle",
   },
 ];
 
