@@ -5,6 +5,9 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import coverAsset from "@/assets/lasercraft-manual-cover-cropped.png.asset.json";
+import layersAsset from "@/assets/lasercraft-pooh-layers.jpg.asset.json";
+import layerAsset from "@/assets/lasercraft-pooh-layer.jpg.asset.json";
+import assembledAsset from "@/assets/lasercraft-pooh-assembled.jpg.asset.json";
 
 const summary = [
   { label: "Role", text: "Technical writer, researcher and information designer. I rebuilt the manual for my TWC501 technical communication course at ASU." },
@@ -25,10 +28,22 @@ const decisions = [
   { title: "Show the machine, then the software", lines: ["I added labeled machine anatomy, a controls guide and a Universal Control Panel walkthrough.", "Photos of the red pointer landing on the material help beginners match the screen to the machine."] },
 ];
 
-const screenshots = [
-  "Add before and after of the materials pages",
-  "Add Illustrator setup spread",
-  "Add machine setup photo spread",
+const photos = [
+  {
+    src: layersAsset.url,
+    alt: "Four flat laser-cut wooden Winnie the Pooh layers laid out on carpet, each engraved with a different scene",
+    caption: "Four flat cuts, one scene each",
+  },
+  {
+    src: layerAsset.url,
+    alt: "A single laser-cut wooden layer of Winnie the Pooh eating from a honey pot, black outline against white fill",
+    caption: "One layer on its own",
+  },
+  {
+    src: assembledAsset.url,
+    alt: "The assembled multi-layer wooden Winnie the Pooh piece, stacked so the engraved scenes read as one figure with depth",
+    caption: "Stacked, the flat cuts read as one figure with depth",
+  },
 ];
 
 const LaserCraft = () => {
@@ -128,14 +143,23 @@ const LaserCraft = () => {
 
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h4>
-              <p className="text-muted-foreground leading-relaxed mb-8">
+              <p className="text-muted-foreground leading-relaxed mb-6">
                 The finished manual runs 18 pages and walks a beginner through safety, materials, file setup, machine setup and the first cut. The feasibility report and the white paper sit behind it as appendices.
               </p>
-              <div className="grid md:grid-cols-3 gap-6 mb-8">
-                {screenshots.map((label) => (
-                  <div key={label} className="bg-muted aspect-video rounded-lg overflow-hidden flex items-center justify-center p-4 text-center">
-                    <span className="text-muted-foreground text-sm">{label}</span>
-                  </div>
+              <p className="text-muted-foreground leading-relaxed mb-8">
+                I also built a physical test of the 3D idea. I laser cut four flat wooden layers of Winnie the Pooh, each engraved with one scene, then stacked them. From the front the layers merge into a single figure with real depth. The build shows the layered workflow the manual does not yet teach.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+                {photos.map((photo) => (
+                  <figure key={photo.src}>
+                    <img
+                      src={photo.src}
+                      alt={photo.alt}
+                      loading="lazy"
+                      className="w-full aspect-[3/4] object-cover rounded-lg"
+                    />
+                    <figcaption className="text-sm text-muted-foreground mt-2">{photo.caption}</figcaption>
+                  </figure>
                 ))}
               </div>
               <div className="flex flex-wrap gap-4">
