@@ -30,6 +30,7 @@ const decisions = [
   { title: "Sort materials by risk", lines: ["I split materials into a green safe table and a red dangerous table.", "Each hazard keeps its cause and consequence, so users learn why, not just what."] },
   { title: "Teach the software path students use", lines: ["I rebuilt file setup as a numbered Illustrator walkthrough.", "It covers document size, 0.001 pt strokes, text converted to outlines, grayscale images and print settings, each with a screenshot."] },
   { title: "Show the machine, then the software", lines: ["I added labeled machine anatomy, a controls guide and a Universal Control Panel walkthrough.", "Photos of the red pointer landing on the material help beginners match the screen to the machine."] },
+  { title: "Build from my own manual", lines: ["I followed the revamped steps to make the layered pieces.", "The builds gave me a way to check the manual and the material research against real cuts."] },
 ];
 
 const photos = [
@@ -41,12 +42,12 @@ const photos = [
   {
     src: layersAsset.url,
     alt: "Four flat laser-cut wooden Winnie the Pooh layers laid out on carpet, each engraved with a different scene",
-    caption: "Four flat cuts, one scene each",
+    caption: "Four flat wood cuts, one scene each",
   },
   {
     src: assembledAsset.url,
     alt: "The assembled multi-layer wooden Winnie the Pooh piece, stacked so the engraved scenes read as one figure with depth",
-    caption: "Stacked, the flat cuts read as one figure with depth",
+    caption: "Stacked, the wood layers read as one figure with depth",
   },
 ];
 
@@ -189,8 +190,11 @@ const LaserCraft = () => {
               <p className="text-muted-foreground leading-relaxed mb-6">
                 The finished manual runs 18 pages and walks a beginner through safety, materials, file setup, machine setup and the first cut. The feasibility report and the white paper sit behind it as appendices.
               </p>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                I also built what the manual teaches. I laser cut layered Winnie the Pooh reliefs in two materials: wood, with each layer engraved with its own scene, and white and black acrylic. Stacked, the flat cuts read as one figure with real depth.
+              </p>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                I also built a physical test of the 3D idea. I laser cut four flat wooden layers of Winnie the Pooh, each engraved with one scene, then stacked them. From the front the layers merge into a single figure with real depth. The build shows the layered workflow the manual does not yet teach.
+                The artwork started from a template, so the character designs are Disney's and the starting file is not mine. My work was the build. I reworked the cut paths and layer order for the 75W cutter, added and edited engraved details, color coded the cut and engrave lines, and chose the materials and tuned the settings.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
                 {photos.map((photo) => (
@@ -205,6 +209,7 @@ const LaserCraft = () => {
                   </figure>
                 ))}
               </div>
+              <p className="text-sm text-muted-foreground mb-8">Built to test the manual and the material research. Not a user test.</p>
               <div className="flex flex-wrap gap-4">
                 <Button asChild variant="outline">
                   <a href="#">Download the manual (PDF)</a>
@@ -228,7 +233,7 @@ const LaserCraft = () => {
                 If I rebuilt it, I would group safety by moment: before you cut, while the laser runs, and if something goes wrong. Then I would repeat the fire steps next to the Start button, where a beginner actually needs them.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The manual teaches the 2D workflow. The feasibility report is a first step toward 3D. The next version should add a section on layered and assembled builds, using the material ranking as its guide.
+                The manual teaches the 2D workflow. The feasibility report points toward 3D, and my layered builds are the first physical test of it. The next version should add a section on layered and assembled builds, using the material ranking as its guide.
               </p>
             </section>
 
