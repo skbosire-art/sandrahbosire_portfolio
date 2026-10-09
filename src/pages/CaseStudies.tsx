@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import designDecadesCover from "@/assets/madonna-magazine.png";
+import laserCraftCardAsset from "@/assets/asu_hayden.jpg.asset.json";
 
 type Category = "Customer-Facing" | "Academic" | "Personal";
 
@@ -28,7 +29,7 @@ const CaseStudies = () => {
       description: "How might we help a first-time student finish a safe laser cut at the ASU Makerspace, and choose the right material when a flat design becomes a 3D object?",
       tags: ["Technical Documentation", "Information Design", "Research"],
       category: "Personal" as Category,
-      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop",
+      image: laserCraftCardAsset.url,
       year: "2025",
       link: "/case-studies/lasercraft",
       comingSoon: false,
