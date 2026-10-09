@@ -7,4 +7,5 @@
 - [x] Align the section separator line with the page gutter.
 - [x] Change the home headline to "Designed for Humans, Engineered for Impact".
 - [x] Add the uploaded manual cover as the LaserCraft hero image.
+- [x] Replace the LaserCraft cover with the tablet mockup image.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
