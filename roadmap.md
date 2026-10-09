@@ -12,4 +12,5 @@
 - [x] Add the three Winnie the Pooh laser-cut photos to the LaserCraft Final Solution section.
 - [x] Add the four Illustrator design spreads to the LaserCraft Iterative Design section.
 - [x] Reorder the LaserCraft design spreads: outer shell and cut lines first, scene layers second.
+- [x] Replace the SportX card image on the Case Studies listing with the uploaded stadium photo.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.

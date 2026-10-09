@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import designDecadesCover from "@/assets/madonna-magazine.png";
 import laserCraftCardAsset from "@/assets/Makerspace_Hayden.jpg.asset.json";
+import sportxCardAsset from "@/assets/sportx.jpg.asset.json";
 
 type Category = "Customer-Facing" | "Academic" | "Personal";
 
@@ -90,7 +91,7 @@ const CaseStudies = () => {
       description: "How might we help student-athletes discover brand partnership and career opportunities, connect with the right contacts, and confidently pitch themselves, without the process feeling like paperwork?",
       tags: ["UX Design", "Product Strategy", "AI/SaaS"],
       category: "Customer-Facing" as Category,
-      image: "https://images.unsplash.com/photo-1551958219-acbc608c6377?w=600&h=400&fit=crop",
+      image: sportxCardAsset.url,
       year: "2026",
       link: "/case-studies/sportx",
       comingSoon: false,
