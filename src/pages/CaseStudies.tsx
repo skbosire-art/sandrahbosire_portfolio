@@ -11,7 +11,6 @@ type Category = "Customer-Facing" | "Academic" | "Personal";
 
 const CaseStudies = () => {
   const [activeCategory, setActiveCategory] = useState<"All" | Category>("All");
-  const [activeTag, setActiveTag] = useState<string>("All");
 
   const projects = [
     {
@@ -107,13 +106,9 @@ const CaseStudies = () => {
   ];
 
   const categories: ("All" | Category)[] = ["All", "Customer-Facing", "Academic", "Personal"];
-  const allTags = ["All", ...Array.from(new Set(projects.flatMap((p) => p.tags))).sort()];
-
-  const filteredProjects = projects.filter((project) => {
-    const matchesCategory = activeCategory === "All" || project.category === activeCategory;
-    const matchesTag = activeTag === "All" || project.tags.includes(activeTag);
-    return matchesCategory && matchesTag;
-  });
+  const filteredProjects = projects.filter(
+    (project) => activeCategory === "All" || project.category === activeCategory
+  );
 
   const filterButtonClass = (active: boolean) =>
     `rounded-full border px-4 py-2 text-sm font-medium transition-smooth ${
@@ -160,25 +155,6 @@ const CaseStudies = () => {
                     </Button>
                   );
                 })}
-              </div>
-            </div>
-            <div>
-              <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-3">
-                Discipline
-              </h2>
-              <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by discipline">
-                {allTags.map((tag) => (
-                  <Button
-                    key={tag}
-                    variant="outline"
-                    size="sm"
-                    aria-pressed={activeTag === tag}
-                    className={`${filterButtonClass(activeTag === tag)} border`}
-                    onClick={() => setActiveTag(tag)}
-                  >
-                    {tag}
-                  </Button>
-                ))}
               </div>
             </div>
           </div>
@@ -229,7 +205,7 @@ const CaseStudies = () => {
           </div>
           {filteredProjects.length === 0 && (
             <p className="text-muted-foreground text-lg">
-              No projects match this combination of filters. Try a different selection.
+              No projects match this filter. Try a different selection.
             </p>
           )}
         </div>
