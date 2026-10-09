@@ -5,6 +5,31 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 
+const summary = [
+  { label: "Role", text: "Technical writer, researcher and information designer. I rebuilt the manual for my TWC501 technical communication course at ASU." },
+  { label: "Tools", text: "Universal Laser Systems 75W CO2 cutter, Adobe Illustrator and the Universal Control Panel. Research with the Makerspace Director, students, staff and other ASU makerspaces." },
+  { label: "Impact", text: "The ASU Makerspace at Hayden Library adopted the revamped Intro to Laser Cutting manual." },
+];
+
+const problems = [
+  { title: "Safety was hard to scan", text: "The fire rules sat in one dense block of text, easy to skim past." },
+  { title: "Software steps did not match students", text: "The steps leaned on screenshots that did not match the software students actually use." },
+  { title: "Plenty on what was safe, little on what suited a project", text: "The original listed safe and dangerous materials, but not which material fit a project." },
+  { title: "Machine and control panel steps were unclear", text: "Beginners had to decode the control panel and focus view from small screenshots." },
+];
+
+const decisions = [
+  { title: "Sort materials by risk", lines: ["I split materials into a green safe table and a red dangerous table.", "Each hazard keeps its cause and consequence, so users learn why, not just what."] },
+  { title: "Teach the software path students use", lines: ["I rebuilt file setup as a numbered Illustrator walkthrough.", "It covers document size, 0.001 pt strokes, text converted to outlines, grayscale images and print settings, each with a screenshot."] },
+  { title: "Show the machine, then the software", lines: ["I added labeled machine anatomy, a controls guide and a Universal Control Panel walkthrough.", "Photos of the red pointer landing on the material help beginners match the screen to the machine."] },
+];
+
+const screenshots = [
+  "Add before and after of the materials pages",
+  "Add Illustrator setup spread",
+  "Add machine setup photo spread",
+];
+
 const LaserCraft = () => {
   return (
     <div className="min-h-screen">
@@ -26,30 +51,29 @@ const LaserCraft = () => {
                 <span className="text-muted-foreground shrink-0">2025</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
-                <Badge variant="secondary">Product Design</Badge>
-                <Badge variant="secondary">Innovation</Badge>
-                <Badge variant="secondary">Print</Badge>
                 <Badge variant="secondary">Technical Documentation</Badge>
+                <Badge variant="secondary">Information Design</Badge>
+                <Badge variant="secondary">Research</Badge>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                How might we lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua?
+                How might we help a first-time student walk up to the Makerspace laser cutter, finish a safe cut, and know which material to choose when a flat design needs to become a 3D object?
               </p>
             </header>
 
             <div className="mb-16 rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
-              <span className="text-muted-foreground">Add hero image</span>
+              <span className="text-muted-foreground">Add manual cover image</span>
             </div>
 
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Executive Summary</h4>
               <div className="grid md:grid-cols-3 gap-6">
-                {["Role", "Tools", "Impact"].map((label, index) => (
-                  <div key={label} className="bg-card border rounded-lg p-6 text-center">
+                {summary.map((item, index) => (
+                  <div key={item.label} className="bg-card border rounded-lg p-6 text-center">
                     <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                       <span className="font-bold text-primary text-xl">{index + 1}</span>
                     </div>
-                    <h3 className="font-semibold mb-2 text-xl">{label}</h3>
-                    <p className="text-sm text-muted-foreground">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <h3 className="font-semibold mb-2 text-xl">{item.label}</h3>
+                    <p className="text-sm text-muted-foreground">{item.text}</p>
                   </div>
                 ))}
               </div>
@@ -58,14 +82,20 @@ const LaserCraft = () => {
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Discovery &amp; Research</h4>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                I started where a new user starts. I used the laser cutter myself and wrote down every spot where I got stuck. Then I interviewed the Makerspace Director, Victor Surovec, along with students and staff, and visited other makerspaces across ASU to see how their manuals handled the same machine.
               </p>
-              <p className="text-muted-foreground leading-relaxed mb-6">
-                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-              </p>
+              <p className="text-muted-foreground leading-relaxed mb-6">Four problems kept coming up:</p>
+              <div className="grid sm:grid-cols-2 gap-6 mb-6">
+                {problems.map((p) => (
+                  <div key={p.title} className="bg-card border rounded-lg p-6">
+                    <h3 className="font-semibold mb-2 text-lg">{p.title}</h3>
+                    <p className="text-sm text-muted-foreground">{p.text}</p>
+                  </div>
+                ))}
+              </div>
               <div className="bg-muted/50 p-8 rounded-lg">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  The original manual was a set of photographed printouts. Most of the facts were there. The problem was finding them at the moment a beginner needs them.
                 </p>
               </div>
             </section>
@@ -73,42 +103,45 @@ const LaserCraft = () => {
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Iterative Design &amp; Architecture</h4>
               <div className="space-y-4 mb-8">
-                {["Decision One", "Decision Two", "Decision Three"].map((title, index) => (
-                  <div key={title} className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                {decisions.map((d, index) => (
+                  <div key={d.title} className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
                     <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">{index + 1}</div>
                     <div className="min-w-0">
-                      <h4 className="font-semibold">{title}</h4>
+                      <h4 className="font-semibold">{d.title}</h4>
                       <p className="text-sm text-muted-foreground">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br />
-                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        {d.lines[0]}<br />
+                        {d.lines[1]}
                       </p>
                     </div>
                   </div>
                 ))}
               </div>
               <p className="text-muted-foreground leading-relaxed">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                To decide which material the manual should recommend for 3D builds, I wrote a feasibility report comparing acrylic, wood, pressboard and cork on cut quality, durability, ease of use and safety. The evidence was an interview and a material demonstration with the Makerspace Director, the manufacturer's guide, and makerspace and community guides. Acrylic ranked first, wood second, pressboard best for prototyping and cork best for decoration. I also wrote a white paper that pulls together published studies on focal position, power and speed for wood and acrylic. Its parameter ranges are starting points to test on the machine, not settings I verified.
               </p>
             </section>
 
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h4>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                The finished manual runs 18 pages and walks a beginner through safety, materials, file setup, machine setup and the first cut. The feasibility report and the white paper sit behind it as appendices.
               </p>
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                {[1, 2].map((screenshot) => (
-                  <div key={screenshot} className="bg-muted aspect-video rounded-lg overflow-hidden flex items-center justify-center">
-                    <span className="text-muted-foreground">Add screenshot</span>
+              <div className="grid md:grid-cols-3 gap-6 mb-8">
+                {screenshots.map((label) => (
+                  <div key={label} className="bg-muted aspect-video rounded-lg overflow-hidden flex items-center justify-center p-4 text-center">
+                    <span className="text-muted-foreground text-sm">{label}</span>
                   </div>
                 ))}
               </div>
               <div className="flex flex-wrap gap-4">
                 <Button asChild variant="outline">
-                  <a href="#">View Figma Prototype</a>
+                  <a href="#">Download the manual (PDF)</a>
                 </Button>
                 <Button asChild variant="outline">
-                  <a href="#">View on GitHub</a>
+                  <a href="#">Read the white paper</a>
+                </Button>
+                <Button asChild variant="outline">
+                  <a href="#">Read the feasibility report</a>
                 </Button>
               </div>
               <p className="text-xs text-muted-foreground mt-2">Links pending</p>
@@ -117,10 +150,13 @@ const LaserCraft = () => {
             <section className="mb-16 bg-muted/50 p-8 rounded-lg">
               <h4 className="text-3xl font-semibold mb-6">Reflections &amp; Outcomes</h4>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+                The Makerspace at Hayden Library adopted the revamped manual.
+              </p>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                If I rebuilt it, I would group safety by moment: before you cut, while the laser runs, and if something goes wrong. Then I would repeat the fire steps next to the Start button, where a beginner actually needs them.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                The manual teaches the 2D workflow. The feasibility report is a first step toward 3D. The next version should add a section on layered and assembled builds, using the material ranking as its guide.
               </p>
             </section>
 
