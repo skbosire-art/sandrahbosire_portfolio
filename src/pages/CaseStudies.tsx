@@ -44,6 +44,17 @@ const CaseStudies = () => {
       comingSoon: false,
     },
     {
+      title: "ShambaTech IoT",
+      description: "How might we use low-cost IoT hardware and cloud services to give people reliable, remote control over scarce resources, first water in the home, then crops on the farm?",
+      tags: ["IoT", "AgriTech", "System Design"],
+      category: "Academic" as Category,
+      image: "https://images.unsplash.com/photo-1560493676-04071c5f467b?w=600&h=400&fit=crop",
+      year: "2022 to 2023",
+      link: "/case-studies/shambatech-iot",
+      comingSoon: false,
+    },
+
+    {
       title: "De Jure Website",
       description: "How might we develop a dedicated website for De Jure that establishes an independent online presence from the World Bank's main page to effectively communicate the organization's mission and achievements?",
       tags: ["Web Design", "Information Architecture", "Stakeholder Research"],
