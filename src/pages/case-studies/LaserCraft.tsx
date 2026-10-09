@@ -30,14 +30,14 @@ const decisions = [
 
 const photos = [
   {
-    src: layersAsset.url,
-    alt: "Four flat laser-cut wooden Winnie the Pooh layers laid out on carpet, each engraved with a different scene",
-    caption: "Four flat cuts, one scene each",
-  },
-  {
     src: layerAsset.url,
     alt: "A single laser-cut wooden layer of Winnie the Pooh eating from a honey pot, black outline against white fill",
     caption: "One layer on its own",
+  },
+  {
+    src: layersAsset.url,
+    alt: "Four flat laser-cut wooden Winnie the Pooh layers laid out on carpet, each engraved with a different scene",
+    caption: "Four flat cuts, one scene each",
   },
   {
     src: assembledAsset.url,
