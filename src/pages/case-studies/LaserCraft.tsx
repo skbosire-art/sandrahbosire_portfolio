@@ -8,6 +8,10 @@ import coverAsset from "@/assets/lasercraft-manual-cover-cropped.png.asset.json"
 import layersAsset from "@/assets/lasercraft-pooh-layers.jpg.asset.json";
 import layerAsset from "@/assets/lasercraft-pooh-layer.jpg.asset.json";
 import assembledAsset from "@/assets/lasercraft-pooh-assembled.jpg.asset.json";
+import design1Asset from "@/assets/lasercraft-design-1.png.asset.json";
+import design2Asset from "@/assets/lasercraft-design-2.png.asset.json";
+import design3Asset from "@/assets/lasercraft-design-3.png.asset.json";
+import design4Asset from "@/assets/lasercraft-design-4.png.asset.json";
 
 const summary = [
   { label: "Role", text: "Technical writer, researcher and information designer. I rebuilt the manual for my TWC501 technical communication course at ASU." },
@@ -43,6 +47,29 @@ const photos = [
     src: assembledAsset.url,
     alt: "The assembled multi-layer wooden Winnie the Pooh piece, stacked so the engraved scenes read as one figure with depth",
     caption: "Stacked, the flat cuts read as one figure with depth",
+  },
+];
+
+const designs = [
+  {
+    src: design1Asset.url,
+    alt: "Illustrator spread showing red die-cut outlines of the Winnie the Pooh silhouette with internal peek-through window holes on both panels",
+    caption: "Cut lines and peek-through windows",
+  },
+  {
+    src: design2Asset.url,
+    alt: "Illustrator spread with red dielines and blue line art: Winnie the Pooh, Piglet and Tigger in a hot air balloon basket above, Pooh on a tricycle carrying Piglet below",
+    caption: "Scene layer: hot air balloon and tricycle",
+  },
+  {
+    src: design3Asset.url,
+    alt: "Illustrator spread with red dielines and blue line art: Winnie the Pooh, Piglet, Tigger and Eeyore resting together above, the same group riding a toy train below",
+    caption: "Scene layer: resting together and the toy train",
+  },
+  {
+    src: design4Asset.url,
+    alt: "Illustrator spread with red outlines: the left panel is a solid outer bear silhouette, the right panel adds several interior cutout window paths",
+    caption: "Outer shell and window cut paths",
   },
 ];
 
@@ -139,6 +166,22 @@ const LaserCraft = () => {
               <p className="text-muted-foreground leading-relaxed">
                 To decide which material the manual should recommend for 3D builds, I wrote a feasibility report comparing acrylic, wood, pressboard and cork on cut quality, durability, ease of use and safety. The evidence was an interview and a material demonstration with the Makerspace Director, the manufacturer's guide, and makerspace and community guides. Acrylic ranked first, wood second, pressboard best for prototyping and cork best for decoration. I also wrote a white paper that pulls together published studies on focal position, power and speed for wood and acrylic. Its parameter ranges are starting points to test on the machine, not settings I verified.
               </p>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                The layered build started in Illustrator. These spreads show the cut files behind the wooden piece. Red paths mark the cut lines, blue paths carry the scenes.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {designs.map((design) => (
+                  <figure key={design.src}>
+                    <img
+                      src={design.src}
+                      alt={design.alt}
+                      loading="lazy"
+                      className="w-full h-auto rounded-lg"
+                    />
+                    <figcaption className="text-sm text-muted-foreground mt-2">{design.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
             </section>
 
             <section className="mb-16">
