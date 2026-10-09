@@ -74,6 +74,66 @@ const ShambaTechIoT = () => {
             </section>
 
             <section className="mb-16">
+              <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
+              <div className="flex flex-wrap gap-6">
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" fill="#00979D"/>
+                    <path d="M11 7h2v6h-2zM11 15h2v2h-2z" fill="#00979D"/>
+                  </svg>
+                  <span className="font-medium">Arduino</span>
+                </div>
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 3v2.5M12 3v2.5M16 3v2.5M8 18.5V21M12 18.5V21M16 18.5V21M3 8h2.5M3 12h2.5M3 16h2.5M18.5 8H21M18.5 12H21M18.5 16H21" stroke="#00599C" stroke-width="1.5" strokeLinecap="round"/>
+                    <rect x="5.5" y="5.5" width="13" height="13" rx="2.5" fill="#00599C"/>
+                    <rect x="9" y="9" width="6" height="6" rx="1" fill="#7FC4F0"/>
+                  </svg>
+                  <span className="font-medium">ESP8266/NodeMCU</span>
+                </div>
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7v10l10 5 10-5V7L12 2z" fill="#00599C"/>
+                    <text x="8" y="16" fontSize="8" fill="white" fontWeight="bold">C++</text>
+                  </svg>
+                  <span className="font-medium">C++</span>
+                </div>
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="3" width="10.5" height="10.5" rx="4.5" fill="#3776AB"/>
+                    <rect x="10.5" y="10.5" width="10.5" height="10.5" rx="4.5" fill="#FFD43B"/>
+                    <circle cx="7.2" cy="7.2" r="1.4" fill="#FFFFFF"/>
+                    <circle cx="16.8" cy="16.8" r="1.4" fill="#3776AB"/>
+                  </svg>
+                  <span className="font-medium">Python</span>
+                </div>
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="4" fill="#0064A4"/>
+                    <path d="M6 16v-5M10.5 16V7M15 16v-6M19.5 16V9" stroke="#FFFFFF" stroke-width="2" strokeLinecap="round"/>
+                  </svg>
+                  <span className="font-medium">ThingSpeak</span>
+                </div>
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="4" fill="#23C48E"/>
+                    <path d="M12 6l-6 6 6 6 6-6-6-6z" fill="white"/>
+                  </svg>
+                  <span className="font-medium">Blynk</span>
+                </div>
+                <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="24" height="24" rx="4" fill="#FFD02F" />
+                    <path d="M5 8.5C5 7.11929 6.11929 6 7.5 6C8.88071 6 10 7.11929 10 8.5C10 9.88071 8.88071 11 7.5 11C6.11929 11 5 9.88071 5 8.5Z" fill="#050038" />
+                    <path d="M14 8.5C14 7.11929 15.1193 6 16.5 6C17.8807 6 19 7.11929 19 8.5C19 9.88071 17.8807 11 16.5 11C15.1193 11 14 9.88071 14 8.5Z" fill="#050038" />
+                    <path d="M9.5 15.5C9.5 14.1193 10.6193 13 12 13C13.3807 13 14.5 14.1193 14.5 15.5C14.5 16.8807 13.3807 18 12 18C10.6193 18 9.5 16.8807 9.5 15.5Z" fill="#050038" />
+                  </svg>
+                  <span className="font-medium">Miro</span>
+                </div>
+              </div>
+            </section>
+
+            <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Discovery & Research</h4>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 This project started small and grew. Each version taught me what the next one needed to be.
