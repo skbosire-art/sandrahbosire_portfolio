@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import coverAsset from "@/assets/lasercraft-manual-cover.png.asset.json";
 
 const summary = [
   { label: "Role", text: "Technical writer, researcher and information designer. I rebuilt the manual for my TWC501 technical communication course at ASU." },
