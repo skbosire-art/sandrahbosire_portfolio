@@ -25,13 +25,13 @@ const CaseStudies = () => {
     },
     {
       title: "LaserCraft from flat to form",
-      description: "Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design with physical fabrication.",
-      tags: ["Product Design", "Innovation", "Print", "Fabrication"],
+      description: "How might we help a first-time student finish a safe laser cut at the ASU Makerspace, and choose the right material when a flat design becomes a 3D object?",
+      tags: ["Technical Documentation", "Information Design", "Research"],
       category: "Personal" as Category,
       image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop",
       year: "2025",
       link: "/case-studies/lasercraft",
-      comingSoon: true,
+      comingSoon: false,
     },
     {
       title: "ShambaTech",
