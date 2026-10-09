@@ -17,6 +17,7 @@ import WaterPumping from "./pages/case-studies/WaterPumping";
 import SportX from "./pages/case-studies/SportX";
 import CDAPetroglyph from "./pages/case-studies/CDAPetroglyph";
 import DPN from "./pages/case-studies/DPN";
+import ShambaTechIoT from "./pages/case-studies/ShambaTechIoT";
 
 const queryClient = new QueryClient();
 
@@ -41,6 +42,7 @@ const App = () => (
           <Route path="/case-studies/dpn" element={<DPN />} />
           <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/case-studies/shambatech-iot" element={<ShambaTechIoT />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
