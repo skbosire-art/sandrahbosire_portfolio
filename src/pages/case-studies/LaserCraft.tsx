@@ -60,8 +60,12 @@ const LaserCraft = () => {
               </p>
             </header>
 
-            <div className="mb-16 rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
-              <span className="text-muted-foreground">Add manual cover image</span>
+            <div className="mb-16 flex justify-center">
+              <img
+                src={coverAsset.url}
+                alt="Cover of the Intro to Laser Cutting manual for the ASU Makerspace at Hayden Library, written by Sandrah Bosire"
+                className="w-full max-w-md rounded-lg border object-contain"
+              />
             </div>
 
             <section className="mb-16">
