@@ -54,7 +54,7 @@ const photos = [
 const designs = [
   {
     src: design1Asset.url,
-    alt: "Two identical Winnie the Pooh silhouettes side by side, each drawn as a red cut outline with interior window cut paths",
+    alt: "Two Winnie the Pooh silhouettes side by side, each drawn as a red cut outline with interior window cut paths",
     caption: "Cut lines and peek-through windows",
   },
   {
