@@ -24,7 +24,7 @@ const Home = () => {
                   <span className="text-sm font-medium text-accent">UX Design · Research · SaaS · AI Products</span>
                 </div>
                 <h1 className="text-foreground leading-tight">
-                  Engineered for <span className="text-primary">Humans</span> built for{" "}
+                  Designed for <span className="text-primary">Humans</span>, Engineered for{" "}
                   <span className="text-primary">Impact</span>
                 </h1>
                 <p className="text-lg text-muted-foreground max-w-lg">
