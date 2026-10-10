@@ -99,8 +99,8 @@ const CaseStudies = () => {
     },
     {
       title: "Petroglyph Analyzer",
-      description: "How might we lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua?",
-      tags: ["UX Design", "AI/ML", "Research Tool"],
+      description: "How might we help archaeologists review hundreds of petroglyph panels with AI, without the interface ever telling them what a carving means?",
+      tags: ["UX Design", "AI Product", "Research Tool"],
       category: "Customer-Facing" as Category,
       image: petroglyphCardAsset.url,
       year: "2026",
