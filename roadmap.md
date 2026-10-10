@@ -14,4 +14,5 @@
 - [x] Reorder the LaserCraft design spreads: outer shell and cut lines first, scene layers second.
 - [x] Replace the SportX card image on the Case Studies listing with the uploaded stadium photo.
 - [x] Use the uploaded petroglyph photo as the Petroglyph Analyzer card image.
+- [x] Match the Petroglyph Analyzer card description and tags to its case-study page.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
