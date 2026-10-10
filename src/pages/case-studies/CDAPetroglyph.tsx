@@ -23,32 +23,36 @@ const CDAPetroglyph = () => {
             <header className="mb-16">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
                 <h1 className="text-4xl md:text-5xl font-bold break-words">Petroglyph Analyzer</h1>
-                <span className="text-muted-foreground shrink-0">2026</span>
+                <span className="text-muted-foreground shrink-0">Mar to Jul 2026</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
                 <Badge variant="secondary">UX Design</Badge>
-                <Badge variant="secondary">AI/ML</Badge>
+                <Badge variant="secondary">AI Product</Badge>
                 <Badge variant="secondary">Research Tool</Badge>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                How might we lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua?
+                How might we help archaeologists review hundreds of petroglyph panels with AI, without the interface ever telling them what a carving means?
               </p>
             </header>
 
             <div className="mb-16 rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
-              <span className="text-muted-foreground">Add hero image</span>
+              <span className="text-muted-foreground">Add hero image: Petroglyph Analyzer review screen</span>
             </div>
 
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Executive Summary</h4>
               <div className="grid md:grid-cols-3 gap-6">
-                {["Role", "Tools", "Impact"].map((label, index) => (
+                {[
+                  { label: "Role", text: "UX lead on the ASU AI Cloud Innovation Center team, powered by AWS. I started on the design work, then took over as lead around the midpoint when the original lead designer moved to other work. I worked remotely, 10 hours apart from the team." },
+                  { label: "Tools", text: "Figma. I worked with a cloud developer, a second designer, CDA archaeologists and data specialists. The tool runs on AWS: SageMaker and Amazon Bedrock." },
+                  { label: "Impact", text: "The team delivered a working prototype for the Center for Digital Antiquity. Per the ASU blog, review time per panel dropped from about 30 minutes to about 5. That is a team result, not a measure of my design alone." },
+                ].map(({ label, text }, index) => (
                   <div key={label} className="bg-card border rounded-lg p-6 text-center">
                     <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                       <span className="font-bold text-primary text-xl">{index + 1}</span>
                     </div>
                     <h3 className="font-semibold mb-2 text-xl">{label}</h3>
-                    <p className="text-sm text-muted-foreground">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <p className="text-sm text-muted-foreground">{text}</p>
                   </div>
                 ))}
               </div>
@@ -57,48 +61,61 @@ const CDAPetroglyph = () => {
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Discovery &amp; Research</h4>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                The Center for Digital Antiquity documents thousands of petroglyphs. Coding one panel by hand took about 30 minutes, and the results varied between field teams because the coding schema is complex. Photos came in faster than anyone could process them.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                I talked with CDA archaeologists, field researchers, and the data analysts and curators who manage the records in tDAR. Much of the rest came from stakeholder meetings and sprint reviews. I also learned the system itself. The cloud developer onboarded me and walked me through the architecture, so I understood what the tool could actually do before I designed around it.
               </p>
               <div className="bg-muted/50 p-8 rounded-lg">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  The hardest problem was not speed. It was keeping the interface descriptive and never interpretive. These are living Indigenous cultural materials. If a screen says 'sun symbol', the tool has made a claim about meaning.
                 </p>
               </div>
+              <p className="text-muted-foreground leading-relaxed mt-6">
+                I had no patterns to borrow. People have mental models for ride apps and food orders. Nobody has one for petroglyphs. Taking over from the original lead designer at the midpoint meant learning the domain and the design at the same time.
+              </p>
             </section>
 
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Iterative Design &amp; Architecture</h4>
               <div className="space-y-4 mb-8">
-                {["Decision One", "Decision Two", "Decision Three"].map((title, index) => (
+                {[
+                  { title: "From one panel to batch", lines: ["The first version took one panel at a time. Researchers told me they usually work with many images and that uploading one by one would be tedious.", "I redesigned it around batch upload. The final tool handles batches of 75 to 300 panels."] },
+                  { title: "Human editing as a backstop", lines: ["The model can make mistakes or hallucinate, so I added editing. Researchers can correct any result and flag poor segmentation.", "An expert always has the last word."] },
+                  { title: "Keep the language descriptive", lines: ["I used neutral wording and took the CDA's coding schema as the only vocabulary.", "Visible limits state what the tool does not do."] },
+                ].map(({ title, lines }, index) => (
                   <div key={title} className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
                     <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">{index + 1}</div>
                     <div className="min-w-0">
                       <h4 className="font-semibold">{title}</h4>
                       <p className="text-sm text-muted-foreground">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br />
-                        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        {lines[0]}<br />
+                        {lines[1]}
                       </p>
                     </div>
                   </div>
                 ))}
               </div>
-              <p className="text-muted-foreground leading-relaxed">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+              <p className="text-muted-foreground leading-relaxed mb-8">
+                The architecture shaped the flow. Per the blog, a custom YOLOv8 model on Amazon SageMaker segments each glyph, and Claude on Amazon Bedrock classifies each cropped instance against the CDA schema. Corrections feed a retraining loop. The cloud developer's walkthroughs helped me design the review step around what the model could and could not return.
               </p>
+              <div className="bg-muted aspect-video rounded-lg overflow-hidden flex items-center justify-center border">
+                <span className="text-muted-foreground text-center px-4">Add before and after screens, and the flow diagram</span>
+              </div>
             </section>
 
             <section className="mb-16">
               <h4 className="text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h4>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                The Petroglyph Analyzer lets a researcher upload a batch of panel images, review what the model found, correct it, and flag anything that needs retraining. My work was the experience around the models: the upload flow, the review and edit screens, and the wording that keeps the output descriptive.
+              </p>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                Before handoff I walked researchers through the prototype and took their feedback. That was a walkthrough, not formal usability testing.
               </p>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
-                {[1, 2].map((screenshot) => (
+                {["Add screenshot: batch upload", "Add screenshot: review and edit"].map((screenshot) => (
                   <div key={screenshot} className="bg-muted aspect-video rounded-lg overflow-hidden flex items-center justify-center">
-                    <span className="text-muted-foreground">Add screenshot</span>
+                    <span className="text-muted-foreground">{screenshot}</span>
                   </div>
                 ))}
               </div>
@@ -109,6 +126,9 @@ const CDAPetroglyph = () => {
                 <Button asChild variant="outline">
                   <a href="#">View on GitHub</a>
                 </Button>
+                <Button asChild variant="outline">
+                  <a href="https://cic.asu.edu/challenges/petroglyph-analyzer-cda" target="_blank" rel="noopener noreferrer">Read the ASU blog post</a>
+                </Button>
               </div>
               <p className="text-xs text-muted-foreground mt-2">Links pending</p>
             </section>
@@ -116,10 +136,19 @@ const CDAPetroglyph = () => {
             <section className="mb-16 bg-muted/50 p-8 rounded-lg">
               <h4 className="text-3xl font-semibold mb-6">Reflections &amp; Outcomes</h4>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+                Per the ASU blog, the team reports review time per panel dropping from about 30 minutes to about 5. It also reports about $530 a month saved on idle GPU cost and about 50% lower classification cost with batch inference. Those figures come from the team's engineering, not from a study of my design.
+              </p>
+              <blockquote className="border-l-4 border-primary pl-6 mb-6">
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  "The team at AI CIC pulled it together in a remarkably collaborative, efficient, and transparent manner."
+                </p>
+                <footer className="text-sm text-muted-foreground mt-2">Preservation Anthropologist, Archaeology Southwest</footer>
+              </blockquote>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                CIC projects usually take two months. This one ran from March to July because of how sensitive and complex the work was. I loved it. Designing a system for a domain with no templates taught me more than any polished consumer app.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                If I did it again, I would get into the architecture earlier and document the design decisions more formally for handoff. The next step is to test it with researchers on a real batch, not only a walkthrough.
               </p>
             </section>
 
