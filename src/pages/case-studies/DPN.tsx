@@ -104,13 +104,12 @@ const DPN = () => {
               </div>
               <div className="flex flex-wrap gap-4">
                 <Button asChild variant="outline">
-                  <a href="#">View Figma Prototype</a>
+                  <a href="https://www.figma.com/make/57IwG1mqzyGLHA3xM4dQuR/Development--Process-Navigator?fullscreen=1&t=GYJrIKDHQ9vXsM0Z-1&code-node-id=0-9" target="_blank" rel="noopener noreferrer">View Figma Prototype</a>
                 </Button>
                 <Button asChild variant="outline">
-                  <a href="#">View on GitHub</a>
+                  <a href="https://github.com/ASUCICREPO/Development-Process-Navigator" target="_blank" rel="noopener noreferrer">View on GitHub</a>
                 </Button>
               </div>
-              <p className="text-xs text-muted-foreground mt-2">Links pending</p>
             </section>
 
             <section className="mb-16 bg-muted/50 p-8 rounded-lg">
