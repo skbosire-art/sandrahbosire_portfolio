@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import portfolioImage from "@/assets/portfolio.jpg";
+import portfolioAsset from "@/assets/sandrah-bosire-headshot.jpg.asset.json";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import designDecadesCover from "@/assets/madonna-magazine.png";
@@ -49,7 +49,7 @@ const Home = () => {
               <div className="relative animate-in" style={{ animationDelay: "0.2s" }}>
                 <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-muted">
                   <img
-                    src={portfolioImage}
+                    src={portfolioAsset.url}
                     alt="Sandrah Bosire - UX Designer & Researcher"
                     className="w-full h-full object-cover"
                   />
