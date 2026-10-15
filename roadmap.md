@@ -17,3 +17,5 @@
 - [x] Match the Petroglyph Analyzer card description and tags to its case-study page.
 - [x] Replace the home page hero portrait with the uploaded studio headshot.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
+- [x] Use the removed home page photo on the Contact page "Let's Work Together" section.
+- [x] Link the SportX "View on GitHub" button to https://github.com/ASUCICREPO/SportX.

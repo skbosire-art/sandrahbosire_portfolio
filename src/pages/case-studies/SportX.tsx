@@ -123,10 +123,10 @@ const SportX = () => {
                 <a href="#">View Figma Prototype</a>
               </Button>
               <Button asChild variant="outline">
-                <a href="#">View on GitHub</a>
+                <a href="https://github.com/ASUCICREPO/SportX" target="_blank" rel="noopener noreferrer">View on GitHub</a>
               </Button>
             </div>
-            <p className="text-xs text-muted-foreground mt-2">Links pending</p>
+            <p className="text-xs text-muted-foreground mt-2">Figma link pending</p>
           </section>
 
           {/* Reflections & Outcomes */}
