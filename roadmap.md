@@ -19,3 +19,6 @@
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
 - [x] Use the removed home page photo on the Contact page "Let's Work Together" section.
 - [x] Link the SportX "View on GitHub" button to https://github.com/ASUCICREPO/SportX.
+- [x] Add the supplied SportX Figma link.
+- [x] Improve footer text and icon contrast.
+- [x] Move the contact steps above the form and full uncropped photo as a horizontal guide.

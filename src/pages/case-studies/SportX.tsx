@@ -120,13 +120,12 @@ const SportX = () => {
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild variant="outline">
-                <a href="#">View Figma Prototype</a>
+                <a href="https://www.figma.com/make/QDgR8xZg3tLDHhH0xwDRlJ/SportX_Project_ChatVersion?fullscreen=1&t=wzBSBrfeMhcpnTGx-1&code-node-id=0-9" target="_blank" rel="noopener noreferrer">View Figma Prototype</a>
               </Button>
               <Button asChild variant="outline">
                 <a href="https://github.com/ASUCICREPO/SportX" target="_blank" rel="noopener noreferrer">View on GitHub</a>
               </Button>
             </div>
-            <p className="text-xs text-muted-foreground mt-2">Figma link pending</p>
           </section>
 
           {/* Reflections & Outcomes */}

@@ -26,51 +26,48 @@ const Contact = () => {
             </p>
           </div>
 
-          {/* Content Grid - Form and Steps side by side */}
+          <ol aria-label="Working together" className="grid grid-cols-3 gap-3 sm:gap-8 mb-12 [&_p]:break-words [&_p]:text-xs sm:[&_p]:text-base">
+                <li className="relative min-w-0 before:absolute before:top-6 before:left-6 before:h-1 before:w-[calc(100%+0.75rem)] sm:before:w-[calc(100%+2rem)] before:bg-primary/30">
+                  <div className="relative z-10 mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
+                    <span className="text-lg font-bold text-primary">01</span>
+                  </div>
+                  <div>
+                    <h3 className="text-sm sm:text-lg font-semibold mb-2">Discovery Call</h3>
+                    <p className="text-sm sm:text-base text-muted-foreground">Let's discuss your project goals and understand your vision. We'll explore your requirements and define success metrics.</p>
+                  </div>
+                </li>
+
+                <li className="relative min-w-0 before:absolute before:top-6 before:left-6 before:h-1 before:w-[calc(100%+0.75rem)] sm:before:w-[calc(100%+2rem)] before:bg-primary/30">
+                  <div className="relative z-10 mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
+                    <span className="text-lg font-bold text-primary">02</span>
+                  </div>
+                  <div>
+                    <h3 className="text-sm sm:text-lg font-semibold mb-2">Research & Strategy</h3>
+                    <p className="text-sm sm:text-base text-muted-foreground">Deep dive into user needs and market research. We'll develop a comprehensive strategy tailored to your audience.</p>
+                  </div>
+                </li>
+
+                <li className="relative min-w-0">
+                  <div className="relative z-10 mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
+                    <span className="text-lg font-bold text-primary">03</span>
+                  </div>
+                  <div>
+                    <h3 className="text-sm sm:text-lg font-semibold mb-2">Design & Deliver</h3>
+                    <p className="text-sm sm:text-base text-muted-foreground">Bring your vision to life with beautiful designs and seamless implementation. We'll iterate until perfection.</p>
+                  </div>
+                </li>
+          </ol>
+
+          {/* Contact form and full portrait */}
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
               <ContactForm />
             </div>
-
-            <div className="relative flex flex-col py-4 pl-2 min-h-[600px]">
-              <img
-                src={portfolioAsset.url}
-                alt="Sandrah Bosire leaning forward on a desk and smiling"
-                className="w-full aspect-[4/3] object-cover object-top rounded-2xl mb-10"
-              />
-
-              <div className="flex flex-col gap-8 mt-auto">
-                <div className="flex gap-4 items-start relative z-10">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border-4 border-background">
-                    <span className="text-lg font-bold text-primary">01</span>
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold mb-2">Discovery Call</h3>
-                    <p className="text-muted-foreground">Let's discuss your project goals and understand your vision. We'll explore your requirements and define success metrics.</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4 items-start relative z-10">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center border-4 border-background">
-                    <span className="text-lg font-bold text-secondary">02</span>
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold mb-2">Research & Strategy</h3>
-                    <p className="text-muted-foreground">Deep dive into user needs and market research. We'll develop a comprehensive strategy tailored to your audience.</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-4 items-start relative z-10">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center border-4 border-background">
-                    <span className="text-lg font-bold text-accent">03</span>
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold mb-2">Design & Deliver</h3>
-                    <p className="text-muted-foreground">Bring your vision to life with beautiful designs and seamless implementation. We'll iterate until perfection.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <img
+              src={portfolioAsset.url}
+              alt="Sandrah Bosire leaning forward on a desk and smiling"
+              className="block w-full h-auto rounded-2xl"
+            />
           </div>
         </div>
         </section>
