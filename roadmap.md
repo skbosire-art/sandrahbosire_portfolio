@@ -15,4 +15,5 @@
 - [x] Replace the SportX card image on the Case Studies listing with the uploaded stadium photo.
 - [x] Use the uploaded petroglyph photo as the Petroglyph Analyzer card image.
 - [x] Match the Petroglyph Analyzer card description and tags to its case-study page.
+- [x] Replace the home page hero portrait with the uploaded studio headshot.
 - [ ] Decide whether to retire the older ShambaTech card pointing to /case-studies/shambatech.
