@@ -53,7 +53,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="text-sm sm:text-lg font-semibold mb-2">Design & Deliver</h3>
-                    <p className="text-sm sm:text-base text-muted-foreground">Bring your vision to life with beautiful designs and seamless implementation. We'll iterate until perfection.</p>
+                    <p className="text-sm sm:text-base text-muted-foreground">Bring your vision to life with beautiful designs and a smooth build. We'll iterate until it feels right.</p>
                   </div>
                 </li>
           </ol>
