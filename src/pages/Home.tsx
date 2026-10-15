@@ -8,6 +8,9 @@ import portfolioAsset from "@/assets/sandrah-bosire-headshot.jpg.asset.json";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import designDecadesCover from "@/assets/madonna-magazine.png";
+import laserCraftCardAsset from "@/assets/Makerspace_Hayden.jpg.asset.json";
+import sportxCardAsset from "@/assets/sportx.jpg.asset.json";
+import petroglyphCardAsset from "@/assets/cda.webp.asset.json";
 
 const Home = () => {
   return (
@@ -82,8 +85,108 @@ const Home = () => {
 
             <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto items-stretch">
               {/* Project 1 */}
-              <Link to="/case-studies/design-through-decades">
+              <Link to="/case-studies/sportx">
                 <Card className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer h-full flex flex-col">
+                  <div className="aspect-video overflow-hidden">
+                    <img
+                      src={sportxCardAsset.url}
+                      alt="SportX stadium scoreboard and field"
+                      className="w-full h-full object-cover transition-smooth hover:scale-105"
+                    />
+                  </div>
+                  <CardHeader>
+                    <div className="flex items-center justify-between mb-2">
+                      <CardTitle className="text-2xl">SportX Athlete Brand Studio</CardTitle>
+                      <span className="text-sm text-muted-foreground">2026</span>
+                    </div>
+                    <CardDescription className="text-base">
+                      How might we help student-athletes discover brand partnership and career opportunities, connect
+                      with the right contacts, and confidently pitch themselves, without the process feeling like
+                      paperwork?
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent className="mt-auto">
+                    <div className="flex flex-wrap gap-2">
+                      <Badge variant="secondary">UX Design</Badge>
+                      <Badge variant="secondary">Product Strategy</Badge>
+                      <Badge variant="secondary">AI/SaaS</Badge>
+                    </div>
+                  </CardContent>
+                </Card>
+              </Link>
+
+              {/* Project 2 */}
+              <Link to="/case-studies/cda-petroglyph">
+                <Card
+                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer h-full flex flex-col"
+                  style={{ animationDelay: "0.1s" }}
+                >
+                  <div className="aspect-video overflow-hidden">
+                    <img
+                      src={petroglyphCardAsset.url}
+                      alt="Petroglyph carvings of a rider, horned figures and a wheel motif"
+                      className="w-full h-full object-cover transition-smooth hover:scale-105"
+                    />
+                  </div>
+                  <CardHeader>
+                    <div className="flex items-center justify-between mb-2">
+                      <CardTitle className="text-2xl">Petroglyph Analyzer</CardTitle>
+                      <span className="text-sm text-muted-foreground">2026</span>
+                    </div>
+                    <CardDescription className="text-base">
+                      How might we help archaeologists review hundreds of petroglyph panels with AI, without the
+                      interface ever telling them what a carving means?
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent className="mt-auto">
+                    <div className="flex flex-wrap gap-2">
+                      <Badge variant="secondary">UX Design</Badge>
+                      <Badge variant="secondary">AI Product</Badge>
+                      <Badge variant="secondary">Research Tool</Badge>
+                    </div>
+                  </CardContent>
+                </Card>
+              </Link>
+
+              {/* Project 3 */}
+              <Link to="/case-studies/lasercraft">
+                <Card
+                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer h-full flex flex-col"
+                  style={{ animationDelay: "0.2s" }}
+                >
+                  <div className="aspect-video overflow-hidden">
+                    <img
+                      src={laserCraftCardAsset.url}
+                      alt="ASU Library Makerspace banner"
+                      className="w-full h-full object-cover transition-smooth hover:scale-105"
+                    />
+                  </div>
+                  <CardHeader>
+                    <div className="flex items-center justify-between mb-2">
+                      <CardTitle className="text-2xl">LaserCraft from flat to form</CardTitle>
+                      <span className="text-sm text-muted-foreground">2025</span>
+                    </div>
+                    <CardDescription className="text-base">
+                      How might we help a first-time student finish a safe laser cut at the ASU Makerspace, and choose
+                      the right material when a flat design becomes a 3D object?
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent className="mt-auto">
+                    <div className="flex flex-wrap gap-2">
+                      <Badge variant="secondary">Technical Documentation</Badge>
+                      <Badge variant="secondary">Information Design</Badge>
+                      <Badge variant="secondary">Research</Badge>
+                    </div>
+                  </CardContent>
+                </Card>
+              </Link>
+
+              {/* Project 4 */}
+              <Link to="/case-studies/design-through-decades">
+                <Card
+                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer h-full flex flex-col"
+                  style={{ animationDelay: "0.3s" }}
+                >
                   <div className="aspect-video overflow-hidden">
                     <img
                       src={designDecadesCover}
@@ -106,106 +209,6 @@ const Home = () => {
                       <Badge variant="secondary">UX Research</Badge>
                       <Badge variant="secondary">UI Design</Badge>
                       <Badge variant="secondary">Editorial Design</Badge>
-                    </div>
-                  </CardContent>
-                </Card>
-              </Link>
-
-              {/* Project 2 */}
-              <Link to="/case-studies/lasercraft">
-                <Card
-                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0 h-full flex flex-col"
-                  style={{ animationDelay: "0.1s" }}
-                >
-                  <div className="aspect-video overflow-hidden relative">
-                    <img
-                      src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
-                      alt="LaserCraft from flat to form"
-                      className="w-full h-full object-cover transition-smooth hover:scale-105"
-                    />
-                    <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">Coming Soon</Badge>
-                  </div>
-                  <CardHeader>
-                    <div className="flex items-center justify-between mb-2">
-                      <CardTitle className="text-2xl">LaserCraft from flat to form</CardTitle>
-                      <span className="text-sm text-muted-foreground">2025</span>
-                    </div>
-                    <CardDescription className="text-base">
-                      Transforming 2D designs into 3D reality through laser cutting technology, bridging digital design
-                      with physical fabrication.
-                    </CardDescription>
-                  </CardHeader>
-                  <CardContent className="mt-auto">
-                    <div className="flex flex-wrap gap-2">
-                      <Badge variant="secondary">Product Design</Badge>
-                      <Badge variant="secondary">Innovation</Badge>
-                      <Badge variant="secondary">Print</Badge>
-                    </div>
-                  </CardContent>
-                </Card>
-              </Link>
-
-              {/* Project 3 */}
-              <Link to="/case-studies/shambatech">
-                <Card
-                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0 h-full flex flex-col"
-                  style={{ animationDelay: "0.2s" }}
-                >
-                  <div className="aspect-video overflow-hidden relative">
-                    <img
-                      src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
-                      alt="ShambaTech"
-                      className="w-full h-full object-cover transition-smooth hover:scale-105"
-                    />
-                    <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">Coming Soon</Badge>
-                  </div>
-                  <CardHeader>
-                    <div className="flex items-center justify-between mb-2">
-                      <CardTitle className="text-2xl">ShambaTech</CardTitle>
-                      <span className="text-sm text-muted-foreground">2023</span>
-                    </div>
-                    <CardDescription className="text-base">
-                      Empowering farmers with technology-driven solutions for sustainable agriculture, connecting
-                      farming communities with modern tools and resources.
-                    </CardDescription>
-                  </CardHeader>
-                  <CardContent className="mt-auto">
-                    <div className="flex flex-wrap gap-2">
-                      <Badge variant="secondary">AgriTech</Badge>
-                      <Badge variant="secondary">Mobile App</Badge>
-                    </div>
-                  </CardContent>
-                </Card>
-              </Link>
-
-              {/* Project 4 */}
-              <Link to="/case-studies/de-jure">
-                <Card
-                  className="overflow-hidden hover:shadow-lg transition-smooth animate-in cursor-pointer opacity-70 grayscale-[30%] hover:opacity-100 hover:grayscale-0 h-full flex flex-col"
-                  style={{ animationDelay: "0.3s" }}
-                >
-                  <div className="aspect-video overflow-hidden relative">
-                    <img
-                      src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop"
-                      alt="DeJure"
-                      className="w-full h-full object-cover transition-smooth hover:scale-105"
-                    />
-                    <Badge className="absolute top-3 right-3 bg-primary/90 text-primary-foreground">Coming Soon</Badge>
-                  </div>
-                  <CardHeader>
-                    <div className="flex items-center justify-between mb-2">
-                      <CardTitle className="text-2xl">DeJure</CardTitle>
-                      <span className="text-sm text-muted-foreground">2022</span>
-                    </div>
-                    <CardDescription className="text-base">
-                      Democratizing access to legal information and services, making legal processes more accessible and
-                      understandable for everyday users.
-                    </CardDescription>
-                  </CardHeader>
-                  <CardContent className="mt-auto">
-                    <div className="flex flex-wrap gap-2">
-                      <Badge variant="secondary">LegalTech</Badge>
-                      <Badge variant="secondary">Web Platform</Badge>
                     </div>
                   </CardContent>
                 </Card>

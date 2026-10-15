@@ -120,7 +120,13 @@ const CaseStudies = () => {
   ];
 
   const categories: ("All" | Category)[] = ["All", "Customer-Facing", "Academic", "Personal"];
-  const filteredProjects = projects.filter(
+
+  // Newest work first. For spans like "2022 to 2023" the latest year decides the slot.
+  const latestYear = (year: string) => Math.max(...(year.match(/\d{4}/g) ?? ["0"]).map(Number));
+
+  const sortedProjects = [...projects].sort((a, b) => latestYear(b.year) - latestYear(a.year));
+
+  const filteredProjects = sortedProjects.filter(
     (project) => activeCategory === "All" || project.category === activeCategory
   );
 

@@ -22,3 +22,5 @@
 - [x] Add the supplied SportX Figma link.
 - [x] Improve footer text and icon contrast.
 - [x] Move the contact steps above the form and full uncropped photo as a horizontal guide.
+- [x] Sort the Case Studies listing newest year first, with spans like "2022 to 2023" placed by their latest year.
+- [x] Feature the four most recent finished projects on the home page, in year order.
