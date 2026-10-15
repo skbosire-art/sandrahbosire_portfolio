@@ -27,7 +27,7 @@ const Contact = () => {
           </div>
 
           {/* Content Grid - Form and Steps side by side */}
-          <div className="grid md:grid-cols-2 gap-12 items-stretch">
+          <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="bg-card p-8 rounded-2xl shadow-sm border border-border">
               <ContactForm />
             </div>
