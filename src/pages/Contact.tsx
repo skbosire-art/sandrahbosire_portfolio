@@ -1,6 +1,7 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
+import portfolioAsset from "@/assets/portfolio.jpg.asset.json";
 
 const Contact = () => {
   return (
