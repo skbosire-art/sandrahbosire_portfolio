@@ -27,8 +27,8 @@ const Contact = () => {
           </div>
 
           <ol aria-label="Working together" className="grid grid-cols-3 gap-3 sm:gap-8 mb-12 [&_p]:break-words [&_p]:text-xs sm:[&_p]:text-base">
-                <li className="relative min-w-0 before:absolute before:top-6 before:left-1/2 before:h-1 before:w-[calc(100%+0.75rem)] sm:before:w-[calc(100%+2rem)] before:bg-primary/30">
-                  <div className="relative z-10 mx-auto mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
+                <li className="relative min-w-0">
+                  <div className="relative z-10 mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
                     <span className="text-lg font-bold text-primary">01</span>
                   </div>
                   <div>
@@ -37,8 +37,8 @@ const Contact = () => {
                   </div>
                 </li>
 
-                <li className="relative min-w-0 before:absolute before:top-6 before:left-1/2 before:h-1 before:w-[calc(100%+0.75rem)] sm:before:w-[calc(100%+2rem)] before:bg-primary/30">
-                  <div className="relative z-10 mx-auto mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
+                <li className="relative min-w-0">
+                  <div className="relative z-10 mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
                     <span className="text-lg font-bold text-primary">02</span>
                   </div>
                   <div>
@@ -48,7 +48,7 @@ const Contact = () => {
                 </li>
 
                 <li className="relative min-w-0">
-                  <div className="relative z-10 mx-auto mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
+                  <div className="relative z-10 mb-4 flex-shrink-0 w-12 h-12 rounded-full bg-background flex items-center justify-center border-4 border-primary">
                     <span className="text-lg font-bold text-primary">03</span>
                   </div>
                   <div>
