@@ -49,7 +49,7 @@ const SportX = () => {
                   <span className="font-bold text-primary text-xl">1</span>
                 </div>
                 <h3 className="font-semibold mb-2 text-xl">Role</h3>
-                <p className="text-sm text-muted-foreground">UX Design Lead — end-to-end IA, flows, screens, copy</p>
+                <p className="text-sm text-muted-foreground">UX Design Lead. I owned the information architecture, flows, screens and copy end to end.</p>
               </div>
               <div className="bg-card border rounded-lg p-6 text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -63,7 +63,7 @@ const SportX = () => {
                   <span className="font-bold text-primary text-xl">3</span>
                 </div>
                 <h3 className="font-semibold mb-2 text-xl">Impact</h3>
-                <p className="text-sm text-muted-foreground">Client approved, launching to students in ~2 weeks, Maricopa Chamber of Commerce brand partnership underway</p>
+                <p className="text-sm text-muted-foreground">The client responded strongly to the design. The product is not live yet. Student testing and a brand partnership with the Maricopa Chamber of Commerce are next.</p>
               </div>
             </div>
           </section>
@@ -72,11 +72,11 @@ const SportX = () => {
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Discovery & Research</h4>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              I started with a solo click-through audit of the existing prototype, counting every screen and field in the onboarding flow: six screens for what was meant to be fast, simple entry. Measured against the client's stated direction toward speed and simplicity, the gap was clear. I brought these findings to the team in walkthrough sessions with Sean Sannier, Arun, and the wider CIC team to validate and sharpen them.
+              I started with a solo click-through audit of the existing prototype, counting every screen and field in the onboarding flow. It had six screens for what was meant to be fast, simple entry. Against the client's direction toward speed and simplicity, the gap was clear. I then walked the findings through with the cloud developer, a teammate and the wider CIC team to check and sharpen them.
             </p>
             <div className="bg-muted/50 p-8 rounded-lg">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                This phase was audit and stakeholder-driven — I didn't yet have direct input from student-athletes themselves. That gap shows up again in Reflections.
+                This phase was an audit and stakeholder meetings. I had no direct input from student-athletes. That gap comes back in Reflections.
               </p>
             </div>
           </section>
@@ -103,21 +103,32 @@ const SportX = () => {
                 <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">3</div>
                 <div>
                   <h4 className="font-semibold">Cutting the Interview Coach</h4>
-                  <p className="text-sm text-muted-foreground">Stripped roughly 70% of an inherited academic template — persona selection, fixed question sets, slide upload — down to a focused three-step flow: record pitch, Q&A practice, review and analytics.</p>
+                  <p className="text-sm text-muted-foreground">The interview coach started as an inherited academic template with persona selection, fixed question sets and slide upload. I cut it down to a three-step flow: record a pitch, practice Q&A, and review analytics.</p>
                 </div>
               </div>
             </div>
             <p className="text-muted-foreground leading-relaxed">
-              ASU gold as the single accent color, no emojis or em dashes in any copy, mobile-first layout, and 'Opportunity' standardized as the only user-facing label.
+              Design rules I held across the product: ASU gold as the single accent color, a mobile-first layout, no emojis in copy, and 'Opportunity' as the only user-facing label.
             </p>
           </section>
 
           {/* Final Solution & Prototypes */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Final Solution & Prototypes</h4>
-            <p className="text-muted-foreground leading-relaxed mb-8">
-              The product launches to ASU student-athletes in approximately two weeks.
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              SportX Athlete Brand Studio is a tool for ASU student-athletes who want brand partnerships and career opportunities. A short guided chat with tap-to-answer chips replaces the old six-screen wizard. The product then surfaces opportunities with the right contacts, helps draft outreach, and tracks each pitch as Draft, Sent or Deal Landed.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              An interview coach lets an athlete record a pitch, practice Q&A, and review analytics before a real conversation. The product is not live yet. It is on its way to student-athletes.
+            </p>
+            <div className="grid md:grid-cols-2 gap-6 mb-8">
+              <div className="rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
+                <span className="text-muted-foreground">Add screenshot: chat onboarding</span>
+              </div>
+              <div className="rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
+                <span className="text-muted-foreground">Add screenshot: outreach tracking</span>
+              </div>
+            </div>
             <div className="flex flex-wrap gap-4">
               <Button asChild variant="outline">
                 <a href="https://www.figma.com/make/QDgR8xZg3tLDHhH0xwDRlJ/SportX_Project_ChatVersion?fullscreen=1&t=wzBSBrfeMhcpnTGx-1&code-node-id=0-9" target="_blank" rel="noopener noreferrer">View Figma Prototype</a>
@@ -125,14 +136,20 @@ const SportX = () => {
               <Button asChild variant="outline">
                 <a href="https://github.com/ASUCICREPO/SportX" target="_blank" rel="noopener noreferrer">View on GitHub</a>
               </Button>
+              <Button asChild variant="outline">
+                <a href="https://cic.asu.edu/challenges/sportx-connect-asu" target="_blank" rel="noopener noreferrer">Read the ASU CIC page</a>
+              </Button>
             </div>
           </section>
 
           {/* Reflections & Outcomes */}
           <section className="mb-16 bg-muted/50 p-8 rounded-lg">
             <h4 className="text-3xl font-semibold mb-6">Reflections & Outcomes</h4>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+              The client responded strongly to the final design. The product is not live yet, so I cannot report usage. The next steps are testing with student-athletes and a partnership with the Maricopa Chamber of Commerce to bring more brands onto the platform for NIL deals.
+            </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              The client's reaction to the final design was strongly positive. The next steps are concrete: usability testing with actual student-athletes, and a partnership with the Maricopa Chamber of Commerce to bring more brands onto the platform for NIL deals. If I were to start over, I'd push to get student-athletes into the room during Discovery, not just stakeholders — their friction points would have shaped the onboarding redesign even earlier.
+              If I started over, I would get student-athletes into the room during Discovery, not only stakeholders. Their friction points would have shaped the onboarding redesign sooner. I designed for them without ever sitting down with one.
             </p>
           </section>
 
