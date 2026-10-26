@@ -1,5 +1,8 @@
 # Tasks
 
+- [ ] Replace Development Process Navigator placeholder copy with the supplied case study.
+- [ ] Update only the Development Process Navigator listing entry and verify its page links.
+
 - [x] Create Petroglyph Analyzer and Development Process Navigator skeleton pages.
 - [x] Replace LaserCraft construction page with the requested skeleton.
 - [x] Register new routes and verify the linked navigation flow.
