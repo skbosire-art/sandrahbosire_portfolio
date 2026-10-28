@@ -4,6 +4,9 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
+import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
+import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
 
 const SportX = () => {
   return (
@@ -106,6 +109,13 @@ const SportX = () => {
                   <p className="text-sm text-muted-foreground">The interview coach started as an inherited academic template with persona selection, fixed question sets and slide upload. I cut it down to a three-step flow: record a pitch, practice Q&A, and review analytics.</p>
                 </div>
               </div>
+              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
+                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">4</div>
+                <div>
+                  <h4 className="font-semibold">An admin view for program staff</h4>
+                  <p className="text-sm text-muted-foreground">Staff needed to see the program and steer the AI, not only the athletes. I designed an admin dashboard with three parts: analytics on the outreach pipeline, a list of student-athletes, and a knowledge base.</p>
+                </div>
+              </div>
             </div>
             <p className="text-muted-foreground leading-relaxed">
               Design rules I held across the product: ASU gold as the single accent color, a mobile-first layout, no emojis in copy, and 'Opportunity' as the only user-facing label.
@@ -121,6 +131,9 @@ const SportX = () => {
             <p className="text-muted-foreground leading-relaxed mb-8">
               An interview coach lets an athlete record a pitch, practice Q&A, and review analytics before a real conversation. The product is not live yet. It is on its way to student-athletes.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              Staff get an admin dashboard, which is built into the product. The knowledge base is how the AI is guided. Documents staff upload, such as NIL compliance policies, outreach templates and partnership guidelines, shape discovery results, outreach drafts and compliance behavior across the platform.
+            </p>
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <div className="rounded-lg overflow-hidden bg-muted aspect-video flex items-center justify-center">
                 <span className="text-muted-foreground">Add screenshot: chat onboarding</span>
@@ -129,6 +142,22 @@ const SportX = () => {
                 <span className="text-muted-foreground">Add screenshot: outreach tracking</span>
               </div>
             </div>
+            <h3 className="text-xl font-semibold mb-4">Admin dashboard</h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
+              <figure>
+                <img src={adminAnalytics.url} alt="Admin dashboard analytics tab showing the outreach pipeline" className="w-full h-auto rounded-lg border" />
+                <figcaption className="text-sm text-muted-foreground mt-2">Analytics: the outreach pipeline</figcaption>
+              </figure>
+              <figure>
+                <img src={adminStudents.url} alt="Admin dashboard student list with search and sport filter" className="w-full h-auto rounded-lg border" />
+                <figcaption className="text-sm text-muted-foreground mt-2">Students: search and filter athletes</figcaption>
+              </figure>
+              <figure>
+                <img src={adminKnowledgeBase.url} alt="Admin knowledge base where staff upload documents that guide the AI" className="w-full h-auto rounded-lg border" />
+                <figcaption className="text-sm text-muted-foreground mt-2">Knowledge base: documents that guide the AI</figcaption>
+              </figure>
+            </div>
+            <p className="text-xs text-muted-foreground mb-8">Screens from the design file. Names and numbers shown are sample data.</p>
             <div className="flex flex-wrap gap-4">
               <Button asChild variant="outline">
                 <a href="https://www.figma.com/make/QDgR8xZg3tLDHhH0xwDRlJ/SportX_Project_ChatVersion?fullscreen=1&t=wzBSBrfeMhcpnTGx-1&code-node-id=0-9" target="_blank" rel="noopener noreferrer">View Figma Prototype</a>
