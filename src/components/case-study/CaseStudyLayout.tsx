@@ -23,9 +23,7 @@ const Gallery = ({ images }: { images?: CaseStudyImage[] }) => {
     <div className={`grid grid-cols-1 ${cols} gap-6 my-6`}>
       {images.map((img) => (
         <figure key={img.src}>
-          <div className="rounded-lg overflow-hidden bg-muted">
-            <img src={img.src} alt={img.alt} loading="lazy" className="w-full aspect-[4/3] object-contain" />
-          </div>
+          <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} />
           {img.caption && <figcaption className="text-sm text-muted-foreground mt-2">{img.caption}</figcaption>}
         </figure>
       ))}

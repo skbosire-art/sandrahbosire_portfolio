@@ -2,6 +2,8 @@ export interface CaseStudyImage {
   src: string;
   alt: string;
   caption?: string;
+  /** Overrides the gallery image classes, e.g. aspect ratio and fit. */
+  imgClassName?: string;
 }
 
 export interface CaseStudyContent {
