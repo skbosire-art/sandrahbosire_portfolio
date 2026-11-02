@@ -28,4 +28,5 @@
 - [x] Sort the Case Studies listing newest year first, with spans like "2022 to 2023" placed by their latest year.
 - [x] Feature the four most recent finished projects on the home page, in year order.- [x] Build shared case study layout and migrate Design Through the Decades.
 - [x] Migrate LaserCraft to the shared layout.
+- [x] Migrate SportX to the shared layout.
 - [ ] Migrate remaining case studies to the shared layout.
