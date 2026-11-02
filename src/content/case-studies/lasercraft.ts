@@ -71,9 +71,9 @@ export const lasercraft: CaseStudyContent = {
     "Layered Winnie the Pooh reliefs in wood and in white and black acrylic",
   ],
   deliverableImages: [
-    { src: layerAsset.url, alt: "A single laser-cut wooden layer of Winnie the Pooh eating from a honey pot, black outline against white fill", caption: "One layer on its own" },
-    { src: layersAsset.url, alt: "Four flat laser-cut wooden Winnie the Pooh layers laid out on carpet, each engraved with a different scene", caption: "Four flat wood cuts, one scene each" },
-    { src: assembledAsset.url, alt: "The assembled multi-layer wooden Winnie the Pooh piece, stacked so the engraved scenes read as one figure with depth", caption: "Stacked, the wood layers read as one figure with depth" },
+    { src: layerAsset.url, alt: "A single laser-cut wooden layer of Winnie the Pooh eating from a honey pot, black outline against white fill", caption: "One layer on its own", imgClassName: "aspect-[3/4] object-cover" },
+    { src: layersAsset.url, alt: "Four flat laser-cut wooden Winnie the Pooh layers laid out on carpet, each engraved with a different scene", caption: "Four flat wood cuts, one scene each", imgClassName: "aspect-[3/4] object-cover" },
+    { src: assembledAsset.url, alt: "The assembled multi-layer wooden Winnie the Pooh piece, stacked so the engraved scenes read as one figure with depth", caption: "Stacked, the wood layers read as one figure with depth", imgClassName: "aspect-[3/4] object-cover" },
   ],
   results: [
     "The ASU Makerspace at Hayden Library adopted the revamped Intro to Laser Cutting manual.",
