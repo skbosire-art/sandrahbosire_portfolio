@@ -15,6 +15,24 @@ const Figure = ({ image }: { image: CaseStudyImage }) => (
   </figure>
 );
 
+const Gallery = ({ images }: { images?: CaseStudyImage[] }) => {
+  if (!images || images.length === 0) return null;
+  if (images.length === 1) return <Figure image={images[0]} />;
+  const cols = images.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2";
+  return (
+    <div className={`grid grid-cols-1 ${cols} gap-6 my-6`}>
+      {images.map((img) => (
+        <figure key={img.src}>
+          <div className="rounded-lg overflow-hidden bg-muted">
+            <img src={img.src} alt={img.alt} loading="lazy" className="w-full aspect-[4/3] object-contain" />
+          </div>
+          {img.caption && <figcaption className="text-sm text-muted-foreground mt-2">{img.caption}</figcaption>}
+        </figure>
+      ))}
+    </div>
+  );
+};
+
 const Paragraphs = ({ items }: { items: string[] }) => (
   <>
     {items.map((p, i) => (
@@ -81,6 +99,17 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
             {/* 2. Problem statement and goals */}
             <Section title="Problem Statement and Goals" muted>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">{c.problem}</p>
+              {c.problemCards && (
+                <div className="grid sm:grid-cols-2 gap-6 mb-6">
+                  {c.problemCards.map((p) => (
+                    <div key={p.title} className="bg-card border rounded-lg p-6">
+                      <h3 className="text-xl font-semibold mb-2">{p.title}</h3>
+                      <p className="text-sm text-muted-foreground">{p.text}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              {c.problemNote && <p className="text-muted-foreground leading-relaxed mb-6">{c.problemNote}</p>}
               <h3 className="text-xl font-semibold mb-3">Goals</h3>
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
                 {c.goals.map((g) => <li key={g}>{g}</li>)}
@@ -95,7 +124,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                   <li key={m.title} className="relative mb-8 last:mb-0">
                     <div className="absolute -left-8 top-1 w-6 h-6 rounded-full bg-primary border-4 border-background shadow z-10" aria-hidden="true" />
                     <div className="ml-4">
-                      <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">{m.date}</span>
+                      {m.date && <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">{m.date}</span>}
                       <h3 className="text-lg font-semibold mb-1">{m.title}</h3>
                       <p className="text-sm text-muted-foreground">{m.text}</p>
                     </div>
@@ -103,7 +132,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 ))}
               </ol>
               {c.processText && <Paragraphs items={c.processText} />}
-              {c.processImages?.map((img) => <Figure key={img.alt} image={img} />)}
+              <Gallery images={c.processImages} />
             </Section>
 
             {/* 4. Research & methods */}
@@ -119,7 +148,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 </div>
               )}
               <Paragraphs items={c.research} />
-              {c.researchImages?.map((img) => <Figure key={img.alt} image={img} />)}
+              <Gallery images={c.researchImages} />
             </Section>
 
             {/* 5. Key design decisions */}
@@ -142,7 +171,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                 {c.deliverables.map((d) => <li key={d}>{d}</li>)}
               </ul>
-              {c.deliverableImages?.map((img) => <Figure key={img.alt} image={img} />)}
+              <Gallery images={c.deliverableImages} />
               {c.links && c.links.length > 0 && (
                 <div className="flex flex-wrap gap-4 mt-6">
                   {c.links.map((l) => (
@@ -157,13 +186,13 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
             {/* 7. Results */}
             <Section title="Results">
               <Paragraphs items={c.results} />
-              {c.resultImages?.map((img) => <Figure key={img.alt} image={img} />)}
+              <Gallery images={c.resultImages} />
             </Section>
 
             {/* 8. Reflections */}
             <Section title="Reflections">
               <Paragraphs items={c.reflections} />
-              {c.reflectionImages?.map((img) => <Figure key={img.alt} image={img} />)}
+              <Gallery images={c.reflectionImages} />
             </Section>
 
             <div className="border-t pt-8 flex flex-wrap gap-4 justify-between items-center">
