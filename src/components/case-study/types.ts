@@ -19,7 +19,6 @@ export interface CaseStudyContent {
   timeline: { date?: string; title: string; text: string }[];
   processText?: string[];
   processImages?: CaseStudyImage[];
-  imageColumns?: 2 | 3;
   methods: { title: string; text: string }[];
   research: string[];
   researchImages?: CaseStudyImage[];
