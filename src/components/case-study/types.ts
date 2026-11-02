@@ -13,10 +13,13 @@ export interface CaseStudyContent {
   role: string;
   tools: string[];
   problem: string;
+  problemCards?: { title: string; text: string }[];
+  problemNote?: string;
   goals: string[];
-  timeline: { date: string; title: string; text: string }[];
+  timeline: { date?: string; title: string; text: string }[];
   processText?: string[];
   processImages?: CaseStudyImage[];
+  imageColumns?: 2 | 3;
   methods: { title: string; text: string }[];
   research: string[];
   researchImages?: CaseStudyImage[];
