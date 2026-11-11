@@ -82,7 +82,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                   playsInline
                   preload="metadata"
                   aria-label={c.video.alt}
-                  className="w-full rounded-lg bg-muted aspect-video"
+                  className="w-full rounded-lg"
                 />
                 {c.video.caption && (
                   <figcaption className="text-sm text-muted-foreground mt-2">{c.video.caption}</figcaption>

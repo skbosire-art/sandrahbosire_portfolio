@@ -12,8 +12,8 @@ export const sportx: CaseStudyContent = {
     "How might we help student-athletes discover brand partnership and career opportunities, connect with the right contacts, and confidently pitch themselves, without the process feeling like paperwork?",
   video: {
     src: sportxHeroVideo.url,
-    alt: "SportX Athlete Brand Studio marketing video",
-    caption: "SportX marketing video",
+    alt: "Demo video of the SportX Athlete Brand Studio product, made by Sandrah Bosire",
+    caption: "Demo video of SportX Athlete Brand Studio, made by Sandrah Bosire for this portfolio",
   },
   role: "UX Design Lead. I owned the information architecture, flows, screens and copy end to end.",
   tools: ["Figma Make", "Amazon Bedrock", "ASU/CIC infrastructure"],
