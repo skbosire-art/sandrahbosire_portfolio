@@ -46,6 +46,7 @@ const App = () => (
           <Route path="/case-studies/shambatech-iot" element={<ShambaTechIoT />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        <ChatWidget />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
