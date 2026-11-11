@@ -32,5 +32,4 @@
 - [ ] Migrate remaining case studies to the shared layout.
 
 ## Open tasks
-- SportX video caption/alt text update (user-supplied copy)
-- Portfolio chatbot (brief: user-uploads://Add_a_chatbot_to_the_portfolio._Use_the_pasted.md)
+- Chatbot rate limit (20 msgs/10 min per IP): no standard backend primitive; needs user confirmation for ad-hoc limiter
