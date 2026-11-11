@@ -10,6 +10,11 @@ export const sportx: CaseStudyContent = {
   tags: ["UX Design", "Product Strategy", "AI/SaaS"],
   description:
     "How might we help student-athletes discover brand partnership and career opportunities, connect with the right contacts, and confidently pitch themselves, without the process feeling like paperwork?",
+  video: {
+    src: sportxHeroVideo.url,
+    alt: "SportX Athlete Brand Studio marketing video",
+    caption: "SportX marketing video",
+  },
   role: "UX Design Lead. I owned the information architecture, flows, screens and copy end to end.",
   tools: ["Figma Make", "Amazon Bedrock", "ASU/CIC infrastructure"],
   problem:
