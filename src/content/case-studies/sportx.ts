@@ -1,4 +1,5 @@
 import type { CaseStudyContent } from "@/components/case-study/types";
+import sportxHeroVideo from "@/assets/sportx-hero.webm.asset.json";
 import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
 import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
 import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
