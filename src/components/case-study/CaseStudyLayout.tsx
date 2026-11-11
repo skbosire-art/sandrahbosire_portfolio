@@ -73,6 +73,23 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               <p className="text-xl text-muted-foreground leading-relaxed">{c.description}</p>
             </header>
 
+            {c.video && (
+              <figure className="mb-16">
+                <video
+                  src={c.video.src}
+                  poster={c.video.poster}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  aria-label={c.video.alt}
+                  className="w-full rounded-lg bg-muted aspect-video"
+                />
+                {c.video.caption && (
+                  <figcaption className="text-sm text-muted-foreground mt-2">{c.video.caption}</figcaption>
+                )}
+              </figure>
+            )}
+
             {c.hero && (
               <div className="mb-16 rounded-lg overflow-hidden bg-muted">
                 <img src={c.hero.src} alt={c.hero.alt} className="w-full h-auto" />
