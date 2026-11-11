@@ -30,3 +30,7 @@
 - [x] Migrate LaserCraft to the shared layout.
 - [x] Migrate SportX to the shared layout.
 - [ ] Migrate remaining case studies to the shared layout.
+
+## Open tasks
+- SportX video caption/alt text update (user-supplied copy)
+- Portfolio chatbot (brief: user-uploads://Add_a_chatbot_to_the_portfolio._Use_the_pasted.md)
