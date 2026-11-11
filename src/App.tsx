@@ -18,6 +18,7 @@ import SportX from "./pages/case-studies/SportX";
 import CDAPetroglyph from "./pages/case-studies/CDAPetroglyph";
 import DPN from "./pages/case-studies/DPN";
 import ShambaTechIoT from "./pages/case-studies/ShambaTechIoT";
+import ChatWidget from "./components/ChatWidget";
 
 const queryClient = new QueryClient();
 
@@ -45,6 +46,7 @@ const App = () => (
           <Route path="/case-studies/shambatech-iot" element={<ShambaTechIoT />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        <ChatWidget />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

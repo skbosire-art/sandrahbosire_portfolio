@@ -30,3 +30,6 @@
 - [x] Migrate LaserCraft to the shared layout.
 - [x] Migrate SportX to the shared layout.
 - [ ] Migrate remaining case studies to the shared layout.
+
+## Open tasks
+- Chatbot rate limit (20 msgs/10 min per IP): no standard backend primitive; needs user confirmation for ad-hoc limiter
