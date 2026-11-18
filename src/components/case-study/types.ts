@@ -1,6 +1,7 @@
 export interface CaseStudyImage {
   src?: string;
   kind?: "image" | "video";
+  loop?: boolean;
   placeholder?: string;
   alt: string;
   caption?: string;

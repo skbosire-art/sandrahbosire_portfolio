@@ -18,7 +18,7 @@ const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
 const Figure = ({ image }: { image: CaseStudyImage }) => (
   <figure className="my-6">
     <div className="rounded-xl overflow-hidden bg-muted">
-      {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline preload="metadata" aria-label={image.alt} className="w-full h-auto rounded-lg border" /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
+      {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className={`w-full h-auto rounded-lg border${image.loop ? " max-h-[720px] object-contain" : ""}`} /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
     </div>
     {image.caption && <figcaption className="text-sm text-muted-foreground mt-2">{image.caption}</figcaption>}
   </figure>
@@ -32,7 +32,7 @@ const Gallery = ({ images }: { images?: CaseStudyImage[] }) => {
     <div className={`grid grid-cols-1 ${cols} gap-6 my-6`}>
       {images.map((img, i) => (
         <figure key={i}>
-          {img.src ? (img.kind === "video" ? <video src={img.src} controls playsInline preload="metadata" aria-label={img.alt} className="w-full h-auto rounded-lg border" /> : <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} />) : <ImagePlaceholder image={img} />}
+          {img.src ? (img.kind === "video" ? <video src={img.src} controls playsInline loop={img.loop} preload="metadata" aria-label={img.alt} className="w-full h-auto rounded-lg border" /> : <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} />) : <ImagePlaceholder image={img} />}
           {img.caption && <figcaption className="text-sm text-muted-foreground mt-2">{img.caption}</figcaption>}
         </figure>
       ))}

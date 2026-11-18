@@ -5,12 +5,11 @@ import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
 import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
 import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
-import discoveryRecording from "@/assets/sportx-discover-vertical.mp4.asset.json";
 import draftRecording from "@/assets/sportx-draft-vertical.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-rehearse-vertical.mp4.asset.json";
 import dealRecording from "@/assets/sportx-deal-vertical.mp4.asset.json";
 import endCard from "@/assets/sportx-end-card.png.asset.json";
-import onboardingRecording from "@/assets/sportx-onboarding-vertical.mp4.asset.json";
+import onboardingDiscoveryRecording from "@/assets/sportx-onboarding-discovery.mp4.asset.json";
 
 export const sportx: CaseStudyContent = {
   title: "SPORTx Athlete Brand Studio",
@@ -69,8 +68,7 @@ export const sportx: CaseStudyContent = {
   research: [],
   decisions: [
     { title: "Wizard to guided chat", text: "The prototype’s onboarding was a six-step form. The first design review changed the question. Athletes already expect to talk to AI, so the form became a conversation, with tap-to-answer chips instead of fields.", images: [
-    { src: onboardingRecording.url, kind: "video", alt: "Onboarding chat in the mock-up", caption: "Onboarding chat" },
-    { src: discoveryRecording.url, kind: "video", alt: "Opportunity discovery in the mock-up", caption: "Opportunity discovery" },
+    { src: onboardingDiscoveryRecording.url, kind: "video", loop: true, alt: "Onboarding chat followed by opportunity discovery in the mock-up", caption: "Onboarding chat and opportunity discovery" },
     ] },
     { title: "One app for every device", text: "Athletes could be on a phone, an iPad or a laptop, so the product became a progressive web app. I designed for the phone first, then scaled the layout up.", images: [
     { alt: "SPORTx on a phone, an iPad and a laptop", placeholder: "SPORTx across phone, iPad and laptop", imgClassName: "aspect-[16/10]" },
