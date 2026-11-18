@@ -4,6 +4,7 @@ import sportxHeroPoster from "@/assets/sportx-hero-poster.png.asset.json";
 import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
 import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
 import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
+import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
 
 export const sportx: CaseStudyContent = {
   title: "SPORTx Athlete Brand Studio",
@@ -80,7 +81,7 @@ export const sportx: CaseStudyContent = {
     { alt: "Opportunity discovery in the mock-up", placeholder: "Recording or screens: opportunity discovery", caption: "Opportunity discovery" },
     { alt: "Outreach drafting in the mock-up", placeholder: "Recording or screens: outreach drafting", caption: "Outreach drafting" },
     { alt: "Interview coach in the mock-up", placeholder: "Recording or screens: interview coach", caption: "Interview coach" },
-    { alt: "Admin dashboard in the mock-up", placeholder: "Recording or screens: admin dashboard", caption: "Admin dashboard" },
+    { src: adminRecording.url, kind: "video", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
     { src: adminAnalytics.url, alt: "Admin dashboard analytics tab showing the outreach pipeline", caption: "Analytics: the outreach pipeline", imgClassName: "h-auto border" },
     { src: adminStudents.url, alt: "Admin dashboard student list with search and sport filter", caption: "Students: search and filter athletes", imgClassName: "h-auto border" },
     { src: adminKnowledgeBase.url, alt: "Admin knowledge base where staff upload documents that guide the AI", caption: "Knowledge base: documents that guide the AI", imgClassName: "h-auto border" },
