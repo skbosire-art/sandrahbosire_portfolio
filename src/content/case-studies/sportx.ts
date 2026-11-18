@@ -9,6 +9,7 @@ import statusRecording from "@/assets/sportx-status-flow-clean.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-interview-clean.mp4.asset.json";
 import endCard from "@/assets/sportx-end-card.png.asset.json";
 import onboardingDiscoveryRecording from "@/assets/sportx-onboarding-discovery-clean.mp4.asset.json";
+import fourDevices from "@/assets/sportx-four-devices.svg.asset.json";
 
 export const sportx: CaseStudyContent = {
   title: "SPORTx Athlete Brand Studio",
@@ -71,7 +72,7 @@ export const sportx: CaseStudyContent = {
     { src: onboardingDiscoveryRecording.url, kind: "video", loop: true, alt: "Onboarding chat followed by opportunity discovery in the mock-up", caption: "Onboarding chat and opportunity discovery" },
     ] },
     { title: "One app for every device", text: "Athletes could be on a phone, an iPad or a laptop, so the product became a progressive web app. I designed for the phone first, then scaled the layout up.", images: [
-    { alt: "SPORTx on a phone, an iPad and a laptop", placeholder: "SPORTx across phone, iPad and laptop", imgClassName: "aspect-[16/10]" },
+    { src: fourDevices.url, alt: "SPORTx on a phone, an iPad and a laptop" },
     ] },
     { title: "Simpler status tracking", text: "Athletes see three states on every outreach: Draft, Sent, Deal Landed. Program staff see the same three as Drafting, Sent and Deals Landed, so they can tell at a glance who is still working on a message.", images: [
     { src: statusRecording.url, kind: "video", loop: true, alt: "Outreach drafting followed by deal status tracking in the mock-up", caption: "Outreach drafting and deal status tracking" },
