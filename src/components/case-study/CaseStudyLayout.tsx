@@ -190,7 +190,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
             )}
 
             {/* 2. Problem statement and goals */}
-            <Section title="Problem Statement and Goals" muted>
+            <Section title="Problem Statement" muted>
               {splitParagraphs(c.problem).map((paragraph, i) => (
                 <p key={i} className="text-lg text-muted-foreground leading-relaxed mb-6">{paragraph}</p>
               ))}
@@ -207,7 +207,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 </div>
               )}
               {c.problemNote && <p className="text-muted-foreground leading-relaxed mb-6">{c.problemNote}</p>}
-              <h3 className="text-xl font-semibold mb-3">Goals</h3>
+              <h2 className="text-3xl font-semibold mb-6 mt-10">Goals</h2>
               {c.goalsIntro && <Paragraphs items={[c.goalsIntro]} />}
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
                 {c.goals.map((g) => <li key={g}>{g}</li>)}
