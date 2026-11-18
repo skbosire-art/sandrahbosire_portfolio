@@ -9,7 +9,7 @@ const Footer = () => {
 
   return (
     <footer className="relative bg-primary text-primary-foreground py-12 mt-24 overflow-hidden">
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container mx-auto px-5 sm:px-6 relative z-10">
         <div className="flex flex-col items-center gap-6">
           <div className="flex gap-6">
             {socialLinks.map((social) => (

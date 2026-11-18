@@ -10,7 +10,7 @@ const Contact = () => {
 
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
         {/* Contact Form Section */}
-        <section className="pt-32 pb-20 px-6 bg-muted">
+        <section className="pt-32 pb-20 px-5 sm:px-6 bg-muted">
         <div className="container mx-auto max-w-6xl">
           {/* Header Section - Centered */}
           <div className="text-center mb-16">

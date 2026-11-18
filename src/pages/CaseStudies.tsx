@@ -142,7 +142,7 @@ const CaseStudies = () => {
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <section className="pt-32 pb-20 px-6">
+        <section className="pt-32 pb-20 px-5 sm:px-6">
         <div className="container mx-auto">
           <div className="mb-16 animate-in">
             <h1 className="mb-4">Case Studies</h1>

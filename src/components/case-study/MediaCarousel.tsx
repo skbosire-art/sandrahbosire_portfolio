@@ -26,11 +26,11 @@ const MediaCarousel = ({ images }: { images: CaseStudyImage[] }) => {
           ))}
         </CarouselContent>
         <div className="flex items-center justify-center gap-4 mt-4">
-          <CarouselPrevious className="static translate-y-0" aria-label="Previous screen" />
+          <CarouselPrevious className="static translate-y-0 h-11 w-11 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2" aria-label="Previous screen" />
           <p className="text-sm text-muted-foreground" aria-live="polite">
             {current + 1} of {images.length}
           </p>
-          <CarouselNext className="static translate-y-0" aria-label="Next screen" />
+          <CarouselNext className="static translate-y-0 h-11 w-11 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2" aria-label="Next screen" />
         </div>
       </Carousel>
     </div>

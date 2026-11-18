@@ -9,15 +9,15 @@ const About = () => {
 
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
         {/* Page Subtitle */}
-        <div className="pt-24 pb-8 px-6">
+        <div className="pt-24 pb-8 px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
-          <h3 className="text-lg md:text-xl text-foreground font-bold leading-relaxed animate-fade-in whitespace-nowrap lg:text-4xl text-center">Designing with curiosity, 
+          <h3 className="text-lg md:text-xl text-foreground font-bold leading-relaxed animate-fade-in whitespace-normal sm:whitespace-nowrap lg:text-4xl text-center">Designing with curiosity, 
  powered by research, and grounded in real human stories.</h3>
         </div>
       </div>
 
       {/* Hero Image and About Content Section */}
-      <section className="pt-8 pb-12 px-6">
+      <section className="pt-8 pb-12 px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
             {/* About Content */}
@@ -63,14 +63,14 @@ const About = () => {
       </section>
 
       {/* Section Separator */}
-      <div className="px-6">
+      <div className="px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="section-separator"></div>
         </div>
       </div>
 
       {/* Personal Section */}
-      <section className="py-12 px-6">
+      <section className="py-12 px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="animate-in" style={{
           animationDelay: "0.3s"
@@ -95,7 +95,7 @@ const About = () => {
       </section>
 
       {/* Image Gallery Section */}
-      <section className="py-16 px-6">
+      <section className="py-16 px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="animate-in" style={{
           animationDelay: "0.2s"
@@ -126,14 +126,14 @@ const About = () => {
 
 
             {/* Section Separator */}
-      <div className="px-6">
+      <div className="px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="section-separator"></div>
         </div>
       </div>
     
     {/* Design Philosophy Section */}
-      <section className="py-16 px-6 bg-destructive-foreground">
+      <section className="py-16 px-5 sm:px-6 bg-destructive-foreground">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 animate-in" style={{
           animationDelay: "0.3s"

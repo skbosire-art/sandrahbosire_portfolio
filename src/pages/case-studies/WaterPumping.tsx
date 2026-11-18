@@ -53,7 +53,7 @@ const WaterPumping = () => {
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-      <article className="pt-32 pb-20 px-6">
+      <article className="pt-32 pb-20 px-5 sm:px-6">
         <div className="container mx-auto max-w-4xl">
           <Button asChild variant="ghost" className="mb-8">
             <Link to="/case-studies">

@@ -94,7 +94,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
       <Navigation />
       <span id={NO_AUDIO_ID} className="sr-only">This video has no audio.</span>
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <article className="pt-32 pb-20 px-6">
+        <article className="pt-32 pb-20 px-5 sm:px-6">
           <div className="container mx-auto max-w-4xl">
             <Button asChild variant="ghost" className="mb-8">
               <Link to="/case-studies">
@@ -132,7 +132,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                         className="block w-full rounded-sm bg-background"
                       />
                     </div>
-                    <div aria-hidden="true" className="relative mx-[-7%] h-3 rounded-b-xl device-alu device-shadow-sm md:h-4">
+                    <div aria-hidden="true" className="relative mx-[-5%] sm:mx-[-7%] h-3 rounded-b-xl device-alu device-shadow-sm md:h-4">
                       <span className="absolute left-1/2 top-0 h-1.5 w-[14%] -translate-x-1/2 rounded-b-md device-detail" />
                     </div>
                   </div>

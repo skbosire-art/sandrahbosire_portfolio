@@ -112,10 +112,10 @@ const ChatWidget = () => {
         onClick={() => setOpen((v) => !v)}
         aria-label={open ? "Close chat" : "Ask about my work"}
         aria-expanded={open}
-        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[60] rounded-full border-2 [border-color:hsl(var(--chat-outline))] shadow-lg h-12 px-4 sm:h-13 sm:px-5 gap-2"
+        className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 sm:bottom-6 sm:right-6 z-[60] rounded-full border-2 [border-color:hsl(var(--chat-outline))] shadow-lg h-12 w-12 p-0 sm:w-auto sm:h-13 sm:px-5 gap-2"
       >
-        <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-8 h-8 rounded-full bg-background -ml-2" />
-        <span className="text-sm font-semibold">Ask about my work</span>
+        <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-9 h-9 sm:w-8 sm:h-8 rounded-full bg-background sm:-ml-2" />
+        <span className="sr-only sm:not-sr-only text-sm font-semibold">Ask about my work</span>
       </Button>
 
       {open && (
@@ -123,7 +123,7 @@ const ChatWidget = () => {
           ref={panelRef}
           role="dialog"
           aria-label="Brownie, ask about Sandrah's work"
-          className="fixed z-[60] inset-x-0 bottom-0 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:w-[380px] sm:h-[520px] h-[70dvh] bg-card border sm:rounded-xl rounded-t-xl shadow-2xl flex flex-col overflow-hidden motion-safe:animate-in motion-safe:slide-in-from-bottom-4 motion-safe:fade-in motion-reduce:transition-none"
+          className="fixed z-[60] inset-x-0 bottom-0 h-[min(60dvh,480px)] max-h-[calc(100dvh-5rem)] [@media(max-height:500px)]:max-h-[calc(100dvh-4rem)] pb-[env(safe-area-inset-bottom)] sm:pb-0 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:w-[clamp(320px,26vw,400px)] sm:max-w-[calc(100vw-2rem)] sm:h-[min(520px,calc(100dvh-7.5rem))] sm:min-h-[320px] sm:[@media(max-height:500px)]:min-h-0 sm:max-h-none bg-card border sm:rounded-xl rounded-t-xl shadow-2xl flex flex-col overflow-hidden motion-safe:animate-in motion-safe:slide-in-from-bottom-4 motion-safe:fade-in motion-reduce:transition-none"
         >
           <div className="flex items-center justify-between px-4 py-3 border-b bg-muted/50">
             <div className="flex items-center gap-2">
@@ -139,7 +139,7 @@ const ChatWidget = () => {
               size="icon"
               onClick={() => setOpen(false)}
               aria-label="Close chat"
-              className="h-8 w-8"
+              className="h-11 w-11"
             >
               <X className="w-4 h-4" aria-hidden="true" />
             </Button>
@@ -192,7 +192,7 @@ const ChatWidget = () => {
           </div>
 
           <form
-            className="border-t p-3 flex items-center gap-2"
+            className="border-t p-3 flex items-center gap-2 shrink-0"
             onSubmit={(e) => {
               e.preventDefault();
               send(input);
@@ -213,7 +213,7 @@ const ChatWidget = () => {
               size="icon"
               disabled={loading || !input.trim()}
               aria-label="Send message"
-              className="rounded-full h-9 w-9 shrink-0"
+              className="rounded-full h-11 w-11 shrink-0"
             >
               {loading ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : <Send className="w-4 h-4" aria-hidden="true" />}
             </Button>

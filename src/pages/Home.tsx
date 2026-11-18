@@ -19,7 +19,7 @@ const Home = () => {
 
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
         {/* Hero Section */}
-        <section className="pt-32 pb-20 px-6">
+        <section className="pt-32 pb-20 px-5 sm:px-6">
           <div className="container mx-auto">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6 animate-in">
@@ -67,14 +67,14 @@ const Home = () => {
         </section>
 
         {/* Section Separator */}
-        <div className="px-6">
+        <div className="px-5 sm:px-6">
           <div className="container mx-auto">
             <div className="section-separator"></div>
           </div>
         </div>
 
         {/* Projects Section */}
-        <section className="py-20 px-6">
+        <section className="py-20 px-5 sm:px-6">
           <div className="container mx-auto">
             <div className="text-center mb-16 animate-in">
               <h2 className="mb-4">Featured Projects</h2>
@@ -224,14 +224,14 @@ const Home = () => {
         </section>
 
         {/* Section Separator */}
-        <div className="px-6">
+        <div className="px-5 sm:px-6">
           <div className="container mx-auto">
             <div className="section-separator"></div>
           </div>
         </div>
 
         {/* Contact Form Section */}
-        <section className="py-20 px-6 bg-muted">
+        <section className="py-20 px-5 sm:px-6 bg-muted">
           <div className="container mx-auto max-w-6xl">
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div className="space-y-8">
