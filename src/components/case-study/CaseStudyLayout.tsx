@@ -194,7 +194,9 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                   {c.methods.map((m) => (
                     <div key={m.title} className="bg-card border rounded-lg p-6">
                       <h3 className="text-xl font-semibold mb-2">{m.title}</h3>
-                      <p className="text-sm text-muted-foreground">{m.text}</p>
+                      {splitParagraphs(m.text).map((paragraph, i) => (
+                        <p key={i} className={`text-sm text-muted-foreground${i > 0 ? " mt-4" : ""}`}>{paragraph}</p>
+                      ))}
                       <Gallery images={m.images} />
                     </div>
                   ))}
