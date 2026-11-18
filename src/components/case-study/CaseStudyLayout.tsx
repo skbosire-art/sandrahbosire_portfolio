@@ -17,7 +17,7 @@ const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
 
 const Figure = ({ image }: { image: CaseStudyImage }) => (
   <figure className="my-6">
-    <div className={image.kind === "video" && image.loop ? "overflow-hidden" : "rounded-xl overflow-hidden bg-muted"}>
+    <div className={image.unframed || (image.kind === "video" && image.loop) ? "overflow-hidden" : "rounded-xl overflow-hidden bg-muted"}>
       {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className={image.loop ? "block mx-auto w-auto max-w-full h-auto max-h-[720px]" : "w-full h-auto rounded-lg border"} /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
     </div>
     {image.caption && <figcaption className="text-sm text-muted-foreground mt-2">{image.caption}</figcaption>}
