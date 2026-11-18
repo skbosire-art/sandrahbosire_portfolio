@@ -11,7 +11,7 @@ const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
   <div className={`w-full rounded-lg border border-dashed bg-muted flex flex-col items-center justify-center p-6 text-center text-muted-foreground ${image.imgClassName ?? "aspect-[4/3]"}`}>
     <span className="text-xs font-semibold">Image to add</span>
     {image.placeholder && <p className="text-sm mt-2">{image.placeholder}</p>}
-    {image.alt && <p className="text-sm mt-2">{image.alt}</p>}
+    {!image.placeholder && image.alt && <p className="text-sm mt-2">{image.alt}</p>}
   </div>
 );
 
@@ -189,7 +189,26 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {/* 4. Research & methods */}
             <Section title="Research & Methods">
-              {c.methods.length > 0 && (
+              {c.methods.length > 0 && (c.methodsFlat ? (
+                <div className="space-y-10 mb-6">
+                  {c.methods.map((m) => (
+                    <div key={m.title}>
+                      <h3 className="text-xl font-semibold mb-3">{m.title}</h3>
+                      <Paragraphs items={splitParagraphs(m.text)} />
+                      {m.images?.map((image, i) => (
+                        <figure key={i} className="my-6">
+                          {image.src ? (
+                            <img src={image.src} alt={image.alt} loading="lazy" className="w-full h-auto rounded-lg border" />
+                          ) : (
+                            <ImagePlaceholder image={{ ...image, imgClassName: "aspect-[16/10]" }} />
+                          )}
+                          {image.caption && <figcaption className="text-sm text-muted-foreground mt-2">{image.caption}</figcaption>}
+                        </figure>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+              ) : (
                 <div className={c.methodsStacked ? "grid grid-cols-1 gap-6 mb-6" : "grid md:grid-cols-2 gap-6 mb-6"}>
                   {c.methods.map((m) => (
                     <div key={m.title} className="bg-card border rounded-lg p-6">
@@ -201,7 +220,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                     </div>
                   ))}
                 </div>
-              )}
+              ))}
               <Paragraphs items={c.research} />
               <Gallery images={c.researchImages} />
             </Section>

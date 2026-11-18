@@ -27,6 +27,7 @@ export interface CaseStudyContent {
   processImages?: CaseStudyImage[];
   methods: { title: string; text: string; images?: CaseStudyImage[] }[];
   methodsStacked?: boolean;
+  methodsFlat?: boolean;
   research: string[];
   researchImages?: CaseStudyImage[];
   decisions: { title: string; text: string }[];

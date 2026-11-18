@@ -35,13 +35,14 @@ export const sportx: CaseStudyContent = {
     "Take a few minutes to onboard, not a few sittings",
   ],
   timeline: [
-    { title: "April: the prototype walkthrough", text: "SPORTx walked us through their prototype, and I went through it screen by screen, counting the steps.", image: { alt: "The SPORTx prototype", placeholder: "Screenshot of the prototype" } },
+    { title: "April: the prototype walkthrough", text: "SPORTx walked us through their prototype, and I went through it screen by screen, counting the steps." },
     { title: "April to early May: from scope to requirements", text: "I turned the scope’s business goals into requirements the dev team could build from." },
     { title: "Weekly client calls, until handoff: the client in the loop", text: "We had weekly calls to review progress, and each design had to answer the same question: is this what you had in mind?" },
     { title: "Two weeks, three reviews: the redesign", text: "Three client reviews took the design from a conventional flow to a guided chat, then to an AI interview coach, with the admin dashboard added last." },
     { title: "Continuous: handoff", text: "I shared each part with the dev team as I finished it, ending with the Figma file, the requirements, the design rules, and a Figma Make mock-up that already had the front-end code." },
   ],
   methodsStacked: true,
+  methodsFlat: true,
   methods: [
     {
       title: "Prototype audit",
