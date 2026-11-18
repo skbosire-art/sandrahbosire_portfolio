@@ -1,3 +1,5 @@
+import auditProfile from "@/assets/sportx-audit-profile.png.asset.json";
+import auditDiscover from "@/assets/sportx-audit-discover.png.asset.json";
 import type { CaseStudyContent } from "@/components/case-study/types";
 import sportxHeroVideo from "@/assets/sportx-hero-laptop.mp4.asset.json";
 import sportxHeroPoster from "@/assets/sportx-hero-laptop-poster.png.asset.json";
@@ -51,10 +53,10 @@ export const sportx: CaseStudyContent = {
     {
       title: "Prototype audit",
       text: "Three of the prototype’s six onboarding steps were functional, so that’s where the audit stopped. The other three weren’t working yet.",
+      carousel: true,
       images: [
-        { alt: "Prototype onboarding screen 1", placeholder: "Screenshot of onboarding step 1" },
-        { alt: "Prototype onboarding screen 2", placeholder: "Screenshot of onboarding step 2" },
-        { alt: "Prototype onboarding screen 3", placeholder: "Screenshot of onboarding step 3" },
+        { src: auditProfile.url, alt: "Prototype onboarding step 1: Build Your Athlete Profile" },
+        { src: auditDiscover.url, alt: "Prototype onboarding step 2: Discover Target Companies" },
       ],
     },
     {

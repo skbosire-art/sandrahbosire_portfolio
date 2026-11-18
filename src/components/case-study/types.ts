@@ -30,7 +30,7 @@ export interface CaseStudyContent {
   timeline: { date?: string; title: string; text: string; image?: CaseStudyImage }[];
   processText?: string[];
   processImages?: CaseStudyImage[];
-  methods: { title: string; text: string; images?: CaseStudyImage[] }[];
+  methods: { title: string; text: string; images?: CaseStudyImage[]; carousel?: boolean }[];
   methodsStacked?: boolean;
   methodsFlat?: boolean;
   research: string[];

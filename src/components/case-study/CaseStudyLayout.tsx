@@ -6,6 +6,7 @@ import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { CaseStudyContent, CaseStudyImage } from "./types";
 import ToolChip from "./ToolChip";
+import MediaCarousel from "./MediaCarousel";
 
 const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
   <div className={`w-full rounded-lg border border-dashed bg-muted flex flex-col items-center justify-center p-6 text-center text-muted-foreground ${image.imgClassName ?? "aspect-[4/3]"}`}>
@@ -229,7 +230,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                     <div key={m.title}>
                       <h3 className="text-xl font-semibold mb-3">{m.title}</h3>
                       <Paragraphs items={splitParagraphs(m.text)} />
-                      {m.images?.map((image, i) => (
+                      {m.carousel && m.images?.length ? <MediaCarousel images={m.images} /> : m.images?.map((image, i) => (
                         <figure key={i} className="my-6">
                           {image.src ? (
                             <img src={image.src} alt={image.alt} loading="lazy" className="w-full h-auto rounded-lg border" />
