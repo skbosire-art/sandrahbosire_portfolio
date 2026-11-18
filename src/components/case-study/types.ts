@@ -1,5 +1,6 @@
 export interface CaseStudyImage {
-  src: string;
+  src?: string;
+  placeholder?: string;
   alt: string;
   caption?: string;
   /** Overrides the gallery image classes, e.g. aspect ratio and fit. */
@@ -14,19 +15,24 @@ export interface CaseStudyContent {
   video?: { src: string; poster?: string; caption?: string; alt: string };
   hero?: CaseStudyImage;
   role: string;
-  tools: string[];
+  tools: (string | { name: string; logo?: string })[];
+  overview?: string[];
   problem: string;
   problemCards?: { title: string; text: string }[];
   problemNote?: string;
   goals: string[];
-  timeline: { date?: string; title: string; text: string }[];
+  goalsIntro?: string;
+  timeline: { date?: string; title: string; text: string; image?: CaseStudyImage }[];
   processText?: string[];
   processImages?: CaseStudyImage[];
-  methods: { title: string; text: string }[];
+  methods: { title: string; text: string; images?: CaseStudyImage[] }[];
+  methodsStacked?: boolean;
   research: string[];
   researchImages?: CaseStudyImage[];
   decisions: { title: string; text: string }[];
   deliverables: string[];
+  deliverablesIntro?: string;
+  deliverablesNote?: string;
   deliverableImages?: CaseStudyImage[];
   links?: { label: string; href: string }[];
   results: string[];

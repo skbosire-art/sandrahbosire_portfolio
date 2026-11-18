@@ -5,11 +5,20 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import type { CaseStudyContent, CaseStudyImage } from "./types";
+import ToolChip from "./ToolChip";
+
+const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
+  <div className={`w-full rounded-lg border border-dashed bg-muted flex flex-col items-center justify-center p-6 text-center text-muted-foreground ${image.imgClassName ?? "aspect-[4/3]"}`}>
+    <span className="text-xs font-semibold">Image to add</span>
+    {image.placeholder && <p className="text-sm mt-2">{image.placeholder}</p>}
+    {image.alt && <p className="text-sm mt-2">{image.alt}</p>}
+  </div>
+);
 
 const Figure = ({ image }: { image: CaseStudyImage }) => (
   <figure className="my-6">
     <div className="rounded-xl overflow-hidden bg-muted">
-      <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />
+      {image.src ? <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" /> : <ImagePlaceholder image={image} />}
     </div>
     {image.caption && <figcaption className="text-sm text-muted-foreground mt-2">{image.caption}</figcaption>}
   </figure>
@@ -21,9 +30,9 @@ const Gallery = ({ images }: { images?: CaseStudyImage[] }) => {
   const cols = images.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2";
   return (
     <div className={`grid grid-cols-1 ${cols} gap-6 my-6`}>
-      {images.map((img) => (
-        <figure key={img.src}>
-          <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} />
+      {images.map((img, i) => (
+        <figure key={i}>
+          {img.src ? <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} /> : <ImagePlaceholder image={img} />}
           {img.caption && <figcaption className="text-sm text-muted-foreground mt-2">{img.caption}</figcaption>}
         </figure>
       ))}
@@ -38,6 +47,21 @@ const Paragraphs = ({ items }: { items: string[] }) => (
     ))}
   </>
 );
+
+const splitParagraphs = (text: string) => text.split("\n\n");
+
+const StudyLinks = ({ links }: { links?: CaseStudyContent["links"] }) => {
+  if (!links?.length) return null;
+  return (
+    <div className="flex flex-wrap gap-4 mt-6">
+      {links.map((link) => (
+        <Button key={link.href} asChild variant="outline">
+          <a href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
+        </Button>
+      ))}
+    </div>
+  );
+};
 
 const Section = ({ title, children, muted }: { title: string; children: React.ReactNode; muted?: boolean }) => (
   <section className={muted ? "mb-16 bg-muted/50 p-8 rounded-lg" : "mb-16"}>
@@ -87,12 +111,13 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 {c.video.caption && (
                   <figcaption className="text-sm text-muted-foreground mt-2">{c.video.caption}</figcaption>
                 )}
+                <StudyLinks links={c.links} />
               </figure>
             )}
 
             {c.hero && (
               <div className="mb-16 rounded-lg overflow-hidden bg-muted">
-                <img src={c.hero.src} alt={c.hero.alt} className="w-full h-auto" />
+                {c.hero.src ? <img src={c.hero.src} alt={c.hero.alt} className="w-full h-auto" /> : <Figure image={c.hero} />}
               </div>
             )}
 
@@ -105,27 +130,38 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Tools Used</h3>
                 <ul className="flex flex-wrap gap-2">
                   {c.tools.map((t) => (
-                    <li key={t} className="border rounded-full px-3 py-1 text-sm">{t}</li>
+                    <ToolChip key={typeof t === "string" ? t : t.name} tool={t} />
                   ))}
                 </ul>
               </div>
             </div>
 
+            {c.overview && (
+              <Section title="Project Description">
+                <Paragraphs items={c.overview} />
+              </Section>
+            )}
+
             {/* 2. Problem statement and goals */}
             <Section title="Problem Statement and Goals" muted>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">{c.problem}</p>
+              {splitParagraphs(c.problem).map((paragraph, i) => (
+                <p key={i} className="text-lg text-muted-foreground leading-relaxed mb-6">{paragraph}</p>
+              ))}
               {c.problemCards && (
                 <div className="grid sm:grid-cols-2 gap-6 mb-6">
                   {c.problemCards.map((p) => (
                     <div key={p.title} className="bg-card border rounded-lg p-6">
                       <h3 className="text-xl font-semibold mb-2">{p.title}</h3>
-                      <p className="text-sm text-muted-foreground">{p.text}</p>
+                      {splitParagraphs(p.text).map((paragraph, i) => (
+                        <p key={i} className="text-sm text-muted-foreground">{paragraph}</p>
+                      ))}
                     </div>
                   ))}
                 </div>
               )}
               {c.problemNote && <p className="text-muted-foreground leading-relaxed mb-6">{c.problemNote}</p>}
               <h3 className="text-xl font-semibold mb-3">Goals</h3>
+              {c.goalsIntro && <Paragraphs items={[c.goalsIntro]} />}
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
                 {c.goals.map((g) => <li key={g}>{g}</li>)}
               </ul>
@@ -142,6 +178,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                       {m.date && <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full mb-2">{m.date}</span>}
                       <h3 className="text-lg font-semibold mb-1">{m.title}</h3>
                       <p className="text-sm text-muted-foreground">{m.text}</p>
+                      {m.image && <Figure image={m.image} />}
                     </div>
                   </li>
                 ))}
@@ -153,11 +190,12 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
             {/* 4. Research & methods */}
             <Section title="Research & Methods">
               {c.methods.length > 0 && (
-                <div className="grid md:grid-cols-2 gap-6 mb-6">
+                <div className={c.methodsStacked ? "grid grid-cols-1 gap-6 mb-6" : "grid md:grid-cols-2 gap-6 mb-6"}>
                   {c.methods.map((m) => (
                     <div key={m.title} className="bg-card border rounded-lg p-6">
                       <h3 className="text-xl font-semibold mb-2">{m.title}</h3>
                       <p className="text-sm text-muted-foreground">{m.text}</p>
+                      <Gallery images={m.images} />
                     </div>
                   ))}
                 </div>
@@ -183,19 +221,13 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {/* 6. Deliverables */}
             <Section title="Deliverables">
+              {c.deliverablesIntro && <Paragraphs items={[c.deliverablesIntro]} />}
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                 {c.deliverables.map((d) => <li key={d}>{d}</li>)}
               </ul>
               <Gallery images={c.deliverableImages} />
-              {c.links && c.links.length > 0 && (
-                <div className="flex flex-wrap gap-4 mt-6">
-                  {c.links.map((l) => (
-                    <Button key={l.href} asChild variant="outline">
-                      <a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>
-                    </Button>
-                  ))}
-                </div>
-              )}
+              {c.deliverablesNote && <p className="text-sm text-muted-foreground mt-2">{c.deliverablesNote}</p>}
+              {!c.video && <StudyLinks links={c.links} />}
             </Section>
 
             {/* 7. Results */}

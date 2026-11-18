@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] Extend shared case study types and layout with optional imagery, tool logos, richer text, stacked methods, and video links. Verify existing pages without editing their content or routes.
+
 - [x] Replace Development Process Navigator placeholder copy with the supplied case study.
 - [x] Update only the Development Process Navigator listing entry and verify its page links.
 
