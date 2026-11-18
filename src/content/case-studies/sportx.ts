@@ -4,7 +4,7 @@ import kiroLogo from "@/assets/kiro-logo.svg.asset.json";
 import type { CaseStudyContent } from "@/components/case-study/types";
 import sportxHeroVideo from "@/assets/sportx-hero-laptop.mp4.asset.json";
 import sportxHeroPoster from "@/assets/sportx-hero-laptop-poster.png.asset.json";
-import adminPoster from "@/assets/sportx-admin-laptop-poster.jpg.asset.json";
+import adminPoster from "@/assets/sportx-admin-dashboard-poster.png.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
 import statusRecording from "@/assets/sportx-status-flow-clean.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-interview-clean.mp4.asset.json";
