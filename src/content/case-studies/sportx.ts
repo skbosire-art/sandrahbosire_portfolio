@@ -4,6 +4,7 @@ import kiroLogo from "@/assets/kiro-logo.svg.asset.json";
 import type { CaseStudyContent } from "@/components/case-study/types";
 import sportxHeroVideo from "@/assets/sportx-hero-laptop.mp4.asset.json";
 import sportxHeroPoster from "@/assets/sportx-hero-laptop-poster.png.asset.json";
+import adminPoster from "@/assets/sportx-admin-laptop-poster.jpg.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
 import statusRecording from "@/assets/sportx-status-flow-clean.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-interview-clean.mp4.asset.json";
@@ -25,6 +26,11 @@ export const sportx: CaseStudyContent = {
     frame: "laptop",
   },
   role: "UX Design Lead",
+  facts: [
+    { label: "Timeline", value: "April to July 2026" },
+    { label: "Team", value: "UX Design Lead, working with the SPORTx team, an AWS product manager and the development team" },
+    { label: "Status", value: "Handed off to development, not live yet" },
+  ],
   tools: ["Figma", "Claude Code", { name: "Kiro", logo: kiroLogo.url }],
   overview: [
     "Some college athletes have brands reach out to them and land deals. Most don’t. They’re left to work out NIL on their own: name, image and likeness, the rule change that lets student-athletes earn money from their personal brand through sponsorships, endorsements and partnerships.",
@@ -81,7 +87,7 @@ export const sportx: CaseStudyContent = {
     { src: rehearsalRecording.url, kind: "video", loop: true, alt: "Interview coach in the mock-up", caption: "Interview coach" },
     ] },
     { title: "An admin view for program staff", text: "Athletes weren’t the only people who needed the product. Staff needed to see what was happening and steer the AI. I designed an admin dashboard with analytics, a student list and a knowledge base, and it’s built and in the product. The documents staff upload, such as NIL policies and outreach templates, guide what the AI suggests and drafts. That is guidance, not a compliance review. Formal NIL compliance review was outside the CIC’s scope.", images: [
-    { src: adminRecording.url, kind: "video", frame: "monitor", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
+    { src: adminRecording.url, kind: "video", frame: "monitor", poster: adminPoster.url, alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
     ], note: "Screens shown are from the design file. Names and numbers are sample data." },
   ],
   hideDeliverables: true,

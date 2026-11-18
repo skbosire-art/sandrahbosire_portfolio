@@ -23,6 +23,7 @@ All colors MUST be HSL.
 
     --secondary: 28 80% 42%;
     --secondary-foreground: 0 0% 100%;
+    --tag: 28 80% 38%;
 
     --muted: 45 100% 96%;
     --muted-foreground: 25 30% 35%;
@@ -64,6 +65,7 @@ All colors MUST be HSL.
 
     --secondary: 28 85% 55%;
     --secondary-foreground: 0 0% 100%;
+    --tag: 28 85% 38%;
 
     --muted: 25 25% 22%;
     --muted-foreground: 45 50% 70%;
@@ -116,6 +118,15 @@ All colors MUST be HSL.
 }
 
 @layer utilities {
+  .bg-tag { background-color: hsl(var(--tag)); }
+  .hover\:bg-tag\/80:hover { background-color: hsl(var(--tag) / 0.8); }
+  .skip-link {
+    position: fixed; left: 1rem; top: 1rem; z-index: 100;
+    padding: 0.75rem 1rem; border-radius: 0.5rem;
+    background-color: hsl(var(--foreground)); color: hsl(var(--background));
+    font-weight: 600; transform: translateY(-200%);
+  }
+  .skip-link:focus { transform: none; outline: 3px solid hsl(var(--primary)); outline-offset: 2px; }
   /* Shared Apple space gray device frame colors (laptop + monitor) */
   :root {
     --device-alu-top: #6E7177;

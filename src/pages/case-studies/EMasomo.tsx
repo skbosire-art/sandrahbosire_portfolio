@@ -10,6 +10,7 @@ const EMasomo = () => {
     <div className="min-h-screen">
       <Navigation />
       
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
       <article className="pt-32 pb-20 px-6">
         <div className="container mx-auto max-w-4xl">
           <Button asChild variant="ghost" className="mb-8">
@@ -26,9 +27,9 @@ const EMasomo = () => {
               <span className="text-muted-foreground">2022</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
-              <Badge variant="secondary">EdTech</Badge>
-              <Badge variant="secondary">User Research</Badge>
-              <Badge variant="secondary">Interactive Design</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">EdTech</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">User Research</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Interactive Design</Badge>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
               How might we address the issues concerning engagement of lecturers and instructors in the virtual classroom environment in order to enhance the interactive nature of online learning to mitigate the impact of the COVID-19 pandemic on students' educational experiences?
@@ -271,6 +272,7 @@ const EMasomo = () => {
           </div>
         </div>
       </article>
+      </main>
 
       <Footer />
     </div>

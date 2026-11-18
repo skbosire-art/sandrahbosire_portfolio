@@ -10,7 +10,7 @@ const DPN = () => {
     <div className="min-h-screen">
       <Navigation />
 
-      <main>
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <article className="pt-32 pb-20 px-6">
           <div className="container mx-auto max-w-4xl">
             <Button asChild variant="ghost" className="mb-8">
@@ -26,9 +26,9 @@ const DPN = () => {
                 <span className="text-muted-foreground shrink-0">2026, ongoing</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
-                <Badge variant="secondary">UX Design</Badge>
-                <Badge variant="secondary">EdTech</Badge>
-                <Badge variant="secondary">Product Spec</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">UX Design</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">EdTech</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Product Spec</Badge>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 How might we help business students see a development process, not just read about it, so they can practice it in class?

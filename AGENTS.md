@@ -6,3 +6,4 @@
 - Keep richer case study fields optional and tool icon imports named in the shared layout modules, so existing content remains compatible without page-level changes.
 - Identify gallery recordings with an optional media kind and optional looping, retaining native video controls without autoplay, so playback remains visitor-controlled.
 - Use an optional per-image unframed flag to remove media surrounds without changing other case study images.
+- Per-route tab titles and share tags are set by src/components/RouteMeta from src/lib/pageMeta, so index.html keeps only the sitewide fallback.

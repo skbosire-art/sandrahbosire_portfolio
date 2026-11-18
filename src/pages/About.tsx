@@ -7,7 +7,7 @@ const About = () => {
   return <div className="min-h-screen">
       <Navigation />
 
-      <main>
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
         {/* Page Subtitle */}
         <div className="pt-24 pb-8 px-6">
         <div className="container mx-auto max-w-6xl">

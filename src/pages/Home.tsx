@@ -17,7 +17,7 @@ const Home = () => {
     <div className="min-h-screen">
       <Navigation />
 
-      <main>
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
         {/* Hero Section */}
         <section className="pt-32 pb-20 px-6">
           <div className="container mx-auto">

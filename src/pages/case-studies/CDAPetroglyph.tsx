@@ -10,7 +10,7 @@ const CDAPetroglyph = () => {
     <div className="min-h-screen">
       <Navigation />
 
-      <main>
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <article className="pt-32 pb-20 px-6">
           <div className="container mx-auto max-w-4xl">
             <Button asChild variant="ghost" className="mb-8">
@@ -26,9 +26,9 @@ const CDAPetroglyph = () => {
                 <span className="text-muted-foreground shrink-0">Mar to Jul 2026</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
-                <Badge variant="secondary">UX Design</Badge>
-                <Badge variant="secondary">AI Product</Badge>
-                <Badge variant="secondary">Research Tool</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">UX Design</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">AI Product</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Research Tool</Badge>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 How might we help archaeologists review hundreds of petroglyph panels with AI, without the interface ever telling them what a carving means?

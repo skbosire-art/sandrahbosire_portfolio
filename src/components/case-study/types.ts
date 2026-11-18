@@ -6,6 +6,8 @@ export interface CaseStudyImage {
   /** Shows a video inside a desktop monitor frame. */
   frame?: "monitor";
   placeholder?: string;
+  /** Cover image shown before a video plays. */
+  poster?: string;
   alt: string;
   caption?: string;
   /** Overrides the gallery image classes, e.g. aspect ratio and fit. */
@@ -20,6 +22,7 @@ export interface CaseStudyContent {
   video?: { src: string; poster?: string; caption?: string; alt: string; frame?: "laptop" };
   hero?: CaseStudyImage;
   role: string;
+  facts?: { label: string; value: string }[];
   tools: (string | { name: string; logo?: string })[];
   overview?: string[];
   problem: string;

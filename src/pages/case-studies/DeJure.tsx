@@ -8,6 +8,7 @@ const DeJure = () => {
   return <div className="min-h-screen">
       <Navigation />
       
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
       <article className="pt-32 pb-20 px-6">
         <div className="container mx-auto max-w-4xl">
           <Button asChild variant="ghost" className="mb-8">
@@ -24,9 +25,9 @@ const DeJure = () => {
               <span className="text-muted-foreground">2023</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
-              <Badge variant="secondary">Web Design</Badge>
-              <Badge variant="secondary">Information Architecture</Badge>
-              <Badge variant="secondary">Stakeholder Research</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Web Design</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Information Architecture</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Stakeholder Research</Badge>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
               How might we develop a dedicated website for De Jure that establishes an independent online presence from the World Bank's main page to effectively communicate the organization's mission and achievements?
@@ -204,6 +205,7 @@ const DeJure = () => {
           </div>
         </div>
       </article>
+      </main>
 
       <Footer />
     </div>;

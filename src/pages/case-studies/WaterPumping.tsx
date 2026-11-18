@@ -52,6 +52,7 @@ const WaterPumping = () => {
     <div className="min-h-screen">
       <Navigation />
       
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
       <article className="pt-32 pb-20 px-6">
         <div className="container mx-auto max-w-4xl">
           <Button asChild variant="ghost" className="mb-8">
@@ -68,9 +69,9 @@ const WaterPumping = () => {
               <span className="text-sm text-muted-foreground">2022</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
-              <Badge variant="secondary">IoT</Badge>
-              <Badge variant="secondary">System Design</Badge>
-              <Badge variant="secondary">Sustainability</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">IoT</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">System Design</Badge>
+              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Sustainability</Badge>
             </div>
             <div className="aspect-video rounded-lg overflow-hidden mb-8">
               <img 
@@ -209,6 +210,7 @@ const WaterPumping = () => {
           </div>
         </div>
       </article>
+      </main>
 
       <Footer />
     </div>

@@ -29,7 +29,7 @@ const ShambaTechIoT = () => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main>
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <article className="pt-32 pb-20 px-6">
           <div className="container mx-auto max-w-4xl">
             <Button asChild variant="ghost" className="mb-8">
@@ -45,9 +45,9 @@ const ShambaTechIoT = () => {
                 <span className="text-muted-foreground">2022 to 2023</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
-                <Badge variant="secondary">IoT</Badge>
-                <Badge variant="secondary">AgriTech</Badge>
-                <Badge variant="secondary">System Design</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">IoT</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">AgriTech</Badge>
+                <Badge variant="secondary" className="bg-tag hover:bg-tag/80">System Design</Badge>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 How might we use low-cost IoT hardware and cloud services to give people reliable, remote control over scarce resources, first water in the home, then crops on the farm?

@@ -19,15 +19,18 @@ import CDAPetroglyph from "./pages/case-studies/CDAPetroglyph";
 import DPN from "./pages/case-studies/DPN";
 import ShambaTechIoT from "./pages/case-studies/ShambaTechIoT";
 import ChatWidget from "./components/ChatWidget";
+import RouteMeta from "./components/RouteMeta";
 
 const queryClient = new QueryClient();
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
+      <a href="#main-content" className="skip-link">Skip to content</a>
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <RouteMeta />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />

@@ -8,6 +8,8 @@ import type { CaseStudyContent, CaseStudyImage } from "./types";
 import ToolChip from "./ToolChip";
 import MediaCarousel from "./MediaCarousel";
 
+const NO_AUDIO_ID = "video-no-audio";
+
 const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
   <div className={`w-full rounded-lg border border-dashed bg-muted flex flex-col items-center justify-center p-6 text-center text-muted-foreground ${image.imgClassName ?? "aspect-[4/3]"}`}>
     <span className="text-xs font-semibold">Image to add</span>
@@ -21,7 +23,7 @@ const MonitorFigure = ({ image }: { image: CaseStudyImage }) => (
     <div className="mx-auto w-full">
       <div className="relative rounded-2xl border device-bezel p-[1.8%] pb-[4%]">
         <span aria-hidden="true" className="absolute left-1/2 top-[0.7%] h-1.5 w-1.5 -translate-x-1/2 rounded-full device-detail" />
-        <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className="block w-full h-auto rounded-sm bg-background" />
+        <video src={image.src} controls playsInline loop={image.loop} preload="metadata" poster={image.poster} aria-label={image.alt} aria-describedby={NO_AUDIO_ID} className="block w-full h-auto rounded-sm bg-background" />
       </div>
       <div aria-hidden="true" className="mx-auto h-10 w-[16%] device-alu" />
       <div aria-hidden="true" className="mx-auto h-2.5 w-[32%] rounded-t-md rounded-b-sm device-alu device-shadow-sm" />
@@ -33,7 +35,7 @@ const MonitorFigure = ({ image }: { image: CaseStudyImage }) => (
 const Figure = ({ image }: { image: CaseStudyImage }) => image.frame === "monitor" && image.src ? <MonitorFigure image={image} /> : (
   <figure className="my-6">
     <div className={image.unframed || (image.kind === "video" && image.loop) ? "overflow-hidden" : "rounded-xl overflow-hidden bg-muted"}>
-      {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className={image.loop ? "block mx-auto w-auto max-w-full h-auto max-h-[720px]" : "w-full h-auto rounded-lg border"} /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
+      {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" poster={image.poster} aria-label={image.alt} aria-describedby={NO_AUDIO_ID} className={image.loop ? "block mx-auto w-auto max-w-full h-auto max-h-[720px]" : "w-full h-auto rounded-lg border"} /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
     </div>
     {image.caption && <figcaption className="text-sm text-muted-foreground mt-2">{image.caption}</figcaption>}
   </figure>
@@ -47,7 +49,7 @@ const Gallery = ({ images }: { images?: CaseStudyImage[] }) => {
     <div className={`grid grid-cols-1 ${cols} gap-6 my-6`}>
       {images.map((img, i) => (
         <figure key={i}>
-          {img.src ? (img.kind === "video" ? <video src={img.src} controls playsInline loop={img.loop} preload="metadata" aria-label={img.alt} className="w-full h-auto rounded-lg border" /> : <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} />) : <ImagePlaceholder image={img} />}
+          {img.src ? (img.kind === "video" ? <video src={img.src} controls playsInline loop={img.loop} preload="metadata" poster={img.poster} aria-label={img.alt} aria-describedby={NO_AUDIO_ID} className="w-full h-auto rounded-lg border" /> : <img src={img.src} alt={img.alt} loading="lazy" className={`w-full rounded-lg ${img.imgClassName ?? "aspect-[4/3] object-contain"}`} />) : <ImagePlaceholder image={img} />}
           {img.caption && <figcaption className="text-sm text-muted-foreground mt-2">{img.caption}</figcaption>}
         </figure>
       ))}
@@ -90,7 +92,8 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <main>
+      <span id={NO_AUDIO_ID} className="sr-only">This video has no audio.</span>
+      <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <article className="pt-32 pb-20 px-6">
           <div className="container mx-auto max-w-4xl">
             <Button asChild variant="ghost" className="mb-8">
@@ -107,7 +110,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 <span className="text-muted-foreground shrink-0">{c.year}</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
-                {c.tags.map((t) => <Badge key={t} variant="secondary">{t}</Badge>)}
+                {c.tags.map((t) => <Badge key={t} variant="secondary" className="bg-tag hover:bg-tag/80">{t}</Badge>)}
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">{c.description}</p>
             </header>
@@ -125,6 +128,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                         playsInline
                         preload="metadata"
                         aria-label={c.video.alt}
+                        aria-describedby={NO_AUDIO_ID}
                         className="block w-full rounded-sm bg-background"
                       />
                     </div>
@@ -140,6 +144,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                     playsInline
                     preload="metadata"
                     aria-label={c.video.alt}
+                        aria-describedby={NO_AUDIO_ID}
                     className="w-full rounded-lg"
                   />
                 )}
@@ -158,11 +163,11 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
               <div className="bg-card border rounded-lg p-6">
-                <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Role</h3>
+                <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Role</h2>
                 <p className="text-lg">{c.role}</p>
               </div>
               <div className="bg-card border rounded-lg p-6">
-                <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Tools Used</h3>
+                <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Tools Used</h2>
                 <ul className="flex flex-wrap gap-2">
                   {c.tools.map((t) => (
                     <ToolChip key={typeof t === "string" ? t : t.name} tool={t} />
@@ -170,6 +175,17 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 </ul>
               </div>
             </div>
+
+            {c.facts && c.facts.length > 0 && (
+              <dl className="grid grid-cols-1 md:grid-cols-2 gap-4 -mt-10 mb-16">
+                {c.facts.map((f) => (
+                  <div key={f.label} className="bg-card border rounded-lg p-4">
+                    <dt className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1">{f.label}</dt>
+                    <dd className="text-sm">{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
 
             {c.overview && (
               <Section title="Project Description">
@@ -294,6 +310,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
             <Section title="Results">
               <Paragraphs items={c.results} />
               <Gallery images={c.resultImages} />
+              {c.hideDeliverables && <StudyLinks links={c.links} />}
             </Section>
 
             {/* 8. Reflections */}
