@@ -11,7 +11,7 @@ const About = () => {
         {/* Page Subtitle */}
         <div className="pt-24 pb-8 px-5 sm:px-6">
         <div className="container mx-auto max-w-6xl">
-          <h3 className="text-lg md:text-xl text-foreground font-bold leading-relaxed animate-fade-in whitespace-normal sm:whitespace-nowrap lg:text-4xl text-center">Designing with curiosity, 
+          <h3 className="text-lg md:text-xl text-foreground font-bold leading-relaxed animate-fade-in lg:text-4xl text-center text-balance">Designing with curiosity, 
  powered by research, and grounded in real human stories.</h3>
         </div>
       </div>
