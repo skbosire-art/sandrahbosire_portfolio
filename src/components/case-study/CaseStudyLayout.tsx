@@ -99,15 +99,35 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {c.video && (
               <figure className="mb-16">
-                <video
-                  src={c.video.src}
-                  poster={c.video.poster}
-                  controls
-                  playsInline
-                  preload="metadata"
-                  aria-label={c.video.alt}
-                  className="w-full rounded-lg"
-                />
+                {c.video.frame === "laptop" ? (
+                  <div className="mx-auto w-full max-w-3xl">
+                    <div className="relative rounded-t-2xl border border-border bg-foreground p-[2.2%] pb-[3%] shadow-2xl">
+                      <span aria-hidden="true" className="absolute left-1/2 top-[0.9%] h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-muted-foreground" />
+                      <video
+                        src={c.video.src}
+                        poster={c.video.poster}
+                        controls
+                        playsInline
+                        preload="metadata"
+                        aria-label={c.video.alt}
+                        className="block w-full rounded-sm bg-background"
+                      />
+                    </div>
+                    <div aria-hidden="true" className="relative mx-[-7%] h-3 rounded-b-xl bg-gradient-to-b from-muted to-muted-foreground/40 shadow-lg md:h-4">
+                      <span className="absolute left-1/2 top-0 h-1.5 w-[14%] -translate-x-1/2 rounded-b-md bg-muted-foreground/30" />
+                    </div>
+                  </div>
+                ) : (
+                  <video
+                    src={c.video.src}
+                    poster={c.video.poster}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    aria-label={c.video.alt}
+                    className="w-full rounded-lg"
+                  />
+                )}
                 {c.video.caption && (
                   <figcaption className="text-sm text-muted-foreground mt-2">{c.video.caption}</figcaption>
                 )}

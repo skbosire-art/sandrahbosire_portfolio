@@ -22,6 +22,7 @@ export const sportx: CaseStudyContent = {
     poster: sportxHeroPoster.url,
     alt: "Demo video of the SPORTx Athlete Brand Studio product, made by Sandrah Bosire",
     caption: "Demo video of SPORTx Athlete Brand Studio, made by Sandrah Bosire for this portfolio",
+    frame: "laptop",
   },
   role: "UX Design Lead",
   tools: ["Figma", "Claude Code", { name: "Kiro" }],
