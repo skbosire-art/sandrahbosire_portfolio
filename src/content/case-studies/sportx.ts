@@ -25,11 +25,11 @@ export const sportx: CaseStudyContent = {
     caption: "Demo video of SPORTx Athlete Brand Studio, made by Sandrah Bosire for this portfolio",
     frame: "laptop",
   },
-  role: "UX Design Lead",
+  role: "UX Design Lead, on a team of five",
+  roleLabel: "Role & Team",
   facts: [
     { label: "Timeline", value: "April to July 2026" },
-    { label: "Team", value: "UX Design Lead, working with the SPORTx team, an AWS product manager and the development team" },
-    { label: "Status", value: "Handed off to development, not live yet" },
+    { label: "Status", value: "Live, hosted by SPORTx. Open source on GitHub." },
   ],
   tools: ["Figma", "Claude Code", { name: "Kiro", logo: kiroLogo.url }],
   overview: [
@@ -68,7 +68,7 @@ export const sportx: CaseStudyContent = {
     },
     {
       title: "Stakeholder meetings",
-      text: "Most of the research happened in weekly meetings with the SPORTx team, the AWS product manager and the dev team. The product manager ran them and I attended all of them. SPORTx’s own discovery notes say what they cared about: reliable contact data, AI that doesn’t sound generic, and athletes who have no time. They called mock interviews “super valuable” and wanted “quick setup, easy UI, instant results.”\n\nThe first design review added the rest. SPORTx pointed out that athletes might be on a phone or an iPad instead of a laptop, and suggested a progressive web app. We also talked about the age group of the athletes and how agentic AI has changed what people expect from an app. The chat came out of that conversation.",
+      text: "Most of the research happened in weekly meetings with the SPORTx team, the product manager and the dev team. The product manager ran them and I attended all of them. SPORTx’s own discovery notes say what they cared about: reliable contact data, AI that doesn’t sound generic, and athletes who have no time. They called mock interviews “super valuable” and wanted “quick setup, easy UI, instant results.”\n\nThe first design review added the rest. SPORTx pointed out that athletes might be on a phone or an iPad instead of a laptop, and suggested a progressive web app. We also talked about the age group of the athletes and how agentic AI has changed what people expect from an app. The chat came out of that conversation.",
     },
     { title: "What was missing", text: "I had no direct input from student-athletes. Everything here comes from the people who work with them. That comes back in Reflections." },
   ],
@@ -105,9 +105,9 @@ export const sportx: CaseStudyContent = {
     { label: "Read the ASU CIC page", href: "https://cic.asu.edu/challenges/sportx-connect-asu" },
   ],
   results: [
-    "The client responded strongly to the final design. The product isn’t live yet, so there’s no usage to report.",
-    "The scope says what success will look like: athletes finishing onboarding, coming back for more sessions, and starting outreach conversations. None of that can be measured until athletes use it. Next come testing with student-athletes, and a partnership with the Maricopa Chamber of Commerce to bring more brands onto the platform.",
-    "The athletes haven’t tried it yet. That’s the test that counts.",
+    "The client responded strongly to the final design. The product is live, hosted by SPORTx, and the project is open source on GitHub. There are no usage numbers yet.",
+    "The scope says what success will look like: athletes finishing onboarding, coming back for more sessions, and starting outreach conversations. None of that has been measured yet. Next come testing with student-athletes, and a partnership with the Maricopa Chamber of Commerce to bring more brands onto the platform.",
+    "I don’t have athlete feedback on it yet. That’s the test that counts.",
   ],
   reflections: [
     "The scope assumed athletes would give feedback throughout. They didn’t. Everything I learned about athletes came from the people who work with them, and I designed for athletes without sitting down with one. Next time I’d get them into the first design review, not only the stakeholders.",

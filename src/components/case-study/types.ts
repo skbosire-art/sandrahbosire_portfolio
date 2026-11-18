@@ -22,6 +22,7 @@ export interface CaseStudyContent {
   video?: { src: string; poster?: string; caption?: string; alt: string; frame?: "laptop" };
   hero?: CaseStudyImage;
   role: string;
+  roleLabel?: string;
   facts?: { label: string; value: string }[];
   tools: (string | { name: string; logo?: string })[];
   overview?: string[];

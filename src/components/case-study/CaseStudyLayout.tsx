@@ -161,9 +161,9 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               </div>
             )}
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+            <div className={`grid grid-cols-1 md:grid-cols-2 gap-6 mb-16${c.facts?.length ? " md:auto-rows-fr" : ""}`}>
               <div className="bg-card border rounded-lg p-6">
-                <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">Role</h2>
+                <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">{c.roleLabel ?? "Role"}</h2>
                 <p className="text-lg">{c.role}</p>
               </div>
               <div className="bg-card border rounded-lg p-6">
@@ -174,18 +174,14 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                   ))}
                 </ul>
               </div>
+              {c.facts?.map((f) => (
+                <div key={f.label} className="bg-card border rounded-lg p-6">
+                  <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">{f.label}</h2>
+                  <p className="text-lg">{f.value}</p>
+                </div>
+              ))}
             </div>
 
-            {c.facts && c.facts.length > 0 && (
-              <dl className="grid grid-cols-1 md:grid-cols-2 gap-4 -mt-10 mb-16">
-                {c.facts.map((f) => (
-                  <div key={f.label} className="bg-card border rounded-lg p-4">
-                    <dt className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1">{f.label}</dt>
-                    <dd className="text-sm">{f.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            )}
 
             {c.overview && (
               <Section title="Project Description">
