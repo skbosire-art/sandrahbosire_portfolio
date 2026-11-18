@@ -1,9 +1,6 @@
 import type { CaseStudyContent } from "@/components/case-study/types";
 import sportxHeroVideo from "@/assets/sportx-hero-laptop.mp4.asset.json";
 import sportxHeroPoster from "@/assets/sportx-hero-laptop-poster.png.asset.json";
-import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
-import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
-import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
 import statusRecording from "@/assets/sportx-status-flow-clean.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-interview-clean.mp4.asset.json";
@@ -81,10 +78,7 @@ export const sportx: CaseStudyContent = {
     { src: rehearsalRecording.url, kind: "video", loop: true, alt: "Interview coach in the mock-up", caption: "Interview coach" },
     ] },
     { title: "An admin view for program staff", text: "Athletes weren’t the only people who needed the product. Staff needed to see what was happening and steer the AI. I designed an admin dashboard with analytics, a student list and a knowledge base, and it’s built and in the product. The documents staff upload, such as NIL policies and outreach templates, guide what the AI suggests and drafts. That is guidance, not a compliance review. Formal NIL compliance review was outside the CIC’s scope.", images: [
-    { src: adminRecording.url, kind: "video", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
-    { src: adminAnalytics.url, alt: "Admin dashboard analytics tab showing the outreach pipeline", caption: "Analytics: the outreach pipeline", imgClassName: "h-auto border" },
-    { src: adminStudents.url, alt: "Admin dashboard student list with search and sport filter", caption: "Students: search and filter athletes", imgClassName: "h-auto border" },
-    { src: adminKnowledgeBase.url, alt: "Admin knowledge base where staff upload documents that guide the AI", caption: "Knowledge base: documents that guide the AI", imgClassName: "h-auto border" },
+    { src: adminRecording.url, kind: "video", frame: "monitor", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
     ], note: "Screens shown are from the design file. Names and numbers are sample data." },
     { title: "Design rules", text: "A few rules held it together: ASU gold as the only accent color, no emojis in copy, and “Opportunity” as the only user-facing label." },
   ],

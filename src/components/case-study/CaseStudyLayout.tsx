@@ -15,7 +15,21 @@ const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
   </div>
 );
 
-const Figure = ({ image }: { image: CaseStudyImage }) => (
+const MonitorFigure = ({ image }: { image: CaseStudyImage }) => (
+  <figure className="my-6">
+    <div className="mx-auto w-full">
+      <div className="relative rounded-2xl border border-border bg-foreground p-[1.8%] pb-[4%] shadow-2xl">
+        <span aria-hidden="true" className="absolute left-1/2 top-[0.7%] h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-muted-foreground" />
+        <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className="block w-full h-auto rounded-sm bg-background" />
+      </div>
+      <div aria-hidden="true" className="mx-auto h-10 w-[16%] bg-gradient-to-b from-muted-foreground/60 to-muted" />
+      <div aria-hidden="true" className="mx-auto h-2.5 w-[32%] rounded-t-md rounded-b-sm bg-muted-foreground/50 shadow-md" />
+    </div>
+    {image.caption && <figcaption className="text-sm text-muted-foreground mt-3">{image.caption}</figcaption>}
+  </figure>
+);
+
+const Figure = ({ image }: { image: CaseStudyImage }) => image.frame === "monitor" && image.src ? <MonitorFigure image={image} /> : (
   <figure className="my-6">
     <div className={image.unframed || (image.kind === "video" && image.loop) ? "overflow-hidden" : "rounded-xl overflow-hidden bg-muted"}>
       {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className={image.loop ? "block mx-auto w-auto max-w-full h-auto max-h-[720px]" : "w-full h-auto rounded-lg border"} /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}

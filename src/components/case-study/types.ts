@@ -3,6 +3,8 @@ export interface CaseStudyImage {
   kind?: "image" | "video";
   loop?: boolean;
   unframed?: boolean;
+  /** Shows a video inside a desktop monitor frame. */
+  frame?: "monitor";
   placeholder?: string;
   alt: string;
   caption?: string;
