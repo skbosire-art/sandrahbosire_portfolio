@@ -5,6 +5,11 @@ import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
 import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
 import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
+import discoveryRecording from "@/assets/sportx-discover-vertical.mp4.asset.json";
+import draftRecording from "@/assets/sportx-draft-vertical.mp4.asset.json";
+import rehearsalRecording from "@/assets/sportx-rehearse-vertical.mp4.asset.json";
+import dealRecording from "@/assets/sportx-deal-vertical.mp4.asset.json";
+import endCard from "@/assets/sportx-end-card.png.asset.json";
 
 export const sportx: CaseStudyContent = {
   title: "SPORTx Athlete Brand Studio",
@@ -78,9 +83,10 @@ export const sportx: CaseStudyContent = {
   ],
   deliverableImages: [
     { alt: "Onboarding chat in the mock-up", placeholder: "Recording or screens: onboarding chat", caption: "Onboarding chat" },
-    { alt: "Opportunity discovery in the mock-up", placeholder: "Recording or screens: opportunity discovery", caption: "Opportunity discovery" },
-    { alt: "Outreach drafting in the mock-up", placeholder: "Recording or screens: outreach drafting", caption: "Outreach drafting" },
-    { alt: "Interview coach in the mock-up", placeholder: "Recording or screens: interview coach", caption: "Interview coach" },
+    { src: discoveryRecording.url, kind: "video", alt: "Opportunity discovery in the mock-up", caption: "Opportunity discovery" },
+    { src: draftRecording.url, kind: "video", alt: "Outreach drafting in the mock-up", caption: "Outreach drafting" },
+    { src: rehearsalRecording.url, kind: "video", alt: "Interview coach in the mock-up", caption: "Interview coach" },
+    { src: dealRecording.url, kind: "video", alt: "Deal status tracking in the mock-up", caption: "Deal status tracking" },
     { src: adminRecording.url, kind: "video", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
     { src: adminAnalytics.url, alt: "Admin dashboard analytics tab showing the outreach pipeline", caption: "Analytics: the outreach pipeline", imgClassName: "h-auto border" },
     { src: adminStudents.url, alt: "Admin dashboard student list with search and sport filter", caption: "Students: search and filter athletes", imgClassName: "h-auto border" },
@@ -103,4 +109,7 @@ export const sportx: CaseStudyContent = {
     "A design the client believes in isn’t the same as a design athletes can use. Only the second one counts.",
   ],
   next: { title: "Petroglyph Analyzer", href: "/case-studies/cda-petroglyph" },
+  reflectionImages: [
+    { src: endCard.url, alt: "SPORTx end card with Arizona State University and AI Cloud Innovation Center logos, designed with Figma and Claude Code, powered by AWS" },
+  ],
 };
