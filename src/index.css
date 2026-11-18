@@ -115,6 +115,18 @@ All colors MUST be HSL.
 }
 
 @layer utilities {
+  /* Shared Apple space gray device frame colors (laptop + monitor) */
+  :root {
+    --device-alu-top: #6E7177;
+    --device-alu-bottom: #4F5156;
+    --device-bezel: #1C1C1E;
+    --device-detail: #3A3B3F;
+    --device-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.3);
+  }
+  .device-bezel { background-color: var(--device-bezel); border-color: var(--device-alu-top); box-shadow: var(--device-shadow); }
+  .device-alu { background-image: linear-gradient(to bottom, var(--device-alu-top), var(--device-alu-bottom)); }
+  .device-detail { background-color: var(--device-detail); }
+  .device-shadow-sm { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.2), 0 2px 4px -2px rgb(0 0 0 / 0.2); }
   .animate-in {
     animation: fadeInUp 0.6s ease-out forwards;
   }

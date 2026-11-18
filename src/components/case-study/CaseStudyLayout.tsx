@@ -19,12 +19,12 @@ const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => (
 const MonitorFigure = ({ image }: { image: CaseStudyImage }) => (
   <figure className="my-6">
     <div className="mx-auto w-full">
-      <div className="relative rounded-2xl border border-border bg-foreground p-[1.8%] pb-[4%] shadow-2xl">
-        <span aria-hidden="true" className="absolute left-1/2 top-[0.7%] h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-muted-foreground" />
+      <div className="relative rounded-2xl border device-bezel p-[1.8%] pb-[4%]">
+        <span aria-hidden="true" className="absolute left-1/2 top-[0.7%] h-1.5 w-1.5 -translate-x-1/2 rounded-full device-detail" />
         <video src={image.src} controls playsInline loop={image.loop} preload="metadata" aria-label={image.alt} className="block w-full h-auto rounded-sm bg-background" />
       </div>
-      <div aria-hidden="true" className="mx-auto h-10 w-[16%] bg-gradient-to-b from-muted-foreground/60 to-muted" />
-      <div aria-hidden="true" className="mx-auto h-2.5 w-[32%] rounded-t-md rounded-b-sm bg-muted-foreground/50 shadow-md" />
+      <div aria-hidden="true" className="mx-auto h-10 w-[16%] device-alu" />
+      <div aria-hidden="true" className="mx-auto h-2.5 w-[32%] rounded-t-md rounded-b-sm device-alu device-shadow-sm" />
     </div>
     {image.caption && <figcaption className="text-sm text-muted-foreground mt-3">{image.caption}</figcaption>}
   </figure>
@@ -116,8 +116,8 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               <figure className="mb-16">
                 {c.video.frame === "laptop" ? (
                   <div className="mx-auto w-full max-w-3xl">
-                    <div className="relative rounded-t-2xl border border-border bg-foreground p-[2.2%] pb-[3%] shadow-2xl">
-                      <span aria-hidden="true" className="absolute left-1/2 top-[0.9%] h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-muted-foreground" />
+                    <div className="relative rounded-t-2xl border device-bezel p-[2.2%] pb-[3%]">
+                      <span aria-hidden="true" className="absolute left-1/2 top-[0.9%] h-1.5 w-1.5 -translate-x-1/2 rounded-full device-detail" />
                       <video
                         src={c.video.src}
                         poster={c.video.poster}
@@ -128,8 +128,8 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                         className="block w-full rounded-sm bg-background"
                       />
                     </div>
-                    <div aria-hidden="true" className="relative mx-[-7%] h-3 rounded-b-xl bg-gradient-to-b from-muted to-muted-foreground/40 shadow-lg md:h-4">
-                      <span className="absolute left-1/2 top-0 h-1.5 w-[14%] -translate-x-1/2 rounded-b-md bg-muted-foreground/30" />
+                    <div aria-hidden="true" className="relative mx-[-7%] h-3 rounded-b-xl device-alu device-shadow-sm md:h-4">
+                      <span className="absolute left-1/2 top-0 h-1.5 w-[14%] -translate-x-1/2 rounded-b-md device-detail" />
                     </div>
                   </div>
                 ) : (
