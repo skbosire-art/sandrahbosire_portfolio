@@ -227,7 +227,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               </ul>
               <Gallery images={c.deliverableImages} />
               {c.deliverablesNote && <p className="text-sm text-muted-foreground mt-2">{c.deliverablesNote}</p>}
-              {!c.video && <StudyLinks links={c.links} />}
+              <StudyLinks links={c.links} />
             </Section>
 
             {/* 7. Results */}
