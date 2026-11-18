@@ -83,7 +83,6 @@ export const sportx: CaseStudyContent = {
     { title: "An admin view for program staff", text: "Athletes weren’t the only people who needed the product. Staff needed to see what was happening and steer the AI. I designed an admin dashboard with analytics, a student list and a knowledge base, and it’s built and in the product. The documents staff upload, such as NIL policies and outreach templates, guide what the AI suggests and drafts. That is guidance, not a compliance review. Formal NIL compliance review was outside the CIC’s scope.", images: [
     { src: adminRecording.url, kind: "video", frame: "monitor", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
     ], note: "Screens shown are from the design file. Names and numbers are sample data." },
-    { title: "Design rules", text: "A few rules held it together: ASU gold as the only accent color, no emojis in copy, and “Opportunity” as the only user-facing label." },
   ],
   hideDeliverables: true,
   deliverablesIntro: "By the end, the dev team had four things from me:",
