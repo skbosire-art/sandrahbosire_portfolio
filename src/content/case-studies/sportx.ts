@@ -9,7 +9,7 @@ import draftRecording from "@/assets/sportx-draft-vertical.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-rehearse-vertical.mp4.asset.json";
 import dealRecording from "@/assets/sportx-deal-vertical.mp4.asset.json";
 import endCard from "@/assets/sportx-end-card.png.asset.json";
-import onboardingDiscoveryRecording from "@/assets/sportx-onboarding-discovery-cropped.mp4.asset.json";
+import onboardingDiscoveryRecording from "@/assets/sportx-onboarding-discovery-white.mp4.asset.json";
 
 export const sportx: CaseStudyContent = {
   title: "SPORTx Athlete Brand Studio",
