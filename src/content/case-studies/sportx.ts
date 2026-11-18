@@ -10,6 +10,7 @@ import draftRecording from "@/assets/sportx-draft-vertical.mp4.asset.json";
 import rehearsalRecording from "@/assets/sportx-rehearse-vertical.mp4.asset.json";
 import dealRecording from "@/assets/sportx-deal-vertical.mp4.asset.json";
 import endCard from "@/assets/sportx-end-card.png.asset.json";
+import onboardingRecording from "@/assets/sportx-onboarding-vertical.mp4.asset.json";
 
 export const sportx: CaseStudyContent = {
   title: "SPORTx Athlete Brand Studio",
@@ -67,30 +68,35 @@ export const sportx: CaseStudyContent = {
   ],
   research: [],
   decisions: [
-    { title: "Wizard to guided chat", text: "The prototype’s onboarding was a six-step form. The first design review changed the question. Athletes already expect to talk to AI, so the form became a conversation, with tap-to-answer chips instead of fields." },
-    { title: "One app for every device", text: "Athletes could be on a phone, an iPad or a laptop, so the product became a progressive web app. I designed for the phone first, then scaled the layout up." },
-    { title: "Simpler status tracking", text: "Athletes see three states on every outreach: Draft, Sent, Deal Landed. Program staff see the same three as Drafting, Sent and Deals Landed, so they can tell at a glance who is still working on a message." },
-    { title: "A trimmed interview coach", text: "SPORTx called mock interviews “super valuable”, so the coach stayed. The version we started from was an academic template with persona selection, fixed question sets and slide upload. I cut it to three steps: record a pitch, practice Q&A, review analytics. The client saw it for the first time in the third review." },
-    { title: "An admin view for program staff", text: "Athletes weren’t the only people who needed the product. Staff needed to see what was happening and steer the AI. I designed an admin dashboard with analytics, a student list and a knowledge base, and it’s built and in the product. The documents staff upload, such as NIL policies and outreach templates, guide what the AI suggests and drafts. That is guidance, not a compliance review. Formal NIL compliance review was outside the CIC’s scope." },
+    { title: "Wizard to guided chat", text: "The prototype’s onboarding was a six-step form. The first design review changed the question. Athletes already expect to talk to AI, so the form became a conversation, with tap-to-answer chips instead of fields.", images: [
+    { src: onboardingRecording.url, kind: "video", alt: "Onboarding chat in the mock-up", caption: "Onboarding chat" },
+    { src: discoveryRecording.url, kind: "video", alt: "Opportunity discovery in the mock-up", caption: "Opportunity discovery" },
+    ] },
+    { title: "One app for every device", text: "Athletes could be on a phone, an iPad or a laptop, so the product became a progressive web app. I designed for the phone first, then scaled the layout up.", images: [
+    { alt: "SPORTx on a phone, an iPad and a laptop", placeholder: "SPORTx across phone, iPad and laptop", imgClassName: "aspect-[16/10]" },
+    ] },
+    { title: "Simpler status tracking", text: "Athletes see three states on every outreach: Draft, Sent, Deal Landed. Program staff see the same three as Drafting, Sent and Deals Landed, so they can tell at a glance who is still working on a message.", images: [
+    { src: draftRecording.url, kind: "video", alt: "Outreach drafting in the mock-up", caption: "Outreach drafting" },
+    { src: dealRecording.url, kind: "video", alt: "Deal status tracking in the mock-up", caption: "Deal status tracking" },
+    ] },
+    { title: "A trimmed interview coach", text: "SPORTx called mock interviews “super valuable”, so the coach stayed. The version we started from was an academic template with persona selection, fixed question sets and slide upload. I cut it to three steps: record a pitch, practice Q&A, review analytics. The client saw it for the first time in the third review.", images: [
+    { src: rehearsalRecording.url, kind: "video", alt: "Interview coach in the mock-up", caption: "Interview coach" },
+    ] },
+    { title: "An admin view for program staff", text: "Athletes weren’t the only people who needed the product. Staff needed to see what was happening and steer the AI. I designed an admin dashboard with analytics, a student list and a knowledge base, and it’s built and in the product. The documents staff upload, such as NIL policies and outreach templates, guide what the AI suggests and drafts. That is guidance, not a compliance review. Formal NIL compliance review was outside the CIC’s scope.", images: [
+    { src: adminRecording.url, kind: "video", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
+    { src: adminAnalytics.url, alt: "Admin dashboard analytics tab showing the outreach pipeline", caption: "Analytics: the outreach pipeline", imgClassName: "h-auto border" },
+    { src: adminStudents.url, alt: "Admin dashboard student list with search and sport filter", caption: "Students: search and filter athletes", imgClassName: "h-auto border" },
+    { src: adminKnowledgeBase.url, alt: "Admin knowledge base where staff upload documents that guide the AI", caption: "Knowledge base: documents that guide the AI", imgClassName: "h-auto border" },
+    ], note: "Screens shown are from the design file. Names and numbers are sample data." },
     { title: "Design rules", text: "A few rules held it together: ASU gold as the only accent color, no emojis in copy, and “Opportunity” as the only user-facing label." },
   ],
+  hideDeliverables: true,
   deliverablesIntro: "By the end, the dev team had four things from me:",
   deliverables: [
     "A working mock-up built in Figma Make, with the front-end code already in it",
     "The Figma file with the screens",
     "The written requirements",
     "The design rules",
-  ],
-  deliverableImages: [
-    { alt: "Onboarding chat in the mock-up", placeholder: "Recording or screens: onboarding chat", caption: "Onboarding chat" },
-    { src: discoveryRecording.url, kind: "video", alt: "Opportunity discovery in the mock-up", caption: "Opportunity discovery" },
-    { src: draftRecording.url, kind: "video", alt: "Outreach drafting in the mock-up", caption: "Outreach drafting" },
-    { src: rehearsalRecording.url, kind: "video", alt: "Interview coach in the mock-up", caption: "Interview coach" },
-    { src: dealRecording.url, kind: "video", alt: "Deal status tracking in the mock-up", caption: "Deal status tracking" },
-    { src: adminRecording.url, kind: "video", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
-    { src: adminAnalytics.url, alt: "Admin dashboard analytics tab showing the outreach pipeline", caption: "Analytics: the outreach pipeline", imgClassName: "h-auto border" },
-    { src: adminStudents.url, alt: "Admin dashboard student list with search and sport filter", caption: "Students: search and filter athletes", imgClassName: "h-auto border" },
-    { src: adminKnowledgeBase.url, alt: "Admin knowledge base where staff upload documents that guide the AI", caption: "Knowledge base: documents that guide the AI", imgClassName: "h-auto border" },
   ],
   deliverablesNote: "Screens shown are from the design file. Names and numbers are sample data.",
   links: [
@@ -109,6 +115,7 @@ export const sportx: CaseStudyContent = {
     "A design the client believes in isn’t the same as a design athletes can use. Only the second one counts.",
   ],
   next: { title: "Petroglyph Analyzer", href: "/case-studies/cda-petroglyph" },
+  reflectionImagesFirst: true,
   reflectionImages: [
     { src: endCard.url, alt: "SPORTx end card with Arizona State University and AI Cloud Innovation Center logos, designed with Figma and Claude Code, powered by AWS" },
   ],

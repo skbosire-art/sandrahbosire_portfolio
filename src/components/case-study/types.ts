@@ -31,7 +31,8 @@ export interface CaseStudyContent {
   methodsFlat?: boolean;
   research: string[];
   researchImages?: CaseStudyImage[];
-  decisions: { title: string; text: string }[];
+  decisions: { title: string; text: string; images?: CaseStudyImage[]; note?: string }[];
+  hideDeliverables?: boolean;
   deliverables: string[];
   deliverablesIntro?: string;
   deliverablesNote?: string;
@@ -41,5 +42,6 @@ export interface CaseStudyContent {
   resultImages?: CaseStudyImage[];
   reflections: string[];
   reflectionImages?: CaseStudyImage[];
+  reflectionImagesFirst?: boolean;
   next?: { title: string; href: string };
 }

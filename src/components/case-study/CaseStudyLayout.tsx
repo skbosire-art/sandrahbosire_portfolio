@@ -229,19 +229,23 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
             <Section title="Key Design Decisions">
               <div className="space-y-4">
                 {c.decisions.map((d, i) => (
-                  <div key={d.title} className="bg-card border rounded-lg p-6 flex gap-4">
+                  <div key={d.title}>
+                  <div className="bg-card border rounded-lg p-6 flex gap-4">
                     <span className="w-10 h-10 shrink-0 rounded-full bg-primary/10 text-primary font-bold flex items-center justify-center">{i + 1}</span>
                     <div>
                       <h3 className="text-xl font-semibold mb-1">{d.title}</h3>
                       <p className="text-muted-foreground">{d.text}</p>
                     </div>
                   </div>
+                  <Gallery images={d.images} />
+                  {d.note && <p className="text-sm text-muted-foreground mt-2">{d.note}</p>}
+                  </div>
                 ))}
               </div>
             </Section>
 
             {/* 6. Deliverables */}
-            <Section title="Deliverables">
+            {!c.hideDeliverables && <Section title="Deliverables">
               {c.deliverablesIntro && <Paragraphs items={[c.deliverablesIntro]} />}
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-4">
                 {c.deliverables.map((d) => <li key={d}>{d}</li>)}
@@ -249,7 +253,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               <Gallery images={c.deliverableImages} />
               {c.deliverablesNote && <p className="text-sm text-muted-foreground mt-2">{c.deliverablesNote}</p>}
               <StudyLinks links={c.links} />
-            </Section>
+            </Section>}
 
             {/* 7. Results */}
             <Section title="Results">
@@ -259,8 +263,9 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {/* 8. Reflections */}
             <Section title="Reflections">
+              {c.reflectionImagesFirst && <Gallery images={c.reflectionImages} />}
               <Paragraphs items={c.reflections} />
-              <Gallery images={c.reflectionImages} />
+              {!c.reflectionImagesFirst && <Gallery images={c.reflectionImages} />}
             </Section>
 
             <div className="border-t pt-8 flex flex-wrap gap-4 justify-between items-center">
