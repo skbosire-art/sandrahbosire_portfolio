@@ -88,7 +88,7 @@ const CaseStudies = () => {
       comingSoon: false,
     },
     {
-      title: "SportX Athlete Brand Studio",
+      title: "SPORTx Athlete Brand Studio",
       description: "How might we help student-athletes discover brand partnership and career opportunities, connect with the right contacts, and confidently pitch themselves, without the process feeling like paperwork?",
       tags: ["UX Design", "Product Strategy", "AI/SaaS"],
       category: "Customer-Facing" as Category,

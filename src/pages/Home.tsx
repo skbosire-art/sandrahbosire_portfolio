@@ -90,13 +90,13 @@ const Home = () => {
                   <div className="aspect-video overflow-hidden">
                     <img
                       src={sportxCardAsset.url}
-                      alt="SportX stadium scoreboard and field"
+                      alt="SPORTx stadium scoreboard and field"
                       className="w-full h-full object-cover transition-smooth hover:scale-105"
                     />
                   </div>
                   <CardHeader>
                     <div className="flex items-center justify-between mb-2">
-                      <CardTitle className="text-2xl">SportX Athlete Brand Studio</CardTitle>
+                      <CardTitle className="text-2xl">SPORTx Athlete Brand Studio</CardTitle>
                       <span className="text-sm text-muted-foreground">2026</span>
                     </div>
                     <CardDescription className="text-base">
