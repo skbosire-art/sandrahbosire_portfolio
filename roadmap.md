@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] Merge SPORTx status recordings and match status and interview coach backgrounds and sizing to the onboarding flow without fading screen colors.
+
 - [x] Move SPORTx recordings into their design decisions, add the device placeholder, place the end card before reflection text, and hide Deliverables without changing other studies.
 
 - [x] Extend shared case study types and layout with optional imagery, tool logos, richer text, stacked methods, and video links. Verify existing pages without editing their content or routes.

@@ -5,9 +5,8 @@ import adminAnalytics from "@/assets/sportx-07-admin-analytics.png.asset.json";
 import adminStudents from "@/assets/sportx-08-admin-students.png.asset.json";
 import adminKnowledgeBase from "@/assets/sportx-09-admin-knowledge-base.png.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
-import draftRecording from "@/assets/sportx-draft-vertical.mp4.asset.json";
-import rehearsalRecording from "@/assets/sportx-rehearse-vertical.mp4.asset.json";
-import dealRecording from "@/assets/sportx-deal-vertical.mp4.asset.json";
+import statusRecording from "@/assets/sportx-status-flow-clean.mp4.asset.json";
+import rehearsalRecording from "@/assets/sportx-interview-clean.mp4.asset.json";
 import endCard from "@/assets/sportx-end-card.png.asset.json";
 import onboardingDiscoveryRecording from "@/assets/sportx-onboarding-discovery-clean.mp4.asset.json";
 
@@ -75,11 +74,10 @@ export const sportx: CaseStudyContent = {
     { alt: "SPORTx on a phone, an iPad and a laptop", placeholder: "SPORTx across phone, iPad and laptop", imgClassName: "aspect-[16/10]" },
     ] },
     { title: "Simpler status tracking", text: "Athletes see three states on every outreach: Draft, Sent, Deal Landed. Program staff see the same three as Drafting, Sent and Deals Landed, so they can tell at a glance who is still working on a message.", images: [
-    { src: draftRecording.url, kind: "video", alt: "Outreach drafting in the mock-up", caption: "Outreach drafting" },
-    { src: dealRecording.url, kind: "video", alt: "Deal status tracking in the mock-up", caption: "Deal status tracking" },
+    { src: statusRecording.url, kind: "video", loop: true, alt: "Outreach drafting followed by deal status tracking in the mock-up", caption: "Outreach drafting and deal status tracking" },
     ] },
     { title: "A trimmed interview coach", text: "SPORTx called mock interviews “super valuable”, so the coach stayed. The version we started from was an academic template with persona selection, fixed question sets and slide upload. I cut it to three steps: record a pitch, practice Q&A, review analytics. The client saw it for the first time in the third review.", images: [
-    { src: rehearsalRecording.url, kind: "video", alt: "Interview coach in the mock-up", caption: "Interview coach" },
+    { src: rehearsalRecording.url, kind: "video", loop: true, alt: "Interview coach in the mock-up", caption: "Interview coach" },
     ] },
     { title: "An admin view for program staff", text: "Athletes weren’t the only people who needed the product. Staff needed to see what was happening and steer the AI. I designed an admin dashboard with analytics, a student list and a knowledge base, and it’s built and in the product. The documents staff upload, such as NIL policies and outreach templates, guide what the AI suggests and drafts. That is guidance, not a compliance review. Formal NIL compliance review was outside the CIC’s scope.", images: [
     { src: adminRecording.url, kind: "video", alt: "Admin dashboard in the mock-up", caption: "Admin dashboard" },
