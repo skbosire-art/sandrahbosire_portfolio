@@ -8,7 +8,7 @@ const ToolChip = ({ tool }: { tool: Tool }) => {
   const Icon = toolIcons[name.trim().toLowerCase()];
 
   return (
-    <li className="border rounded-full px-3 py-1 text-sm inline-flex items-center gap-2">
+    <li className="rounded-full px-3 py-1 text-sm inline-flex items-center gap-2">
       {logo ? (
         <img src={logo} alt="" className="w-4 h-4 shrink-0 object-contain" />
       ) : Icon ? (

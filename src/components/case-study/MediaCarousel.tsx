@@ -14,7 +14,7 @@ const MediaCarousel = ({ images }: { images: CaseStudyImage[] }) => {
   }, [api]);
   return (
     <div className="my-6">
-      <Carousel setApi={setApi} className="px-12">
+      <Carousel setApi={setApi} >
         <CarouselContent>
           {images.map((image, i) => (
             <CarouselItem key={i}>
@@ -25,12 +25,14 @@ const MediaCarousel = ({ images }: { images: CaseStudyImage[] }) => {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="left-0" aria-label="Previous screen" />
-        <CarouselNext className="right-0" aria-label="Next screen" />
+        <div className="flex items-center justify-center gap-4 mt-4">
+          <CarouselPrevious className="static translate-y-0" aria-label="Previous screen" />
+          <p className="text-sm text-muted-foreground" aria-live="polite">
+            {current + 1} of {images.length}
+          </p>
+          <CarouselNext className="static translate-y-0" aria-label="Next screen" />
+        </div>
       </Carousel>
-      <p className="text-sm text-muted-foreground text-center mt-3" aria-live="polite">
-        {current + 1} of {images.length}
-      </p>
     </div>
   );
 };
