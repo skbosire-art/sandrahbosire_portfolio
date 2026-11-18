@@ -81,7 +81,7 @@ const StudyLinks = ({ links }: { links?: CaseStudyContent["links"] }) => {
 };
 
 const Section = ({ title, children, muted }: { title: string; children: React.ReactNode; muted?: boolean }) => (
-  <section className={muted ? "mb-16 bg-muted/50 p-8 rounded-lg" : "mb-16"}>
+  <section className={muted ? "mb-16 bg-muted/50 p-6 sm:p-8 rounded-lg" : "mb-16"}>
     <h2 className="text-3xl font-semibold mb-6">{title}</h2>
     {children}
   </section>
