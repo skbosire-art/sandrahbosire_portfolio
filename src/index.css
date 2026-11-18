@@ -19,6 +19,7 @@ All colors MUST be HSL.
 
     --primary: 25 85% 35%;
     --primary-foreground: 0 0% 100%;
+    --chat-outline: 0 0% 100%;
 
     --secondary: 28 80% 42%;
     --secondary-foreground: 0 0% 100%;

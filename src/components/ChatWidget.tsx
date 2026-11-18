@@ -10,7 +10,7 @@ interface ChatMessage {
 }
 
 const GREETING =
-  "Hi, I am Brownie, an AI assistant for this portfolio. Ask me about Sandrah's projects, tools or the roles she is looking for. I can make mistakes, so check anything important with her directly.";
+  "Hi, I'm Brownie, an AI assistant for Sandrah's portfolio. Ask me about Sandrah's projects or the roles she is looking for. I can make mistakes, so check anything important with her directly.";
 
 const SUGGESTIONS = [
   "Which case study should I read first?",
@@ -112,7 +112,7 @@ const ChatWidget = () => {
         onClick={() => setOpen((v) => !v)}
         aria-label={open ? "Close chat" : "Ask about my work"}
         aria-expanded={open}
-        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[60] rounded-full shadow-lg h-12 px-4 sm:h-13 sm:px-5 gap-2"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[60] rounded-full border-2 [border-color:hsl(var(--chat-outline))] shadow-lg h-12 px-4 sm:h-13 sm:px-5 gap-2"
       >
         <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-8 h-8 rounded-full bg-background -ml-2" />
         <span className="text-sm font-semibold">Ask about my work</span>
