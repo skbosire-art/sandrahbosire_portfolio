@@ -1,5 +1,6 @@
-import auditProfile from "@/assets/sportx-audit-profile.png.asset.json";
-import auditDiscover from "@/assets/sportx-audit-discover.png.asset.json";
+import audit1 from "@/assets/sportx-audit-1.png.asset.json";
+import audit2 from "@/assets/sportx-audit-2.png.asset.json";
+import kiroLogo from "@/assets/kiro-logo.svg.asset.json";
 import type { CaseStudyContent } from "@/components/case-study/types";
 import sportxHeroVideo from "@/assets/sportx-hero-laptop.mp4.asset.json";
 import sportxHeroPoster from "@/assets/sportx-hero-laptop-poster.png.asset.json";
@@ -24,7 +25,7 @@ export const sportx: CaseStudyContent = {
     frame: "laptop",
   },
   role: "UX Design Lead",
-  tools: ["Figma", "Claude Code", { name: "Kiro" }],
+  tools: ["Figma", "Claude Code", { name: "Kiro", logo: kiroLogo.url }],
   overview: [
     "Some college athletes have brands reach out to them and land deals. Most don’t. They’re left to work out NIL on their own: name, image and likeness, the rule change that lets student-athletes earn money from their personal brand through sponsorships, endorsements and partnerships.",
     "SPORTx is ASU’s sports innovation engine, based in the J. Orin Edson Entrepreneurship + Innovation Institute, where athletics, academia and industry meet. It brought a prototype to the ASU AI Cloud Innovation Center and asked us to turn it into an AI product that takes an athlete from “where do I even start?” to a first message sent to a real company. Along the way, it helps them build a professional brand, find NIL and career opportunities, and practice the conversations that follow.",
@@ -55,8 +56,8 @@ export const sportx: CaseStudyContent = {
       text: "Three of the prototype’s six onboarding steps were functional, so that’s where the audit stopped. The other three weren’t working yet.",
       carousel: true,
       images: [
-        { src: auditProfile.url, alt: "Prototype onboarding step 1: Build Your Athlete Profile" },
-        { src: auditDiscover.url, alt: "Prototype onboarding step 2: Discover Target Companies" },
+        { src: audit1.url, alt: "Prototype onboarding step 1: Build Your Athlete Profile" },
+        { src: audit2.url, alt: "Prototype onboarding step 2: Discover Target Companies" },
       ],
     },
     {
@@ -109,7 +110,8 @@ export const sportx: CaseStudyContent = {
     "A design the client believes in isn’t the same as a design athletes can use. Only the second one counts.",
   ],
   next: { title: "Petroglyph Analyzer", href: "/case-studies/cda-petroglyph" },
-  reflectionImagesFirst: true,
+  reflectionImagesFirst: false,
+  decisionsFlat: true,
   reflectionImages: [
     { src: endCard.url, alt: "SPORTx end card with Arizona State University and AI Cloud Innovation Center logos, designed with Figma and Claude Code, powered by AWS" },
   ],

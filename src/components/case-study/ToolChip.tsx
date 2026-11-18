@@ -1,4 +1,4 @@
-import { toolIcons } from "./toolIcons";
+import { toolColors, toolIcons } from "./toolIcons";
 
 type Tool = string | { name: string; logo?: string };
 
@@ -12,7 +12,7 @@ const ToolChip = ({ tool }: { tool: Tool }) => {
       {logo ? (
         <img src={logo} alt="" className="w-4 h-4 shrink-0 object-contain" />
       ) : Icon ? (
-        <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
+        <Icon className="w-4 h-4 shrink-0" style={{ color: toolColors[name.trim().toLowerCase()] }} aria-hidden="true" />
       ) : (
         <span className="w-4 h-4 shrink-0 rounded-full bg-muted text-muted-foreground text-xs flex items-center justify-center" aria-hidden="true">
           {name.trim().charAt(0).toUpperCase()}

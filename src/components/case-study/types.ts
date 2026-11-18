@@ -36,6 +36,7 @@ export interface CaseStudyContent {
   research: string[];
   researchImages?: CaseStudyImage[];
   decisions: { title: string; text: string; images?: CaseStudyImage[]; note?: string }[];
+  decisionsFlat?: boolean;
   hideDeliverables?: boolean;
   deliverables: string[];
   deliverablesIntro?: string;

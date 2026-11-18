@@ -262,10 +262,10 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {/* 5. Key design decisions */}
             <Section title="Key Design Decisions">
-              <div className="space-y-4">
+              <div className={c.decisionsFlat ? "space-y-10" : "space-y-4"}>
                 {c.decisions.map((d, i) => (
                   <div key={d.title}>
-                  <div className="bg-card border rounded-lg p-6 flex gap-4">
+                  <div className={c.decisionsFlat ? "flex gap-4 pt-6" : "bg-card border rounded-lg p-6 flex gap-4"}>
                     <span className="w-10 h-10 shrink-0 rounded-full bg-primary/10 text-primary font-bold flex items-center justify-center">{i + 1}</span>
                     <div>
                       <h3 className="text-xl font-semibold mb-1">{d.title}</h3>
