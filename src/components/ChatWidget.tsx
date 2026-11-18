@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { MessageCircle, X, Send, Loader2 } from "lucide-react";
+import { X, Send, Loader2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import { Button } from "@/components/ui/button";
+import brownieAvatar from "@/assets/brownie-avatar.png.asset.json";
 
 interface ChatMessage {
   role: "user" | "assistant";
@@ -9,7 +10,7 @@ interface ChatMessage {
 }
 
 const GREETING =
-  "Hi, I am an AI assistant for this portfolio. Ask me about Sandrah's projects, tools or the roles she is looking for. I can make mistakes, so check anything important with her directly.";
+  "Hi, I am Brownie, an AI assistant for this portfolio. Ask me about Sandrah's projects, tools or the roles she is looking for. I can make mistakes, so check anything important with her directly.";
 
 const SUGGESTIONS = [
   "Which case study should I read first?",
@@ -113,7 +114,7 @@ const ChatWidget = () => {
         aria-expanded={open}
         className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[60] rounded-full shadow-lg h-12 px-4 sm:h-13 sm:px-5 gap-2"
       >
-        <MessageCircle className="w-5 h-5" aria-hidden="true" />
+        <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-8 h-8 rounded-full bg-background -ml-2" />
         <span className="text-sm font-semibold">Ask about my work</span>
       </Button>
 
@@ -121,11 +122,17 @@ const ChatWidget = () => {
         <div
           ref={panelRef}
           role="dialog"
-          aria-label="Ask about Sandrah's work"
+          aria-label="Brownie, ask about Sandrah's work"
           className="fixed z-[60] inset-x-0 bottom-0 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:w-[380px] sm:h-[520px] h-[70dvh] bg-card border sm:rounded-xl rounded-t-xl shadow-2xl flex flex-col overflow-hidden motion-safe:animate-in motion-safe:slide-in-from-bottom-4 motion-safe:fade-in motion-reduce:transition-none"
         >
           <div className="flex items-center justify-between px-4 py-3 border-b bg-muted/50">
-            <h2 className="text-sm font-semibold">Ask about Sandrah's work</h2>
+            <div className="flex items-center gap-2">
+              <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-9 h-9 rounded-full bg-background" />
+              <div>
+                <h2 className="text-sm font-semibold">Brownie</h2>
+                <p className="text-xs text-muted-foreground">Ask about Sandrah's work</p>
+              </div>
+            </div>
             <Button
               type="button"
               variant="ghost"
@@ -140,7 +147,8 @@ const ChatWidget = () => {
 
           <div ref={scrollRef} className="flex-1 overflow-y-auto px-4 py-3 space-y-3" aria-live="polite">
             {messages.map((m, i) => (
-              <div key={i} className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}>
+              <div key={i} className={`flex items-end gap-2 ${m.role === "user" ? "justify-end" : "justify-start"}`}>
+                {m.role === "assistant" && <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-7 h-7 rounded-full bg-background shrink-0" />}
                 <div
                   className={`max-w-[85%] rounded-2xl px-3 py-2 text-sm leading-relaxed ${
                     m.role === "user"
