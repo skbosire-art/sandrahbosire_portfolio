@@ -7,6 +7,8 @@ import { Link } from "react-router-dom";
 import type { CaseStudyContent, CaseStudyImage } from "./types";
 import ToolChip from "./ToolChip";
 import MediaCarousel from "./MediaCarousel";
+import { useRef } from "react";
+import SectionNav, { sectionId } from "./SectionNav";
 
 const NO_AUDIO_ID = "video-no-audio";
 
@@ -81,20 +83,22 @@ const StudyLinks = ({ links }: { links?: CaseStudyContent["links"] }) => {
 };
 
 const Section = ({ title, children, muted }: { title: string; children: React.ReactNode; muted?: boolean }) => (
-  <section className={muted ? "mb-16 bg-muted/50 p-6 sm:p-8 rounded-lg" : "mb-16"}>
-    <h2 className="text-3xl font-semibold mb-6">{title}</h2>
+  <section id={sectionId(title)} className={`scroll-mt-28 max-xl:scroll-mt-32 ${muted ? "mb-16 bg-muted/50 p-6 sm:p-8 rounded-lg" : "mb-16"}`}>
+    <h2 data-section-nav tabIndex={-1} className="text-3xl font-semibold mb-6">{title}</h2>
     {children}
   </section>
 );
 
 const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
   const c = content;
+  const articleRef = useRef<HTMLElement>(null);
   return (
     <div className="min-h-screen">
       <Navigation />
       <span id={NO_AUDIO_ID} className="sr-only">This video has no audio.</span>
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <article className="pt-32 pb-20 px-5 sm:px-6">
+        <article ref={articleRef} className="relative pt-32 pb-20 px-5 sm:px-6">
+          <SectionNav articleRef={articleRef} title={c.title} />
           <div className="container mx-auto max-w-4xl">
             <Button asChild variant="ghost" className="mb-8">
               <Link to="/case-studies">
@@ -105,12 +109,14 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {/* 1. Project description */}
             <header className="mb-16">
+              <div data-case-study-intro>
               <div className="flex items-center justify-between gap-4 mb-4">
-                <h1 className="text-4xl md:text-5xl font-bold">{c.title}</h1>
+                <h1 id="case-study-title" data-section-nav tabIndex={-1} className="scroll-mt-28 max-xl:scroll-mt-32 text-4xl md:text-5xl font-bold">{c.title}</h1>
                 <span className="text-muted-foreground shrink-0">{c.year}</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
                 {c.tags.map((t) => <Badge key={t} variant="secondary" className="bg-tag hover:bg-tag/80">{t}</Badge>)}
+              </div>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">{c.description}</p>
             </header>
@@ -132,7 +138,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                         className="block w-full rounded-sm bg-background"
                       />
                     </div>
-                    <div aria-hidden="true" className="relative mx-[-5%] sm:mx-[-7%] h-3 rounded-b-xl device-alu device-shadow-sm md:h-4">
+                    <div aria-hidden="true" className="relative left-1/2 -translate-x-1/2 w-[110%] sm:w-[114%] max-w-[calc(100vw-2.5rem)] sm:max-w-[calc(100vw-3rem)] h-3 rounded-b-xl device-alu device-shadow-sm md:h-4">
                       <span className="absolute left-1/2 top-0 h-1.5 w-[14%] -translate-x-1/2 rounded-b-md device-detail" />
                     </div>
                   </div>
@@ -207,7 +213,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 </div>
               )}
               {c.problemNote && <p className="text-muted-foreground leading-relaxed mb-6">{c.problemNote}</p>}
-              <h2 className="text-3xl font-semibold mb-6 mt-10">Goals</h2>
+              <h2 id="goals" data-section-nav tabIndex={-1} className="scroll-mt-28 max-xl:scroll-mt-32 text-3xl font-semibold mb-6 mt-10">Goals</h2>
               {c.goalsIntro && <Paragraphs items={[c.goalsIntro]} />}
               <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
                 {c.goals.map((g) => <li key={g}>{g}</li>)}

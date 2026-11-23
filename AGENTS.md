@@ -7,3 +7,4 @@
 - Identify gallery recordings with an optional media kind and optional looping, retaining native video controls without autoplay, so playback remains visitor-controlled.
 - Use an optional per-image unframed flag to remove media surrounds without changing other case study images.
 - Per-route tab titles and share tags are set by src/components/RouteMeta from src/lib/pageMeta, so index.html keeps only the sitewide fallback.
+- Shared case study section navigation derives entries from marked rendered headings and stays outside the unchanged content column, so optional sections and standalone pages remain independent.
