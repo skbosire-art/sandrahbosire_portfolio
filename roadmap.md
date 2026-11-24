@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] Give Brownie clickable recommendations and verified knowledge of every portfolio project.
+
 - [x] Add and verify section navigation on shared-layout case studies without publishing or changing content.
 
 - [x] Merge SPORTx status recordings and match status and interview coach backgrounds and sizing to the onboarding flow without fading screen colors.

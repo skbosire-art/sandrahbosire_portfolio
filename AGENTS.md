@@ -8,3 +8,4 @@
 - Use an optional per-image unframed flag to remove media surrounds without changing other case study images.
 - Per-route tab titles and share tags are set by src/components/RouteMeta from src/lib/pageMeta, so index.html keeps only the sitewide fallback.
 - Shared case study section navigation derives entries from marked rendered headings and stays outside the unchanged content column, so optional sections and standalone pages remain independent.
+- Brownie keeps case study text snapshots within its function directory and renders internal Markdown links through the router, so all projects are available to the deployed assistant and page recommendations are navigable.

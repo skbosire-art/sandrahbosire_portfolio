@@ -3,6 +3,7 @@ import { X, Send, Loader2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import { Button } from "@/components/ui/button";
 import brownieAvatar from "@/assets/brownie-avatar.png.asset.json";
+import { Link } from "react-router-dom";
 
 interface ChatMessage {
   role: "user" | "assistant";
@@ -18,7 +19,7 @@ const SUGGESTIONS = [
   "What roles is she looking for?",
 ];
 
-const FALLBACK = "I cannot answer right now. Please use the contact form.";
+const FALLBACK = "I cannot answer right now. Please use the [contact form](/contact).";
 
 const CHAT_URL = `https://${import.meta.env.VITE_SUPABASE_PROJECT_ID}.supabase.co/functions/v1/portfolio-chat`;
 
@@ -159,7 +160,15 @@ const ChatWidget = () => {
                   {m.role === "assistant" ? (
                     m.content ? (
                       <div className="prose prose-sm dark:prose-invert max-w-none [&_p]:m-0">
-                        <ReactMarkdown>{m.content}</ReactMarkdown>
+                        <ReactMarkdown components={{
+                          a: ({ href, children }) => {
+                            const className = "text-primary underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+                            if (href?.startsWith("/") && !href.startsWith("//")) {
+                              return <Link to={href} className={className}>{children}</Link>;
+                            }
+                            return <a href={href} className={className} target="_blank" rel="noopener noreferrer">{children}</a>;
+                          },
+                        }}>{m.content}</ReactMarkdown>
                       </div>
                     ) : (
                       <span className="inline-flex items-center gap-1 text-muted-foreground" aria-label="Typing">
