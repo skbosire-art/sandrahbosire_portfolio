@@ -2,13 +2,14 @@ import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
 import { z } from "https://deno.land/x/zod@v3.22.4/mod.ts";
 import { SYSTEM_PROMPT, KNOWLEDGE } from "./knowledge.ts";
+import { isMessageWithinLimit } from "./messageLimits.ts";
 
-const FALLBACK_MESSAGE = "I cannot answer right now. Please use the contact form.";
+const FALLBACK_MESSAGE = "I cannot answer right now. Please use the [contact form](/contact).";
 
 const messageSchema = z.object({
   role: z.enum(["user", "assistant"]),
-  content: z.string().min(1).max(500),
-});
+  content: z.string().min(1).max(12000),
+}).refine(isMessageWithinLimit, { message: "Message is too long" });
 
 const bodySchema = z.object({
   messages: z.array(messageSchema).min(1).max(10),
