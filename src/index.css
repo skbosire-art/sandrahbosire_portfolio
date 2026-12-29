@@ -7,7 +7,7 @@
 @layer base {
   :root {
     color-scheme: dark;
-    --ink: 18 13 10; /* #120D0A */
+    --ink: 0 0 0; /* #000000 */
     --espresso: 42 29 21; /* #2A1D15 */
     --surface: 28 20 16; /* #1C1410 */
     --cream: 243 235 224; /* #F3EBE0 */
