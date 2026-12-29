@@ -2,7 +2,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Monitor, Users, Eye, LayoutGrid, UserCircle, ClipboardList } from "lucide-react";
+import { Monitor, Users, Eye, LayoutGrid, UserCircle, ClipboardList } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const EMasomo = () => {
@@ -11,25 +11,24 @@ const EMasomo = () => {
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-      <article className="pt-32 pb-20 px-5 sm:px-6">
+      <article className="section-space px-5 sm:px-6">
         <div className="container mx-auto max-w-4xl">
           <Button asChild variant="ghost" className="mb-8">
             <Link to="/case-studies">
-              <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Case Studies
             </Link>
           </Button>
 
           {/* Header */}
           <header className="mb-16">
-            <div className="flex items-center justify-between mb-4">
-              <h1 className="text-4xl md:text-5xl font-bold">E-Masomo</h1>
-              <span className="text-muted-foreground">2022</span>
+            <div className="mb-5 flex flex-wrap items-baseline gap-4">
+              <h1>E-<em className="headline-accent">Masomo</em></h1>
+              <span className="type-label text-muted-foreground">2022</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
-              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">EdTech</Badge>
-              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">User Research</Badge>
-              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Interactive Design</Badge>
+              <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">EdTech</Badge>
+              <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">User Research</Badge>
+              <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Interactive Design</Badge>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
               How might we address the issues concerning engagement of lecturers and instructors in the virtual classroom environment in order to enhance the interactive nature of online learning to mitigate the impact of the COVID-19 pandemic on students' educational experiences?
@@ -37,7 +36,7 @@ const EMasomo = () => {
           </header>
 
           {/* Hero Image */}
-          <div className="mb-16 rounded-lg overflow-hidden">
+          <div className="mb-16 overflow-hidden rounded-card">
             <img 
               src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=1200&h=600&fit=crop" 
               alt="E-Masomo Online Learning Platform" 
@@ -57,7 +56,7 @@ const EMasomo = () => {
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
             <div className="flex flex-wrap gap-6">
-              <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+              <div className="flex items-start gap-3">
                 <svg width="24" height="24" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE" />
                   <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83" />
@@ -67,7 +66,7 @@ const EMasomo = () => {
                 </svg>
                 <span className="font-medium">Figma</span>
               </div>
-              <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+              <div className="flex items-start gap-3">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#F96B13" />
                   <path d="M2 17L12 22L22 17" stroke="#282C33" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -75,7 +74,7 @@ const EMasomo = () => {
                 </svg>
                 <span className="font-medium">Lucidchart</span>
               </div>
-              <div className="flex items-center gap-3 px-5 py-3 bg-card border rounded-lg">
+              <div className="flex items-start gap-3">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <rect width="24" height="24" rx="4" fill="#FFD02F" />
                   <path d="M5 8.5C5 7.11929 6.11929 6 7.5 6C8.88071 6 10 7.11929 10 8.5C10 9.88071 8.88071 11 7.5 11C6.11929 11 5 9.88071 5 8.5Z" fill="#050038" />
@@ -88,7 +87,7 @@ const EMasomo = () => {
           </section>
 
           {/* Problem Statement */}
-          <section className="mb-16 bg-muted/50 p-8 rounded-lg">
+          <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Problem Statement</h4>
             <p className="text-lg text-muted-foreground leading-relaxed">
               The shift from traditional face-to-face learning to online education due to the COVID-19 pandemic has presented challenges for students and institutions alike. While some seamlessly transitioned to virtual platforms, others faced difficulties, leading to a widespread declaration of academic years being conducted purely online. As students strive to adapt, they grapple with creating conducive learning environments amidst household responsibilities, time-zone disparities, and the need for self-motivation. Moreover, the increase of students refraining from turning on their cameras during online classes to conserve bandwidth has resulted in reduced interactive learning. Consequently, there is a pressing need to address how to enhance interactivity in virtual classrooms that mirrors the physical experience as well as assess the engagement of lecturers and instructors in this online learning landscape.
@@ -99,23 +98,23 @@ const EMasomo = () => {
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
             <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-card border rounded-lg p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="font-bold text-primary text-xl">1</span>
+              <div className="text-center">
+                <div className="study-marker mx-auto mb-4 size-12">
+                  <span>1</span>
                 </div>
                 <h3 className="font-semibold mb-2 text-xl">Interactive System</h3>
                 <p className="text-sm text-muted-foreground">Design an interactive system for the learner</p>
               </div>
-              <div className="bg-card border rounded-lg p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="font-bold text-primary text-xl">2</span>
+              <div className="text-center">
+                <div className="study-marker mx-auto mb-4 size-12">
+                  <span>2</span>
                 </div>
                 <h3 className="font-semibold mb-2 text-xl">Assessment Method</h3>
                 <p className="text-sm text-muted-foreground">Design an assessment method for the classes</p>
               </div>
-              <div className="bg-card border rounded-lg p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="font-bold text-primary text-xl">3</span>
+              <div className="text-center">
+                <div className="study-marker mx-auto mb-4 size-12">
+                  <span>3</span>
                 </div>
                 <h3 className="font-semibold mb-2 text-xl">Classroom Management</h3>
                 <p className="text-sm text-muted-foreground">Design a classroom management system</p>
@@ -127,54 +126,54 @@ const EMasomo = () => {
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
-              <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <Monitor className="w-7 h-7 text-primary" />
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-12">
+                  <Monitor className="size-6" />
                 </div>
                 <div>
                   <h2 className="font-semibold text-xl">Desktop Research</h2>
                   <p className="text-sm text-muted-foreground">Online learning landscape analysis</p>
                 </div>
               </div>
-              <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <Users className="w-7 h-7 text-primary" />
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-12">
+                  <Users className="size-6" />
                 </div>
                 <div>
                   <h2 className="font-semibold text-xl">Interviews</h2>
                   <p className="text-sm text-muted-foreground">Direct user engagement</p>
                 </div>
               </div>
-              <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <Eye className="w-7 h-7 text-primary" />
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-12">
+                  <Eye className="size-6" />
                 </div>
                 <div>
                   <h2 className="font-semibold text-xl">Observation</h2>
                   <p className="text-sm text-muted-foreground">User behavior study</p>
                 </div>
               </div>
-              <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <LayoutGrid className="w-7 h-7 text-primary" />
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-12">
+                  <LayoutGrid className="size-6" />
                 </div>
                 <div>
                   <h2 className="font-semibold text-xl">Affinity Mapping</h2>
                   <p className="text-sm text-muted-foreground">Data synthesis & patterns</p>
                 </div>
               </div>
-              <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <UserCircle className="w-7 h-7 text-primary" />
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-12">
+                  <UserCircle className="size-6" />
                 </div>
                 <div>
                   <h2 className="font-semibold text-xl">Persona</h2>
                   <p className="text-sm text-muted-foreground">User archetype creation</p>
                 </div>
               </div>
-              <div className="flex items-center gap-4 p-6 bg-card border rounded-lg">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <ClipboardList className="w-7 h-7 text-primary" />
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-12">
+                  <ClipboardList className="size-6" />
                 </div>
                 <div>
                   <h2 className="font-semibold text-xl">Surveys</h2>
@@ -188,43 +187,43 @@ const EMasomo = () => {
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Findings from Research</h4>
             <div className="space-y-4">
-              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
-                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">1</div>
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-8">1</div>
                 <div>
                   <h4 className="font-semibold">Synchronous and Asynchronous Learning</h4>
                   <p className="text-sm text-muted-foreground">The eLearning platform should enable the uploading of pre-recorded class sessions to accommodate asynchronous learning.</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
-                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">2</div>
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-8">2</div>
                 <div>
                   <h4 className="font-semibold">System Issue Reporting</h4>
                   <p className="text-sm text-muted-foreground">The e-Learning platform should include a "report a problem" button or section for users to report any issues encountered.</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
-                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">3</div>
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-8">3</div>
                 <div>
                   <h4 className="font-semibold">Technical Assistance & Tutorials</h4>
                   <p className="text-sm text-muted-foreground">The platform should offer video tutorials or an FAQ section to help both learners and instructors navigate the platform and handle technological challenges.</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
-                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">4</div>
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-8">4</div>
                 <div>
                   <h4 className="font-semibold">Enhancing Interactivity</h4>
                   <p className="text-sm text-muted-foreground">The system should incorporate interactive elements like ice-breakers and small games to add engagement and foster knowledge retention.</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
-                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">5</div>
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-8">5</div>
                 <div>
                   <h4 className="font-semibold">Media Library</h4>
                   <p className="text-sm text-muted-foreground">The e-Learning platform should feature a media library to host demonstrations and additional educational content.</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg">
-                <div className="w-8 h-8 bg-primary text-primary-foreground rounded-full flex items-center justify-center flex-shrink-0 text-sm font-semibold">6</div>
+              <div className="flex items-start gap-4">
+                <div className="study-marker size-8">6</div>
                 <div>
                   <h4 className="font-semibold">Virtual Whiteboard</h4>
                   <p className="text-sm text-muted-foreground">Units requiring elaborate demonstrations, such as Math, should have access to a virtual whiteboard within the platform.</p>
@@ -248,7 +247,7 @@ const EMasomo = () => {
           </section>
 
           {/* Learnings */}
-          <section className="mb-16 bg-muted/50 p-8 rounded-lg">
+          <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-6">Learnings</h4>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Online learning has provided a great deal of flexibility for learners and instructors. However, many of us have been missing out on the interactions and engagement that a physical classroom offers. Despite efforts like turning on cameras and engaging in games, it simply isn't the same as being able to experience someone's gestures and expressions in person. With the advent of COVID, online learning has undergone a lot of adaptation, and there are still many nuances to be explored in order to improve virtual interaction.
@@ -259,14 +258,12 @@ const EMasomo = () => {
           <div className="border-t pt-8 flex flex-wrap gap-4 sm:gap-0 justify-between items-center">
             <Button asChild variant="outline">
               <Link to="/case-studies/de-jure">
-                <ArrowLeft className="mr-2 w-4 h-4" />
                 Previous: De Jure
               </Link>
             </Button>
             <Button asChild variant="outline">
               <Link to="/case-studies/water-pumping">
                 Next: Water Pumping
-                <ArrowLeft className="ml-2 w-4 h-4 rotate-180" />
               </Link>
             </Button>
           </div>

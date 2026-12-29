@@ -1,203 +1,148 @@
+import { useState } from "react";
+import { ImageOff } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { Download } from "lucide-react";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import PhotoFlipGallery from "@/components/about/PhotoFlipGallery";
+import kenyanFlag from "@/assets/about/kenyan-flag.webp";
+import aiChallengeGold from "@/assets/about/ai-challenge-gold.webp";
+import speakingAtThePodium from "@/assets/about/speaking-at-the-podium.webp";
+import phxDemo from "@/assets/about/phx-demo.webp";
+
+const photos = [
+  {
+    src: "/lovable-uploads/3497523f-db83-4551-ab79-595cb91f3fd4.jpg",
+    alt: "Sandrah Bosire helping with usability testing on the ASU campus",
+    title: "Testing in another world",
+    caption: "Usability testing for Dreamscape, an experience for geography students at ASU.",
+  },
+  {
+    src: "/lovable-uploads/8bacd5d9-66ee-44a7-886d-606c323a841d.jpg",
+    alt: "Sandrah Bosire during a boxing workout",
+    title: "A different kind of sprint",
+    caption: "Boxing reminds me to adjust mid-round. That comes in handy during design iterations, too.",
+  },
+  {
+    src: "/lovable-uploads/1bb01d29-3169-4d5b-a471-a7f180ca4a84.jpg",
+    alt: "Sandrah Bosire about to bungee jump at the Nile",
+    title: "The moment before the jump",
+    caption: "At the Nile, right before the bungee cord took over.",
+  },
+  {
+    src: "/lovable-uploads/81775a1a-785b-4b52-a9a1-4ff3e005e355.jpg",
+    alt: "Sandrah Bosire with her colleagues at Rohde & Schwarz",
+    title: "The people behind the product",
+    caption: "With my former teammates at Rohde & Schwarz.",
+  },
+  {
+    src: "/lovable-uploads/b26ea8e1-615e-4b91-9b2a-c26acdfb0c95.png",
+    alt: "Sandrah Bosire judging a CrossFit competition in Rwanda",
+    title: "Calling the reps",
+    caption: "Judging at the annual CrossFit competition in Rwanda.",
+  },
+  {
+    src: "/lovable-uploads/5ad9745d-9a14-4aef-9ea1-bb919ab4374f.jpg",
+    alt: "Sandrah Bosire on a sunset cruise on the Zambezi River",
+    title: "A slower kind of adventure",
+    caption: "Taking in the sunset from the Zambezi River.",
+  },
+  {
+    src: kenyanFlag,
+    alt: "Sandrah Bosire holding the Kenyan flag in a hall lined with flags",
+    title: "A little piece of home",
+    caption: "Holding the Kenyan flag among flags from around the world.",
+  },
+  {
+    src: aiChallengeGold,
+    alt: "The Spectrum & Waves team holding a ceremonial check for the $15,000 Gold Award",
+    title: "Gold for Spectrum & Waves",
+    caption: "My team took home the $15,000 Gold Award at the North American AI Challenge.",
+  },
+  {
+    src: speakingAtThePodium,
+    alt: "Sandrah Bosire speaking into a microphone next to a podium",
+    title: "At the microphone",
+    caption: "A moment from a live presentation.",
+  },
+  {
+    src: phxDemo,
+    alt: "Sandrah Bosire gesturing beside a screen listing 12 public data sources",
+    title: "Behind the demo",
+    caption: "Walking through the public data sources behind a project demo.",
+  },
+];
+
+function AboutPhoto({ src, alt, shape, eager = false }: { src: string; alt: string; shape: string; eager?: boolean }) {
+  const [failed, setFailed] = useState(false);
+  const frame = `w-full rounded-card ${shape}`;
+
+  return failed ? (
+    <span className={`${frame} grid place-content-center justify-items-center gap-2 px-4 text-center text-sm text-muted-foreground`}>
+      <ImageOff aria-hidden="true" className="size-5" />
+      <span>Photo unavailable: {alt}</span>
+    </span>
+  ) : (
+    <img src={src} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" onError={() => setFailed(true)} className={`${frame} block object-cover`} />
+  );
+}
+
 const About = () => {
   return <div className="min-h-screen">
       <Navigation />
 
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        {/* Page Subtitle */}
-        <div className="pt-24 pb-8 px-5 sm:px-6">
-        <div className="container mx-auto max-w-6xl">
-          <h3 className="text-lg md:text-xl text-foreground font-bold leading-relaxed animate-fade-in lg:text-4xl text-center text-balance">Designing with curiosity, 
- powered by research, and grounded in real human stories.</h3>
-        </div>
-      </div>
-
       {/* Hero Image and About Content Section */}
-      <section className="pt-8 pb-12 px-5 sm:px-6">
+      <section className="section-space px-5 sm:px-8">
         <div className="container mx-auto max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-            {/* About Content */}
-            <div className="animate-in" style={{
-            animationDelay: "0.1s"
-          }}>
-              <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
-                <p>
-                  Sandrah Bosire is a designer and researcher passionate about the intersection of research, technology,
-                  and creativity. With a background in Computer Science and currently pursuing a Master of Science in
-                  User Experience, she is driven by curiosity about how people interact with technology and how design
-                  can enable more inclusive outcomes.
-                </p>
-                <p>At EdPlus at Arizona State University, Sandrah supports the development and launch of online programs through market research, data analysis, research synthesis, and strategic planning. She collaborates with academic units and cross-functional teams to uncover insights that guide program positioning and help prospect and aspiring students prepare for their application. Previously at Rohde & Schwarz Asia, Sandrah worked closely with engineers, product managers, and designers to enhance the user experience of a network analytics web application. She improved the design turnaround time from three sprint cycles to one.</p>
-                <p>
-                  Her experience also includes research with the World Bank's DE JURE initiative, where she explored the
-                  role of artificial intelligence in judicial systems, and fieldwork with Digital Matatus, a
-                  collaboration between the University of Nairobi and MIT focused on accessible public transport systems
-                  in Kenya.
-                </p>
-                <p>
-                  Across these roles, Sandrah has consistently used design thinking to translate complex problems into
-                  actionable, user-focused solutions.
-                </p>
+          <div className="grid items-center gap-8 md:grid-cols-2 lg:gap-16">
+            <figure className="min-w-0">
+              <AboutPhoto src="/lovable-uploads/931c6541-17af-4277-8bfc-c2099d7be184.jpg" alt="Sandrah Bosire standing next to a canal in Amsterdam" shape="aspect-[5/4]" eager />
+              <figcaption className="type-label mt-3 text-muted-foreground">Canalside in Amsterdam</figcaption>
+            </figure>
+            <div className="min-w-0">
+              <p className="type-label text-primary">Hi, I’m Sandrah Bosire</p>
+              <p className="mt-3 text-pretty font-display text-3xl leading-tight text-cream sm:text-4xl">
+                I’m a designer and researcher with a computer science background and a soft spot for good questions.
+              </p>
+              <div className="mt-5 space-y-4 text-base leading-relaxed text-muted-foreground">
+                <p>I'm finishing a master's in user experience design at ASU. I also work as a UX engineer at the university's Cloud Innovation Center, where I design and build AI products with the people who will use them. This fall I was a Principled Engineering Fellow too, researching how designers and AI work together and what ethical design should look like.</p>
+                <p>Earlier, I helped cut design turnaround from three sprint cycles to one at Rohde &amp; Schwarz. My research has taken me from studying how AI is used in judicial systems with the World Bank's DE JURE initiative to fieldwork on accessible public transit in Kenya with Digital Matatus. I also co-founded GlobalBridgeX, where we build responsible AI frameworks for small and medium businesses.</p>
               </div>
-
-              <Button asChild className="mt-8 w-full sm:w-auto" size="lg">
-                <a href="/Kwamboka_Bosire_Resume.pdf" download className="inline-flex items-center gap-2">
-                  <Download className="h-4 w-4" />
-                  Download Resume
-                </a>
+              <Button asChild className="mt-7 w-full sm:w-auto" size="lg">
+                <a href="/Kwamboka_Bosire_Resume.pdf" download>Download Resume</a>
               </Button>
-            </div>
-
-            {/* Hero Image */}
-            <div className="animate-in h-full">
-              <div className="h-full rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 sticky top-32">
-                <img alt="Sandrah Bosire standing next to a canal in Amsterdam" src="/lovable-uploads/931c6541-17af-4277-8bfc-c2099d7be184.jpg" className="w-full h-full object-cover" />
-              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Section Separator */}
-      <div className="px-5 sm:px-6">
+      <div className="px-5 sm:px-8">
         <div className="container mx-auto max-w-6xl">
           <div className="section-separator"></div>
         </div>
       </div>
 
-      {/* Personal Section */}
-      <section className="py-12 px-5 sm:px-6">
+      <section aria-labelledby="side-quests-heading" className="section-space px-5 sm:px-8">
         <div className="container mx-auto max-w-6xl">
-          <div className="animate-in" style={{
-          animationDelay: "0.3s"
-        }}>
-            <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 leading-relaxed">
-              <p>
-                Beyond her professional work, Sandrah is a fitness enthusiast who brings the same discipline and
-                adaptability from her workouts into her design process. She views every project as a training
-                cycle—starting with preparation and research, moving through the intensity of design and iteration, and
-                ending with reflection and refinement. This rhythm helps her maintain a thoughtful, balanced approach to
-                creativity and problem-solving.
+          <h2 id="side-quests-heading">A few <em className="headline-accent">side quests.</em></h2>
+          <p className="mt-4 max-w-[55ch] text-pretty text-base leading-relaxed text-muted-foreground">
+            A few snapshots from the lab, the boxing gym, and the places I’ve explored in between.
+          </p>
+          <PhotoFlipGallery photos={photos} renderPhoto={({ src, alt }) => <AboutPhoto src={src} alt={alt} shape="aspect-[4/3]" />} />
+          <div className="mt-12">
+            <aside className="self-center sm:col-span-2 lg:col-span-1 lg:pl-4">
+              <p className="type-label text-primary">A kitchen confession</p>
+              <p className="mt-3 max-w-[18ch] font-display text-4xl leading-tight text-cream">
+                Cooking? Yes. <em className="headline-accent">Baking? Let’s not.</em>
               </p>
-              <p>
-                Outside of work, Sandrah loves to travel and explore new cultures. She is an avid cook who enjoys
-                experimenting with dishes, though she admits baking is less forgiving and not her preferred outlet. Her
-                curiosity about people and places informs her practice and motivates her to create design that supports
-                real-world needs and meaningful impact.
+              <p className="mt-3 max-w-[36ch] text-sm leading-relaxed text-muted-foreground">
+                I love experimenting with a dish. Baking is a little less forgiving.
               </p>
-            </div>
+            </aside>
           </div>
         </div>
       </section>
-
-      {/* Image Gallery Section */}
-      <section className="py-16 px-5 sm:px-6">
-        <div className="container mx-auto max-w-6xl">
-          <div className="animate-in" style={{
-          animationDelay: "0.2s"
-        }}>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-accent/20">
-                <img alt="Sandrah Bosire at Zambezi river for a sunset cruise" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/5ad9745d-9a14-4aef-9ea1-bb919ab4374f.jpg" />
-              </div>
-              <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-primary/20">
-                <img alt="Sandrah Bosire doing her boxing workout" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/8bacd5d9-66ee-44a7-886d-606c323a841d.jpg" />
-              </div>
-              <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-secondary/20">
-                <img alt="Sandrah Bosire at ASU campus aiding with usability testing for the Dreamscape experience for Geography major students" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/3497523f-db83-4551-ab79-595cb91f3fd4.jpg" />
-              </div>
-              <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
-                <img alt="Sandrah Bosire at River Nile about to bungee jump" className="w-full h-full hover:scale-110 transition-transform duration-500 object-cover" src="/lovable-uploads/1bb01d29-3169-4d5b-a471-a7f180ca4a84.jpg" />
-              </div>
-              <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-secondary/20 to-accent/20">
-                <img alt="Sandrah Bosire with her colleagues at her previous work place in Rohde&Schwarz" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/81775a1a-785b-4b52-a9a1-4ff3e005e355.jpg" />
-              </div>
-              <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-accent/20 to-primary/20">
-                <img alt="Sandrah Bosire judging at the annual CrossFit competition in Rwanda" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" src="/lovable-uploads/b26ea8e1-615e-4b91-9b2a-c26acdfb0c95.png" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-            {/* Section Separator */}
-      <div className="px-5 sm:px-6">
-        <div className="container mx-auto max-w-6xl">
-          <div className="section-separator"></div>
-        </div>
-      </div>
-    
-    {/* Design Philosophy Section */}
-      <section className="py-16 px-5 sm:px-6 bg-destructive-foreground">
-        <div className="container mx-auto max-w-6xl">
-          <div className="text-center mb-12 animate-in" style={{
-          animationDelay: "0.3s"
-        }}>
-            <h2 className="text-4xl font-bold">My Approach</h2>
-          </div>
-
-          <Accordion type="single" collapsible className="w-full space-y-4 animate-in" style={{
-          animationDelay: "0.4s"
-        }}>
-            <AccordionItem value="warmup" className="border-none bg-sidebar rounded-2xl px-6">
-              <AccordionTrigger className="hover:no-underline py-6">
-                <div className="flex items-center gap-4">
-                  
-                  <h3 className="font-bold text-lg">Warm-Up</h3>
-                </div>
-              </AccordionTrigger>
-              <p className="text-muted-foreground leading-relaxed pb-4">Understanding context, defining the challenge, and stretching perspective to uncover the core problem before diving into solutions.</p>
-              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p>Before diving into the heavy lifts of research and prototyping, I begin with a warm-up, understanding the context, defining the challenge, and stretching my perspective to uncover the "how might we" question at the heart of the problem. Just like in fitness, skipping the warm-up can lead to injury; in research and design, it risks building on assumptions, overlooking critical insights, and developing blind spots that limit both creativity and impact.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            <AccordionItem value="workout" className="border-none bg-sidebar rounded-2xl px-6">
-              <AccordionTrigger className="hover:no-underline py-6">
-                <div className="flex items-center gap-4">
-                  
-                  <h3 className="font-bold text-lg">The Workout</h3>
-                </div>
-              </AccordionTrigger>
-              <p className="text-muted-foreground leading-relaxed pb-4">Where intention meets effort; research, ideation, and testing with focus and discipline, refining with each iteration.</p>
-              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p>The workout itself is where intention meets effort. Every phase, whether it's research, ideation, or testing, demands focus and discipline. I treat each iteration of the design process as an opportunity to refine form and build strength, gathering data, synthesizing insights, prototyping, and iterating. However, I've learned that progress isn't solely about intensity; it's about consistency, balance, and awareness. Just as every movement in the gym contributes to total performance, every small design decision shapes the overall user experience.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            <AccordionItem value="accessory" className="border-none bg-sidebar rounded-2xl px-6">
-              <AccordionTrigger className="hover:no-underline py-6">
-                <div className="flex items-center gap-4">
-                  
-                  <h3 className="font-bold text-lg">Accessory Work</h3>
-                </div>
-              </AccordionTrigger>
-              <p className="text-muted-foreground leading-relaxed pb-4">Reflective work that strengthens the foundation; documenting findings, revisiting assumptions, and refining systems.</p>
-              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p>In training, accessory work strengthens the smaller muscles that support the bigger lifts; in design, it represents the reflective work, documenting findings, revisiting assumptions, and refining systems that support innovation. These moments of reflection ensure that the process remains human-centered, adaptive, and sustainable.</p>
-              </AccordionContent>
-            </AccordionItem>
-
-            <AccordionItem value="cooldown" className="border-none bg-sidebar rounded-2xl px-6">
-              <AccordionTrigger className="hover:no-underline py-6">
-                <div className="flex items-center gap-4">
-                  
-                  <h3 className="font-bold text-lg">Cooldown</h3>
-                </div>
-              </AccordionTrigger>
-              <p className="text-muted-foreground leading-relaxed pb-4">Evaluation and feedback, pausing to assess outcomes and recovering insights for the next cycle of growth.</p>
-              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
-                <p>The cooldown mirrors evaluation and feedback: pausing to breathe, assessing outcomes, and recovering insights for the next cycle. Through this rhythm of warm-up, workout, accessory work, and cooldown, I've learned that design, like fitness, is a continuous practice of growth. Each project builds endurance, empathy, and clarity of thought. Whether I'm developing UX strategies, conducting research, or designing for impact, I approach every challenge with the mindset of an athlete: disciplined in process, flexible in execution, and always striving for progress over perfection.</p>
-              </AccordionContent>
-            </AccordionItem>
-          </Accordion>
-        </div>
-        </section>
       </main>
 
       <Footer />

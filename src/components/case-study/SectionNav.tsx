@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState, type MouseEvent, type RefObject } from "react";
-import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -40,7 +39,8 @@ const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>;
       }
       setActiveId(current);
       const intro = article.querySelector("[data-case-study-intro]");
-      const nextVisible = !!intro && intro.getBoundingClientRect().bottom <= 69;
+      const headerHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-h"));
+      const nextVisible = !!intro && intro.getBoundingClientRect().bottom <= headerHeight;
       setVisible(nextVisible);
       if (!nextVisible) setOpen(false);
     };
@@ -120,12 +120,12 @@ const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>;
         onClick={(event) => jump(event, item)}
         aria-current={activeId === item.id ? "location" : undefined}
         className={cn(
-          "block text-sm transition-colors duration-150 motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-          mobile ? "min-h-11 px-5 py-3" : "py-2 pl-4 pr-1",
+          "block text-sm underline-offset-4 hover:underline motion-safe:transition-colors focus-visible:outline-offset-[-3px]",
+          mobile ? "min-h-11 px-5 py-3" : "flex min-h-11 items-center py-2 pl-4 pr-1",
           activeId === item.id ? "font-bold text-foreground" : "text-muted-foreground hover:text-foreground",
         )}
       >
-        {!mobile && activeId === item.id && <span aria-hidden="true" className="absolute -left-px top-2 bottom-2 w-0.5 bg-primary" />}
+        {activeId === item.id && <span aria-hidden="true" className={cn("absolute inset-y-2 w-0.5 bg-cream", mobile ? "left-0" : "-left-px")} />}
         {item.title}
       </a>
     </li>
@@ -133,26 +133,25 @@ const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>;
 
   return (
     <>
-      <div className="absolute inset-y-0 left-[max(1rem,calc(50%-28rem-11rem))] hidden w-44 pt-32 xl:block">
-        <nav aria-label="On this page" className="sticky top-28 max-h-[calc(100dvh-8rem)] overflow-y-auto p-1">
-          <ul className="border-l border-border">{links(false)}</ul>
+      <div className="absolute inset-y-0 left-[max(1rem,calc(50%-28rem-11rem))] hidden w-44 pt-16 xl:block">
+        <nav aria-label="On this page" className="sticky top-[calc(var(--header-h)+16px)] max-h-[calc(100dvh-var(--header-h)-32px)] overflow-y-auto p-1">
+          <ul className="border-l border-cream/[0.12]">{links(false)}</ul>
         </nav>
       </div>
       {visible && (
-        <nav ref={mobileRef} aria-label="On this page" className="fixed inset-x-0 top-[69px] z-40 border-b border-border bg-background xl:hidden">
+        <nav ref={mobileRef} aria-label="On this page" className="fixed inset-x-0 top-[var(--header-h)] z-40 bg-surface xl:hidden">
           <Button
             ref={buttonRef}
             variant="ghost"
             aria-expanded={open}
             aria-controls="case-study-section-list"
             onClick={() => setOpen((value) => !value)}
-            className="h-12 w-full justify-start rounded-none px-5 text-left hover:bg-background hover:text-foreground motion-reduce:transition-none"
+            className="h-[var(--section-nav-h)] w-full justify-start px-4 text-left focus-visible:outline-offset-[-4px]"
           >
-            <span className="shrink-0 text-xs font-normal text-muted-foreground">On this page</span>
+            <span className="shrink-0 text-sm font-normal text-muted-foreground">On this page</span>
             <span className="min-w-0 flex-1 truncate font-bold text-foreground">{items.find((item) => item.id === activeId)?.title ?? title}</span>
-            <ChevronDown aria-hidden="true" />
           </Button>
-          <ul id="case-study-section-list" hidden={!open} className="absolute inset-x-0 top-full max-h-[calc(100dvh-9rem)] overflow-y-auto border-b border-border bg-background py-2">
+          <ul id="case-study-section-list" hidden={!open} className="absolute inset-x-0 top-full max-h-[calc(100dvh-var(--header-h)-var(--section-nav-h))] overflow-y-auto border-b bg-surface py-2">
             {links(true)}
           </ul>
         </nav>

@@ -32,12 +32,16 @@ const ChatWidget = () => {
   const panelRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const returnScroll = useRef<number | null>(null);
 
   useEffect(() => {
     if (open) {
-      inputRef.current?.focus();
-    } else {
-      buttonRef.current?.focus();
+      panelRef.current?.scrollIntoView({ block: "end" });
+      inputRef.current?.focus({ preventScroll: true });
+    } else if (returnScroll.current !== null) {
+      window.scrollTo({ top: returnScroll.current, behavior: "instant" });
+      returnScroll.current = null;
+      buttonRef.current?.focus({ preventScroll: true });
     }
   }, [open]);
 
@@ -110,28 +114,35 @@ const ChatWidget = () => {
       <Button
         ref={buttonRef}
         type="button"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => {
+          if (!open) returnScroll.current = window.scrollY;
+          setOpen(!open);
+        }}
         aria-label={open ? "Close chat" : "Ask about my work"}
         aria-expanded={open}
-        className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 sm:bottom-6 sm:right-6 z-[60] rounded-full border-2 [border-color:hsl(var(--chat-outline))] shadow-lg h-12 w-12 p-0 sm:w-auto sm:h-13 sm:px-5 gap-2"
+        aria-controls={open ? "brownie-panel" : undefined}
+        variant={null}
+        className="fixed right-4 top-[calc((var(--header-h)-2.75rem)/2)] z-[60] h-11 w-11 gap-2 p-0 text-cream hover:text-primary sm:right-8 sm:w-auto sm:px-4"
       >
-        <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-9 h-9 sm:w-8 sm:h-8 rounded-full bg-background sm:-ml-2" />
+        <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-9 h-9 sm:w-8 sm:h-8 rounded-full sm:-ml-2" />
         <span className="sr-only sm:not-sr-only text-sm font-semibold">Ask about my work</span>
       </Button>
 
       {open && (
+        <div className="bg-ink px-5 pb-6 pt-5 sm:px-6 lg:flex lg:justify-end">
         <div
           ref={panelRef}
-          role="dialog"
+          id="brownie-panel"
+          role="region"
           aria-label="Brownie, ask about Sandrah's work"
-          className="fixed z-[60] inset-x-0 bottom-0 h-[min(60dvh,480px)] max-h-[calc(100dvh-5rem)] [@media(max-height:500px)]:max-h-[calc(100dvh-4rem)] pb-[env(safe-area-inset-bottom)] sm:pb-0 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:w-[clamp(320px,26vw,400px)] sm:max-w-[calc(100vw-2rem)] sm:h-[min(520px,calc(100dvh-7.5rem))] sm:min-h-[320px] sm:[@media(max-height:500px)]:min-h-0 sm:max-h-none bg-card border sm:rounded-xl rounded-t-xl shadow-2xl flex flex-col overflow-hidden motion-safe:animate-in motion-safe:slide-in-from-bottom-4 motion-safe:fade-in motion-reduce:transition-none"
+          className="flex h-[min(64dvh,520px)] min-h-56 w-full max-w-lg flex-col rounded-card border bg-surface"
         >
           <div className="flex items-center justify-between px-4 py-3 border-b bg-muted/50">
             <div className="flex items-center gap-2">
               <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-9 h-9 rounded-full bg-background" />
               <div>
                 <h2 className="text-sm font-semibold">Brownie</h2>
-                <p className="text-xs text-muted-foreground">Ask about Sandrah's work</p>
+                <p className="text-sm text-muted-foreground">Ask about Sandrah's work</p>
               </div>
             </div>
             <Button
@@ -151,18 +162,18 @@ const ChatWidget = () => {
               <div key={i} className={`flex items-end gap-2 ${m.role === "user" ? "justify-end" : "justify-start"}`}>
                 {m.role === "assistant" && <img src={brownieAvatar.url} alt="" aria-hidden="true" className="w-7 h-7 rounded-full bg-background shrink-0" />}
                 <div
-                  className={`max-w-[85%] rounded-2xl px-3 py-2 text-sm leading-relaxed ${
+                  className={`max-w-[85%] rounded-card px-3 py-2 text-sm leading-relaxed ${
                     m.role === "user"
-                      ? "bg-primary text-primary-foreground rounded-br-sm"
-                      : "bg-muted text-foreground rounded-bl-sm"
+                      ? "bg-espresso text-cream"
+                      : "bg-muted text-foreground"
                   }`}
                 >
                   {m.role === "assistant" ? (
                     m.content ? (
-                      <div className="prose prose-sm dark:prose-invert max-w-none [&_p]:m-0">
+                      <div className="prose prose-sm max-w-none break-words [&_p]:m-0">
                         <ReactMarkdown components={{
                           a: ({ href, children }) => {
-                            const className = "text-primary underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+                            const className = "text-primary underline underline-offset-2";
                             if (href?.startsWith("/") && !href.startsWith("//")) {
                               return <Link to={href} className={className}>{children}</Link>;
                             }
@@ -172,9 +183,9 @@ const ChatWidget = () => {
                       </div>
                     ) : (
                       <span className="inline-flex items-center gap-1 text-muted-foreground" aria-label="Typing">
-                        <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground animate-bounce" />
-                        <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground animate-bounce [animation-delay:0.15s]" />
-                        <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground animate-bounce [animation-delay:0.3s]" />
+                        <span className="w-1.5 h-1.5 bg-muted-foreground motion-safe:animate-bounce" />
+                        <span className="w-1.5 h-1.5 bg-muted-foreground motion-safe:animate-bounce [animation-delay:0.15s]" />
+                        <span className="w-1.5 h-1.5 bg-muted-foreground motion-safe:animate-bounce [animation-delay:0.3s]" />
                       </span>
                     )
                   ) : (
@@ -191,7 +202,7 @@ const ChatWidget = () => {
                     key={s}
                     type="button"
                     onClick={() => send(s)}
-                    className="text-xs border rounded-full px-3 py-1.5 text-primary hover:bg-primary/10 transition-colors motion-reduce:transition-none"
+                    className="action-secondary min-h-11 rounded-button px-4 py-2 text-left text-sm motion-safe:transition-colors"
                   >
                     {s}
                   </button>
@@ -215,18 +226,19 @@ const ChatWidget = () => {
               placeholder="Ask a question"
               aria-label="Type your question"
               maxLength={500}
-              className="flex-1 bg-background border rounded-full px-4 py-2 text-sm outline-none focus:ring-2 focus:ring-primary/40"
+              className="min-h-11 min-w-0 flex-1 rounded-button border border-input bg-background px-4 py-2 text-sm placeholder:text-muted-foreground"
             />
             <Button
               type="submit"
               size="icon"
               disabled={loading || !input.trim()}
               aria-label="Send message"
-              className="rounded-full h-11 w-11 shrink-0"
+              className="shrink-0"
             >
-              {loading ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : <Send className="w-4 h-4" aria-hidden="true" />}
+              {loading ? <Loader2 className="w-4 h-4 motion-safe:animate-spin" aria-hidden="true" /> : <Send className="w-4 h-4" aria-hidden="true" />}
             </Button>
           </form>
+        </div>
         </div>
       )}
     </>

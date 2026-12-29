@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+npm run build
+node .figma/make/copy-hosted-assets.mjs
+exec figma make deploy-preview --build-dir dist

@@ -1,93 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 25 40% 15%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 25 40% 15%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 25 40% 15%;
-
-    --primary: 25 85% 35%;
-    --primary-foreground: 0 0% 100%;
-    --chat-outline: 0 0% 100%;
-
-    --secondary: 28 80% 42%;
-    --secondary-foreground: 0 0% 100%;
-    --tag: 28 80% 38%;
-
-    --muted: 45 100% 96%;
-    --muted-foreground: 25 30% 35%;
-
-    --accent: 12 80% 40%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 45 40% 85%;
-    --input: 45 40% 85%;
-    --ring: 35 95% 55%;
-
-    --radius: 0.75rem;
-
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 25 30% 26%;
-    --sidebar-primary: 35 95% 55%;
-    --sidebar-primary-foreground: 25 40% 15%;
-    --sidebar-accent: 45 100% 96%;
-    --sidebar-accent-foreground: 25 30% 26%;
-    --sidebar-border: 45 40% 85%;
-    --sidebar-ring: 35 95% 55%;
-  }
-
-  .dark {
-    --background: 25 35% 10%;
-    --foreground: 45 100% 95%;
-
-    --card: 25 30% 14%;
-    --card-foreground: 45 100% 95%;
-
-    --popover: 25 30% 14%;
-    --popover-foreground: 45 100% 95%;
-
-    --primary: 45 100% 60%;
-    --primary-foreground: 25 40% 15%;
-
-    --secondary: 28 85% 55%;
-    --secondary-foreground: 0 0% 100%;
-    --tag: 28 85% 38%;
-
-    --muted: 25 25% 22%;
-    --muted-foreground: 45 50% 70%;
-
-    --accent: 12 85% 55%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 25 25% 22%;
-    --input: 25 25% 22%;
-    --ring: 45 100% 60%;
-    
-    --sidebar-background: 25 30% 12%;
-    --sidebar-foreground: 45 100% 95%;
-    --sidebar-primary: 45 100% 60%;
-    --sidebar-primary-foreground: 25 40% 15%;
-    --sidebar-accent: 25 25% 18%;
-    --sidebar-accent-foreground: 45 100% 95%;
-    --sidebar-border: 25 25% 18%;
-    --sidebar-ring: 45 100% 60%;
+    color-scheme: dark;
+    --ink: 18 13 10; /* #120D0A */
+    --espresso: 42 29 21; /* #2A1D15 */
+    --surface: 28 20 16; /* #1C1410 */
+    --cream: 243 235 224; /* #F3EBE0 */
+    --muted-text: 184 166 151; /* #B8A697 */
+    --orange: 242 138 46; /* #F28A2E */
+    --header-h: 64px;
+    --section-nav-h: 48px;
+    --radius-button: 8px;
+    --radius-card: 12px;
+    --radius: var(--radius-card);
   }
 }
 
@@ -96,49 +26,63 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  html { scroll-padding-top: calc(var(--header-h) + 8px); }
+
   body {
     @apply bg-background text-foreground font-sans antialiased;
+    padding-top: var(--header-h);
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display font-black tracking-tight;
+    @apply font-display font-normal tracking-tight;
   }
 
   h1 {
-    @apply text-6xl md:text-7xl lg:text-8xl;
+    @apply text-[clamp(3rem,8vw,7.5rem)] leading-[0.94];
   }
 
   h2 {
-    @apply text-5xl md:text-6xl lg:text-7xl;
+    @apply text-[clamp(2.25rem,5vw,5rem)] leading-none;
   }
 
   h3 {
-    @apply text-3xl md:text-4xl lg:text-5xl;
+    @apply text-[clamp(1.5rem,3vw,2.5rem)] leading-tight;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--orange));
+    outline-offset: 3px;
   }
 }
 
 @layer utilities {
-  .bg-tag { background-color: hsl(var(--tag)); }
-  .hover\:bg-tag\/80:hover { background-color: hsl(var(--tag) / 0.8); }
+  .section-space { @apply py-12 sm:py-16; }
+  .section-anchor { scroll-margin-top: 8px; }
+  @media (max-width: 1279px) {
+    .section-anchor { scroll-margin-top: calc(var(--section-nav-h) + 8px); }
+  }
+  .action-primary { @apply bg-primary text-ink hover:bg-[#ff9d4d]; }
+  .action-secondary { @apply border border-input text-cream hover:border-cream/[0.44] hover:bg-cream/5; }
+  .icon-control { @apply inline-flex size-11 shrink-0 items-center justify-center rounded-button text-cream hover:text-primary motion-safe:transition-colors; }
+  .study-marker { @apply inline-grid shrink-0 place-items-center font-mono text-sm text-cream; }
+  .type-label { @apply font-mono text-sm font-medium uppercase tracking-[0.10em]; }
+  .headline-accent { @apply font-normal italic text-primary; }
   .skip-link {
     position: fixed; left: 1rem; top: 1rem; z-index: 100;
-    padding: 0.75rem 1rem; border-radius: 0.5rem;
-    background-color: hsl(var(--foreground)); color: hsl(var(--background));
+    padding: 0.75rem 1rem; border-radius: var(--radius-button);
+    background-color: rgb(var(--cream)); color: rgb(var(--ink));
     font-weight: 600; transform: translateY(-200%);
   }
-  .skip-link:focus { transform: none; outline: 3px solid hsl(var(--primary)); outline-offset: 2px; }
-  /* Shared Apple space gray device frame colors (laptop + monitor) */
+  .skip-link:focus { transform: none; outline: 2px solid rgb(var(--orange)); outline-offset: 3px; }
   :root {
-    --device-alu-top: #6E7177;
-    --device-alu-bottom: #4F5156;
-    --device-bezel: #1C1C1E;
-    --device-detail: #3A3B3F;
-    --device-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.3);
+    --device-alu-top: rgb(var(--muted-text) / 0.44);
+    --device-alu-bottom: rgb(var(--espresso));
+    --device-bezel: rgb(var(--surface));
+    --device-detail: rgb(var(--cream) / 0.18);
   }
-  .device-bezel { background-color: var(--device-bezel); border-color: var(--device-alu-top); box-shadow: var(--device-shadow); }
+  .device-bezel { background-color: var(--device-bezel); border-color: var(--device-alu-top); }
   .device-alu { background-image: linear-gradient(to bottom, var(--device-alu-top), var(--device-alu-bottom)); }
   .device-detail { background-color: var(--device-detail); }
-  .device-shadow-sm { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.2), 0 2px 4px -2px rgb(0 0 0 / 0.2); }
   .animate-in {
     animation: fadeInUp 0.6s ease-out forwards;
   }
@@ -158,55 +102,12 @@ All colors MUST be HSL.
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .african-pattern {
-    background: 
-      radial-gradient(circle at 20% 20%, hsl(var(--primary)) 0%, hsl(var(--primary)) 18%, transparent 18%),
-      radial-gradient(circle at 80% 20%, hsl(var(--accent)) 0%, hsl(var(--accent)) 18%, transparent 18%),
-      radial-gradient(circle at 20% 80%, hsl(var(--secondary)) 0%, hsl(var(--secondary)) 18%, transparent 18%),
-      radial-gradient(circle at 80% 80%, hsl(var(--primary)) 0%, hsl(var(--primary)) 18%, transparent 18%),
-      conic-gradient(from 45deg at 50% 50%, hsl(12 75% 45%) 0deg 90deg, transparent 90deg 180deg, hsl(var(--accent)) 180deg 270deg, transparent 270deg 360deg);
-    background-size: 80px 80px, 80px 80px, 80px 80px, 80px 80px, 160px 160px;
-    background-position: 0 0, 0 0, 0 0, 0 0, 0 0;
-  }
-
-  .pattern-border {
-    position: relative;
-  }
-
-  .pattern-border::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, 
-      hsl(var(--primary)) 0%, 
-      hsl(var(--primary)) 20%, 
-      hsl(var(--accent)) 20%, 
-      hsl(var(--accent)) 40%, 
-      hsl(var(--secondary)) 40%, 
-      hsl(var(--secondary)) 60%,
-      hsl(12 75% 45%) 60%,
-      hsl(12 75% 45%) 80%,
-      hsl(var(--primary)) 80%,
-      hsl(var(--primary)) 100%
-    );
-  }
-
   .section-separator {
-    height: 4px;
-    background: linear-gradient(90deg, 
-      hsl(var(--primary)) 0%, 
-      hsl(var(--primary)) 20%, 
-      hsl(var(--accent)) 20%, 
-      hsl(var(--accent)) 40%, 
-      hsl(var(--secondary)) 40%, 
-      hsl(var(--secondary)) 60%,
-      hsl(12 75% 45%) 60%,
-      hsl(12 75% 45%) 80%,
-      hsl(var(--primary)) 80%,
-      hsl(var(--primary)) 100%
-    );
+    height: 1px;
+    background: rgb(var(--cream) / 0.12);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-in, .transition-smooth { animation: none; transition: none; }
 }

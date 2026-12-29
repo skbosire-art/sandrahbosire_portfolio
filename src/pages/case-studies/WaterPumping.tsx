@@ -2,8 +2,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowLeft, Target, Droplets, Zap, Bell, Search, Users, ClipboardList, MessageSquare } from "lucide-react";
+import { Target, Droplets, Zap, Bell, Search, Users, ClipboardList, MessageSquare } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const WaterPumping = () => {
@@ -53,31 +52,30 @@ const WaterPumping = () => {
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-      <article className="pt-32 pb-20 px-5 sm:px-6">
+      <article className="section-space px-5 sm:px-6">
         <div className="container mx-auto max-w-4xl">
           <Button asChild variant="ghost" className="mb-8">
             <Link to="/case-studies">
-              <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Case Studies
             </Link>
           </Button>
 
           {/* Hero Section */}
           <div className="mb-16 animate-in">
-            <div className="flex items-center justify-between mb-4">
-              <h1 className="text-4xl md:text-5xl font-bold">Automated Water Pumping System</h1>
-              <span className="text-sm text-muted-foreground">2022</span>
+            <div className="mb-5 flex flex-wrap items-baseline gap-4">
+              <h1>Automated Water <em className="headline-accent">Pumping System</em></h1>
+              <span className="type-label text-muted-foreground">2022</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
-              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">IoT</Badge>
-              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">System Design</Badge>
-              <Badge variant="secondary" className="bg-tag hover:bg-tag/80">Sustainability</Badge>
+              <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">IoT</Badge>
+              <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">System Design</Badge>
+              <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Sustainability</Badge>
             </div>
-            <div className="aspect-video rounded-lg overflow-hidden mb-8">
+            <div className="mb-8 aspect-video overflow-hidden rounded-card">
               <img 
                 src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200&h=600&fit=crop" 
                 alt="Water Pumping System" 
-                className="w-full h-full object-cover"
+                className="h-full w-full rounded-xl object-cover"
               />
             </div>
           </div>
@@ -94,26 +92,22 @@ const WaterPumping = () => {
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Tools Used</h4>
             <div className="flex flex-wrap gap-3">
-              <Badge className="text-base py-2 px-4">C++</Badge>
-              <Badge className="text-base py-2 px-4">Arduino</Badge>
-              <Badge className="text-base py-2 px-4">Miro</Badge>
-              <Badge className="text-base py-2 px-4">Python</Badge>
+              <Badge variant="outline" className="border-0 px-0 text-sm text-muted-foreground">C++</Badge>
+              <Badge variant="outline" className="border-0 px-0 text-sm text-muted-foreground">Arduino</Badge>
+              <Badge variant="outline" className="border-0 px-0 text-sm text-muted-foreground">Miro</Badge>
+              <Badge variant="outline" className="border-0 px-0 text-sm text-muted-foreground">Python</Badge>
             </div>
           </section>
 
           {/* Problem Statement */}
           <section className="mb-16">
             <h4 className="text-3xl font-semibold mb-4">Problem Statement</h4>
-            <Card className="bg-muted/50">
-              <CardContent className="p-6">
                 <p className="text-lg leading-relaxed mb-4">
                   There is a significant challenge concerning water and energy conservation, particularly in the context of overhead tanks. Numerous homeowners are experiencing electricity and water wastage due to ineffective monitoring of water levels in their tanks. There is a common issue of inefficient pumping practices, including pumping when tanks are already empty or waiting for overflow, resulting in unnecessary wastage. The lack of awareness on proper monitoring techniques leads some individuals to resort to intuitive but inefficient methods, such as frequently switching the pump on and off.
                 </p>
                 <p className="text-lg leading-relaxed">
                   Consequently, the manual process of checking water levels is laborious, often requiring the use of ladders, posing safety risks for residents. This widespread problem not only results in substantial water losses during spillages but also leads to inconveniences when tanks run out of water. Consequently, there is a pressing need for an effective water level tracking system to address these issues and promote sustainable water and energy practices within the community.
                 </p>
-              </CardContent>
-            </Card>
           </section>
 
           {/* Objectives */}
@@ -121,17 +115,13 @@ const WaterPumping = () => {
             <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
             <div className="grid md:grid-cols-3 gap-6">
               {objectives.map((objective, index) => (
-                <Card key={index} className="text-center">
-                  <CardHeader>
-                    <div className="mx-auto w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
-                      <objective.icon className="w-6 h-6 text-primary" />
+                <div key={index} className="space-y-2 text-center">
+                    <div className="study-marker mx-auto mb-4 size-12">
+                      <objective.icon className="size-6" />
                     </div>
-                    <CardTitle className="text-xl">{objective.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">{objective.description}</p>
-                  </CardContent>
-                </Card>
+                  <h3 className="text-xl font-semibold leading-none">{objective.title}</h3>
+                  <p className="text-muted-foreground">{objective.description}</p>
+                </div>
               ))}
             </div>
           </section>
@@ -141,17 +131,15 @@ const WaterPumping = () => {
             <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               {researchMethods.map((method, index) => (
-                <Card key={index}>
-                  <CardHeader className="flex flex-row items-center gap-4">
-                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
-                      <method.icon className="w-5 h-5 text-primary" />
+                <div key={index} className="space-y-2">
+                  <div className="flex items-center gap-4">
+                    <div className="study-marker size-10">
+                      <method.icon className="size-5" />
                     </div>
-                    <CardTitle className="text-xl">{method.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">{method.description}</p>
-                  </CardContent>
-                </Card>
+                    <h3 className="text-xl font-semibold leading-none">{method.title}</h3>
+                  </div>
+                  <p className="text-muted-foreground">{method.description}</p>
+                </div>
               ))}
             </div>
             <p className="text-lg text-muted-foreground leading-relaxed">
@@ -203,7 +191,6 @@ const WaterPumping = () => {
           <div className="flex justify-between pt-8 border-t">
             <Button asChild variant="outline">
               <Link to="/case-studies">
-                <ArrowLeft className="mr-2 w-4 h-4" />
                 All Case Studies
               </Link>
             </Button>

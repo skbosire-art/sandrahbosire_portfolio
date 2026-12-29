@@ -8,13 +8,13 @@ const ToolChip = ({ tool }: { tool: Tool }) => {
   const Icon = toolIcons[name.trim().toLowerCase()];
 
   return (
-    <li className="rounded-full px-3 py-1 text-sm inline-flex items-center gap-2">
+    <li className="inline-flex items-center gap-2 py-1 pr-2 text-sm">
       {logo ? (
         <img src={logo} alt="" className="w-4 h-4 shrink-0 object-contain" />
       ) : Icon ? (
         <Icon className="w-4 h-4 shrink-0" style={{ color: toolColors[name.trim().toLowerCase()] }} aria-hidden="true" />
       ) : (
-        <span className="w-4 h-4 shrink-0 rounded-full bg-muted text-muted-foreground text-xs flex items-center justify-center" aria-hidden="true">
+        <span className="flex size-4 shrink-0 items-center justify-center text-xs text-muted-foreground" aria-hidden="true">
           {name.trim().charAt(0).toUpperCase()}
         </span>
       )}

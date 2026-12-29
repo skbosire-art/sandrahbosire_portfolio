@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Send } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 const contactSchema = z.object({
@@ -59,7 +58,7 @@ const ContactForm = () => {
   };
   return <Form {...form}>
       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid gap-4 sm:grid-cols-2">
           <FormField control={form.control} name="firstName" render={({
           field
         }) => <FormItem>
@@ -111,8 +110,8 @@ const ContactForm = () => {
               <FormMessage />
             </FormItem>} />
 
-        <Button type="submit" disabled={isSubmitting} size="lg" className="w-full bg-primary hover:bg-primary/90 font-semibold text-primary-foreground">
-          {isSubmitting ? "Sending..." : "Send Message"} <Send className="ml-2 w-4 h-4" />
+        <Button type="submit" disabled={isSubmitting} size="lg" className="w-full font-semibold">
+          {isSubmitting ? "Sending..." : "Send Message"}
         </Button>
       </form>
     </Form>;

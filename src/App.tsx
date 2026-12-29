@@ -28,8 +28,8 @@ const App = () => (
     <TooltipProvider>
       <a href="#main-content" className="skip-link">Skip to content</a>
       <Toaster />
-      <Sonner />
-      <BrowserRouter>
+      <Sonner theme="dark" />
+      <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <RouteMeta />
         <Routes>
           <Route path="/" element={<Home />} />
