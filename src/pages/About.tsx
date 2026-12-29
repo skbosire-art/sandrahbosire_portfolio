@@ -61,7 +61,7 @@ const photos = [
     src: phxDemo,
     alt: "Sandrah Bosire gesturing beside a screen listing 12 public data sources",
     title: "Behind the demo",
-    caption: "Walking through the public data sources behind a project demo.",
+    caption: "At my demo booth, showing healthcare teams the project during their pre-summit prep for the IHI conference.",
   },
 ];
 
