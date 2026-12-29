@@ -54,13 +54,13 @@ const photos = [
   {
     src: speakingAtThePodium,
     alt: "Sandrah Bosire speaking into a microphone next to a podium",
-    title: "At the microphone",
+    title: "Agentic AI Summit",
     caption: "Giving a talk at the 2026 Agentic AI Summit at ASU on how I built a multi-agent AI pipeline for CEI to help scientific entrepreneurs.",
   },
   {
     src: phxDemo,
     alt: "Sandrah Bosire gesturing beside a screen listing 12 public data sources",
-    title: "Behind the demo",
+    title: "At the demo booth",
     caption: "At my demo booth, showing healthcare teams the project during their pre-summit prep for the IHI conference.",
   },
 ];

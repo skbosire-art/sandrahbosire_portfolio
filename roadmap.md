@@ -41,5 +41,7 @@
 - [x] Migrate SportX to the shared layout.
 - [ ] Migrate remaining case studies to the shared layout.
 
+- [x] Rename the About gallery photo titles to "Agentic AI Summit" and "At the demo booth".
+
 ## Open tasks
 - Chatbot rate limit (20 msgs/10 min per IP): no standard backend primitive; needs user confirmation for ad-hoc limiter
