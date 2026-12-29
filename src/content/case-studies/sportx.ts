@@ -2,8 +2,10 @@ import audit1 from "@/assets/sportx-audit-1.png.asset.json";
 import audit2 from "@/assets/sportx-audit-2.png.asset.json";
 import kiroLogo from "@/assets/kiro-logo.svg.asset.json";
 import type { CaseStudyContent } from "@/components/case-study/types";
-import sportxHeroVideo from "@/assets/sportx-hero-laptop.mp4.asset.json";
-import sportxHeroPoster from "@/assets/sportx-hero-laptop-poster.png.asset.json";
+import sportxHeroVideo from "@/assets/sportx-full-demo.mp4.asset.json";
+import sportxHeroPoster from "@/assets/sportx-full-demo.jpg.asset.json";
+import sportxMobileVideo from "@/assets/sportx-full-demo-vertical.mp4.asset.json";
+import sportxMobilePoster from "@/assets/sportx-full-demo-vertical.jpg.asset.json";
 import adminPoster from "@/assets/sportx-admin-dashboard-poster.png.asset.json";
 import adminRecording from "@/assets/sportx-admin-laptop.mp4.asset.json";
 import statusRecording from "@/assets/sportx-status-flow-clean.mp4.asset.json";
@@ -21,6 +23,8 @@ export const sportx: CaseStudyContent = {
   video: {
     src: sportxHeroVideo.url,
     poster: sportxHeroPoster.url,
+    mobile: { src: sportxMobileVideo.url, poster: sportxMobilePoster.url },
+    hasAudio: true,
     alt: "Demo video of the SPORTx Athlete Brand Studio product, made by Sandrah Bosire",
     caption: "Demo video of SPORTx Athlete Brand Studio, made by Sandrah Bosire for this portfolio",
     frame: "laptop",
