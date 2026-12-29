@@ -4,7 +4,6 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import PhotoFlipGallery from "@/components/about/PhotoFlipGallery";
-import kenyanFlag from "@/assets/about/kenyan-flag.webp";
 import aiChallengeGold from "@/assets/about/ai-challenge-gold.webp";
 import speakingAtThePodium from "@/assets/about/speaking-at-the-podium.webp";
 import phxDemo from "@/assets/about/phx-demo.webp";
@@ -45,12 +44,6 @@ const photos = [
     alt: "Sandrah Bosire on a sunset cruise on the Zambezi River",
     title: "A slower kind of adventure",
     caption: "Taking in the sunset from the Zambezi River.",
-  },
-  {
-    src: kenyanFlag,
-    alt: "Sandrah Bosire holding the Kenyan flag in a hall lined with flags",
-    title: "A little piece of home",
-    caption: "Holding the Kenyan flag among flags from around the world.",
   },
   {
     src: aiChallengeGold,
