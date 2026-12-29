@@ -1,5 +1,9 @@
 import type { CaseStudyContent } from "@/components/case-study/types";
 import { petroglyph } from "@/content/case-studies/petroglyph";
+import demo from "@/assets/petroglyph-demo.mp4.asset.json";
+import demoPoster from "@/assets/petroglyph-demo.jpg.asset.json";
+import mobileDemo from "@/assets/petroglyph-demo-vertical.mp4.asset.json";
+import mobilePoster from "@/assets/petroglyph-demo-vertical.jpg.asset.json";
 
 export const cdaPetroglyph: CaseStudyContent = {
   title: "Petroglyph Analyzer",
@@ -9,7 +13,10 @@ export const cdaPetroglyph: CaseStudyContent = {
     "How might we help archaeologists review hundreds of petroglyph panels with AI, without the interface ever telling them what a carving means?",
   video: {
     alt: "Demo video of Petroglyph Analyzer",
-    placeholder: "Add demo video: Petroglyph Analyzer walkthrough",
+    src: demo.url,
+    poster: demoPoster.url,
+    mobile: { src: mobileDemo.url, poster: mobilePoster.url },
+    hasAudio: true,
     frame: "laptop",
   },
   hero: {

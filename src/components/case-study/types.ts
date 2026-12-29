@@ -19,7 +19,7 @@ export interface CaseStudyContent {
   year: string;
   tags: string[];
   description: string;
-  video?: { src?: string; poster?: string; caption?: string; alt: string; placeholder?: string; frame?: "laptop" };
+  video?: { src?: string; poster?: string; mobile?: { src: string; poster?: string }; hasAudio?: boolean; caption?: string; alt: string; placeholder?: string; frame?: "laptop" };
   hero?: CaseStudyImage;
   role: string;
   roleLabel?: string;

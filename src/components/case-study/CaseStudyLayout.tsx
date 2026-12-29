@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import type { CaseStudyContent, CaseStudyImage } from "./types";
 import ToolChip from "./ToolChip";
 import MediaCarousel from "./MediaCarousel";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import SectionNav, { sectionId } from "./SectionNav";
 
 const NO_AUDIO_ID = "video-no-audio";
@@ -107,6 +107,14 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
 const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
   const c = content;
   const articleRef = useRef<HTMLElement>(null);
+  const [phoneVideo, setPhoneVideo] = useState(() => window.matchMedia("(max-width: 639px)").matches);
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 639px)");
+    const update = () => setPhoneVideo(media.matches);
+    update();
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
   return (
     <div className="min-h-screen">
       <Navigation />
@@ -137,7 +145,19 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {c.video && (
               <figure className="mb-16">
-                {c.video.frame === "laptop" ? (
+                {phoneVideo && c.video.mobile ? (
+                  <video
+                    key={c.video.mobile.src}
+                    src={c.video.mobile.src}
+                    poster={c.video.mobile.poster}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    aria-label={c.video.alt}
+                    aria-describedby={c.video.hasAudio ? undefined : NO_AUDIO_ID}
+                    className="mx-auto block h-auto max-h-[70dvh] w-auto max-w-full rounded-card bg-background"
+                  />
+                ) : c.video.frame === "laptop" ? (
                   <div className="mx-auto w-full max-w-3xl">
                     <div className="relative rounded-t-card border device-bezel p-[2.2%] pb-[3%]">
                       <span aria-hidden="true" className="absolute left-1/2 top-[0.9%] size-1.5 -translate-x-1/2 device-detail" />
@@ -149,7 +169,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                           playsInline
                           preload="metadata"
                           aria-label={c.video.alt}
-                          aria-describedby={NO_AUDIO_ID}
+                          aria-describedby={c.video.hasAudio ? undefined : NO_AUDIO_ID}
                           className="block w-full rounded-sm bg-background"
                         />
                       ) : (
@@ -171,7 +191,7 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                     playsInline
                     preload="metadata"
                     aria-label={c.video.alt}
-                    aria-describedby={NO_AUDIO_ID}
+                    aria-describedby={c.video.hasAudio ? undefined : NO_AUDIO_ID}
                     className="w-full rounded-lg"
                   />
                 ) : (
