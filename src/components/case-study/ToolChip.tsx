@@ -14,7 +14,11 @@ const ToolChip = ({ tool }: { tool: Tool }) => {
       ) : Icon ? (
         <Icon className="w-4 h-4 shrink-0" style={{ color: toolColors[name.trim().toLowerCase()] }} aria-hidden="true" />
       ) : (
-        <span className="flex size-4 shrink-0 items-center justify-center text-xs text-muted-foreground" aria-hidden="true">
+        <span
+          className="flex size-4 shrink-0 items-center justify-center rounded-[3px] border border-dashed border-muted-foreground/60 text-[10px] leading-none text-muted-foreground"
+          aria-hidden="true"
+          title="Icon placeholder"
+        >
           {name.trim().charAt(0).toUpperCase()}
         </span>
       )}
