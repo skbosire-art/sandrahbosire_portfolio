@@ -55,7 +55,7 @@ const photos = [
     src: speakingAtThePodium,
     alt: "Sandrah Bosire speaking into a microphone next to a podium",
     title: "At the microphone",
-    caption: "A moment from a live presentation.",
+    caption: "Giving a talk at the 2026 Agentic AI Summit at ASU on how I built a multi-agent AI pipeline for CEI to help scientific entrepreneurs.",
   },
   {
     src: phxDemo,
