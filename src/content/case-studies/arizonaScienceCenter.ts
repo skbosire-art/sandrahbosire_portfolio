@@ -65,7 +65,7 @@ export const arizonaScienceCenter: CaseStudyContent = {
       ] },
     ] },
     { title: "Process Overview", blocks: [{ type: "list", ordered: true, items: [
-      { lead: "Inspect the site.", text: 'Each of us ran a heuristic evaluation and an accessibility audit. Mine turned up a checkout form that accepts bad input, then answers with a raw "Tessitura System Exception" error.' },
+      { lead: "Inspect the site.", text: 'Each of us ran a heuristic evaluation and an accessibility audit. My audit logged 20 issues across five pages, checked against WCAG 2.1 AA with WAVE and AccessibilityChecker.org. My heuristic evaluation turned up a checkout form that accepts bad input, then answers with a raw "Tessitura System Exception" error.' },
       { lead: "Survey visitors.", text: "17 people responded. I wrote the script that built the form and recruited six of them." },
       { lead: "Build personas.", text: "I sorted all 17 responses into three visitor types: local student, STEM enthusiast and out-of-town visitor. Each persona detail traces back to a survey question." },
       { lead: "Test the live site.", text: "Nine participants, three scenarios, nine tasks each. I wrote the third scenario, on learning and getting help." },
@@ -84,6 +84,7 @@ export const arizonaScienceCenter: CaseStudyContent = {
       { type: "paragraph", text: "All nine participants completed the ticket task, and they rated it 4.7 out of 5 afterward. Finding an event on October 30 got 3.1, the lowest of the nine tasks. Only six of nine found the answer to a simple question: can I leave and come back the same day?" },
       { type: "paragraph", text: "One participant, looking for parking, opened the Map link and downloaded a floor plan of the building. Another gave up on the FAQs:" },
       { type: "quote", text: '"I would actually just call them. Why does it have to be found on the website?"', author: "Participant 4" },
+      { type: "paragraph", text: 'My accessibility audit found the same problem from the other side. The ticket icons in the weekly schedule go nowhere and have no accessible name. In testing, two of nine participants clicked one and nothing happened. The prototype adds a text "Buy tickets" button to the Plan Your Day card.' },
       { type: "paragraph", text: "The site worked for selling a ticket. It did not serve the person planning the day." },
     ] },
     { title: "Key Design Decisions", blocks: [{ type: "list", ordered: true, items: [
@@ -97,6 +98,8 @@ export const arizonaScienceCenter: CaseStudyContent = {
       { text: "Three personas with a sheet tracing them to survey responses" },
       { text: "A test script, consent form, task list and questionnaires" },
       { text: "An issue report with 14 ranked problems and fixes" },
+      { text: "My heuristic evaluation and my accessibility audit of five pages, with 20 logged issues" },
+      { text: "A one-page brief of usability issues, written for a stakeholder" },
       { text: "A Figma design system and prototype for desktop and mobile" },
       { text: "A 25-slide recommendations report" },
     ] }] },
