@@ -121,27 +121,51 @@ const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>;
         onClick={(event) => jump(event, item)}
         aria-current={activeId === item.id ? "location" : undefined}
         className={cn(
-          "block text-sm underline-offset-4 hover:underline motion-safe:transition-colors focus-visible:outline-offset-[-3px]",
-          mobile ? "block min-h-11 px-5 py-3" : "py-2 pl-4 pr-1",
+          "text-sm underline-offset-4 hover:underline motion-safe:transition-colors focus-visible:outline-offset-[-3px]",
+          mobile ? "block min-h-11 px-5 py-3" : "group/item flex min-h-8 items-center gap-3 rounded-sm px-2 py-1.5",
           activeId === item.id ? "font-bold text-foreground" : "text-muted-foreground hover:text-foreground",
         )}
       >
-        {activeId === item.id && (
-          <span aria-hidden="true" className={cn("absolute inset-y-2 w-0.5 bg-primary", mobile ? "left-0" : "-left-px")} />
+        {mobile ? (
+          <>
+            {activeId === item.id && <span aria-hidden="true" className="absolute inset-y-2 left-0 w-0.5 bg-primary" />}
+            {item.title}
+          </>
+        ) : (
+          <>
+            <span
+              aria-hidden="true"
+              className={cn(
+                "h-0.5 shrink-0 rounded-full motion-safe:transition-all motion-safe:duration-200",
+                activeId === item.id
+                  ? "w-6 bg-primary"
+                  : "w-3 bg-cream/30 group-hover/item:w-4 group-hover/item:bg-cream/70",
+              )}
+            />
+            <span
+              className={cn(
+                "min-w-0 leading-snug motion-safe:transition-opacity motion-safe:duration-200",
+                activeId === item.id
+                  ? "truncate opacity-100 group-hover/rail:whitespace-normal group-focus-within/rail:whitespace-normal"
+                  : "truncate opacity-0 group-hover/rail:whitespace-normal group-hover/rail:opacity-100 group-focus-within/rail:whitespace-normal group-focus-within/rail:opacity-100",
+              )}
+            >
+              {item.title}
+            </span>
+          </>
         )}
-        {item.title}
       </a>
     </li>
   ));
 
   return (
     <>
-      <div className="pointer-events-none absolute inset-y-0 left-[max(1rem,calc(50%-28rem-11rem))] z-30 hidden w-44 pt-16 xl:block">
+      <div className="pointer-events-none absolute inset-y-0 left-[max(1rem,calc(50%-28rem-14rem))] z-30 hidden pt-16 xl:block">
         <nav
           aria-label="On this page"
-          className="pointer-events-auto sticky top-[calc(var(--header-h)+20px)] max-h-[calc(100dvh-var(--header-h)-40px)] overflow-y-auto p-1"
+          className="group/rail pointer-events-auto sticky top-[calc(var(--header-h)+20px)] max-h-[calc(100dvh-var(--header-h)-40px)] w-44 overflow-y-auto rounded-card border border-transparent bg-transparent p-2 motion-safe:transition-[width,background-color,border-color,box-shadow] motion-safe:duration-200 hover:w-56 hover:border-cream/[0.14] hover:bg-surface/95 hover:shadow-lg hover:backdrop-blur-sm focus-within:w-56 focus-within:border-cream/[0.14] focus-within:bg-surface/95 focus-within:shadow-lg focus-within:backdrop-blur-sm"
         >
-          <ul className="border-l border-border">{links(false)}</ul>
+          <ul className="space-y-0.5">{links(false)}</ul>
         </nav>
       </div>
       {visible && (
