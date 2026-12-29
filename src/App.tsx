@@ -18,6 +18,7 @@ import SportX from "./pages/case-studies/SportX";
 import CDAPetroglyph from "./pages/case-studies/CDAPetroglyph";
 import DPN from "./pages/case-studies/DPN";
 import ShambaTechIoT from "./pages/case-studies/ShambaTechIoT";
+import ArizonaScienceCenter from "./pages/case-studies/ArizonaScienceCenter";
 import ChatWidget from "./components/ChatWidget";
 import RouteMeta from "./components/RouteMeta";
 
@@ -44,6 +45,7 @@ const App = () => (
           <Route path="/case-studies/sportx" element={<SportX />} />
           <Route path="/case-studies/cda-petroglyph" element={<CDAPetroglyph />} />
           <Route path="/case-studies/dpn" element={<DPN />} />
+          <Route path="/case-studies/arizona-science-center" element={<ArizonaScienceCenter />} />
           <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="/case-studies/shambatech-iot" element={<ShambaTechIoT />} />

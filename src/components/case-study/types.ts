@@ -3,6 +3,10 @@ export interface CaseStudyImage {
   kind?: "image" | "video";
   loop?: boolean;
   unframed?: boolean;
+  /** Neutral, unframed editorial media slot with reserved dimensions. */
+  neutralPlaceholder?: boolean;
+  width?: number;
+  height?: number;
   /** Shows a video inside a desktop monitor frame. */
   frame?: "monitor";
   placeholder?: string;
@@ -13,6 +17,13 @@ export interface CaseStudyImage {
   /** Overrides the gallery image classes, e.g. aspect ratio and fit. */
   imgClassName?: string;
 }
+
+export type CaseStudyBlock =
+  | { type: "paragraph"; text: string }
+  | { type: "list"; ordered?: boolean; items: { lead?: string; text: string; evidence?: string; image?: CaseStudyImage }[] }
+  | { type: "label"; text: string }
+  | { type: "image"; image: CaseStudyImage }
+  | { type: "quote"; text: string; author: string };
 
 export interface CaseStudyContent {
   title: string;
@@ -26,6 +37,8 @@ export interface CaseStudyContent {
   facts?: { label: string; value: string }[];
   tools: (string | { name: string; logo?: string })[];
   toolsNote?: string;
+  /** Exact editorial sections, using the same layout and rendered-heading navigation. */
+  sections?: { title: string; blocks: CaseStudyBlock[] }[];
   sectionTitles?: {
     problem?: string;
     process?: string;

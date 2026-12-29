@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import type { CaseStudyContent, CaseStudyImage } from "./types";
+import type { CaseStudyBlock, CaseStudyContent, CaseStudyImage } from "./types";
 import ToolChip from "./ToolChip";
 import MediaCarousel from "./MediaCarousel";
 import { useEffect, useRef, useState } from "react";
@@ -18,6 +18,11 @@ const AccentTitle = ({ title }: { title: string }) => {
 
 const ImagePlaceholder = ({ image }: { image: CaseStudyImage }) => {
   const isVideo = image.kind === "video";
+  if (image.neutralPlaceholder) return (
+    <div role="img" aria-label={image.alt} style={{ aspectRatio: `${image.width ?? 1600} / ${image.height ?? 900}` }} className="grid w-full place-items-center bg-espresso px-5 text-center">
+      <span className="font-mono text-xs text-muted-foreground">Image to come</span>
+    </div>
+  );
   return (
     <div className="flex min-h-[200px] flex-col items-center justify-center gap-2 rounded-card border border-dashed border-muted-foreground/30 bg-surface/60 px-6 py-10 text-center text-muted-foreground">
       <span className="type-label text-orange">{isVideo ? "Video placeholder" : "Image placeholder"}</span>
@@ -43,7 +48,7 @@ const MonitorFigure = ({ image }: { image: CaseStudyImage }) => (
 const Figure = ({ image }: { image: CaseStudyImage }) => image.frame === "monitor" && image.src ? <MonitorFigure image={image} /> : (
   <figure className="my-6">
     <div className={image.unframed ? "overflow-hidden" : "overflow-hidden rounded-card"}>
-      {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" poster={image.poster} aria-label={image.alt} aria-describedby={NO_AUDIO_ID} className={image.loop ? "block mx-auto w-auto max-w-full h-auto max-h-[720px]" : "w-full h-auto"} /> : <img src={image.src} alt={image.alt} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
+      {image.src ? (image.kind === "video" ? <video src={image.src} controls playsInline loop={image.loop} preload="metadata" poster={image.poster} aria-label={image.alt} aria-describedby={NO_AUDIO_ID} className={image.loop ? "block mx-auto w-auto max-w-full h-auto max-h-[720px]" : "w-full h-auto"} /> : <img src={image.src} alt={image.alt} width={image.width} height={image.height} className="w-full h-auto" loading="lazy" />) : <ImagePlaceholder image={image} />}
     </div>
     {image.caption && <figcaption className="text-sm text-muted-foreground mt-2">{image.caption}</figcaption>}
   </figure>
@@ -104,6 +109,34 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
   </section>
 );
 
+const EditorialBlocks = ({ blocks }: { blocks: CaseStudyBlock[] }) => (
+  <div className="text-lg leading-relaxed text-cream">
+    {blocks.map((block, index) => {
+      if (block.type === "paragraph") return <p key={index} className="mb-6">{block.text}</p>;
+      if (block.type === "label") return <p key={index} className="mb-3 mt-8 font-bold">{block.text}</p>;
+      if (block.type === "image") return <Figure key={index} image={block.image} />;
+      if (block.type === "quote") return (
+        <figure key={index} className="my-8 border-l-2 border-primary pl-6">
+          <blockquote><p className="text-xl leading-relaxed">{block.text}</p></blockquote>
+          <figcaption className="mt-3 text-sm text-muted-foreground"><cite className="not-italic">{block.author}</cite></figcaption>
+        </figure>
+      );
+      const List = block.ordered ? "ol" : "ul";
+      return (
+        <List key={index} className={`${block.ordered ? "list-decimal" : "list-disc"} mb-8 space-y-4 pl-6`}>
+          {block.items.map((item, i) => (
+            <li key={i}>
+              <p>{item.lead && <><strong>{item.lead}</strong>{" "}</>}{item.text}</p>
+              {item.evidence && <p className="mt-2 italic">{item.evidence}</p>}
+              {item.image && <div className="-ml-6"><Figure image={item.image} /></div>}
+            </li>
+          ))}
+        </List>
+      );
+    })}
+  </div>
+);
+
 const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
   const c = content;
   const articleRef = useRef<HTMLElement>(null);
@@ -118,10 +151,10 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
   return (
     <div className="min-h-screen">
       <Navigation />
-      <span id={NO_AUDIO_ID} className="sr-only">This video has no audio.</span>
+      {(!c.sections || c.video) && <span id={NO_AUDIO_ID} className="sr-only">This video has no audio.</span>}
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
         <article ref={articleRef} className="section-space relative px-5 sm:px-6">
-          <SectionNav articleRef={articleRef} title={c.title} />
+          <SectionNav articleRef={articleRef} title={c.title} touchTargets={!!c.sections} />
           <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
             <Button asChild variant="ghost" className="mb-8">
               <Link to="/case-studies">
@@ -134,13 +167,15 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               <div data-case-study-intro>
               <div className="mb-5 flex flex-wrap items-baseline gap-x-5 gap-y-3">
                 <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor break-words text-balance"><AccentTitle title={c.title} /></h1>
-                <span className="type-label shrink-0 text-muted-foreground">{c.year}</span>
+                {!c.sections && <span className="type-label shrink-0 text-muted-foreground">{c.year}</span>}
               </div>
+              {c.sections ? <p className="type-label mb-8 text-muted-foreground">{[c.year, ...c.tags].join(" · ")}</p> : (
               <div className="flex flex-wrap gap-2 mb-8">
                 {c.tags.map((t) => <Badge key={t} variant="outline" className="border-0 pl-0 text-muted-foreground">{t}</Badge>)}
               </div>
+              )}
               </div>
-              <p className="text-xl text-muted-foreground leading-relaxed">{c.description}</p>
+              <p className={`text-xl ${c.sections ? "text-cream" : "text-muted-foreground"} leading-relaxed`}>{c.description}</p>
             </header>
 
             {c.video && (
@@ -206,10 +241,20 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
 
             {c.hero && (
               <div className="mb-16">
-                {c.hero.src ? <img src={c.hero.src} alt={c.hero.alt} className="h-auto w-full rounded-card" /> : <Figure image={c.hero} />}
+                {c.hero.src && !c.hero.neutralPlaceholder ? <img src={c.hero.src} alt={c.hero.alt} className="h-auto w-full rounded-card" /> : <Figure image={c.hero} />}
               </div>
             )}
 
+            {c.sections ? (
+              <div className="grid grid-cols-1 gap-6 mb-16 md:grid-cols-2">
+                {[{ label: "Role", value: c.role }, { label: "Tools", value: c.tools.map((t) => typeof t === "string" ? t : t.name).join(", ") }, ...(c.facts ?? [])].map((fact) => (
+                  <div key={fact.label}>
+                    <p className="type-label mb-3 text-muted-foreground">{fact.label}</p>
+                    <p className="text-lg leading-relaxed text-cream">{fact.value}</p>
+                  </div>
+                ))}
+              </div>
+            ) : (
             <div className={`grid grid-cols-1 md:grid-cols-2 gap-6 mb-16${c.facts?.length ? " md:auto-rows-fr" : ""}`}>
               <div>
                 <h2 className="type-label mb-3 text-muted-foreground">{c.roleLabel ?? "Role"}</h2>
@@ -231,8 +276,14 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
                 </div>
               ))}
             </div>
+            )}
 
-
+            {c.sections ? c.sections.map((section) => (
+              <Section key={section.title} title={section.title}>
+                <EditorialBlocks blocks={section.blocks} />
+              </Section>
+            )) : (
+            <>
             {c.overview && (
               <Section title="Project Description">
                 <Paragraphs items={c.overview} />
@@ -411,6 +462,9 @@ const CaseStudyLayout = ({ content }: { content: CaseStudyContent }) => {
               ))}
               {!c.reflectionImagesFirst && <Gallery images={c.reflectionImages} />}
             </Section>
+            )}
+
+            </>
             )}
 
             <div className="border-t pt-8 flex flex-wrap gap-4 justify-between items-center">

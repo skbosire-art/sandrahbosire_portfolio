@@ -7,10 +7,12 @@ import designDecadesCover from "@/assets/madonna-magazine.png";
 import laserCraftCardAsset from "@/assets/Makerspace_Hayden.jpg.asset.json";
 import sportxCardAsset from "@/assets/sportx.jpg.asset.json";
 import petroglyphCardAsset from "@/assets/cda.webp.asset.json";
+import { arizonaScienceCenter, arizonaScienceCenterHomepage } from "@/content/case-studies/arizonaScienceCenter";
 
-type Category = "Customer-Facing" | "Academic" | "Personal";
+type Category = "Customer-Facing" | "Academic" | "Personal" | "UX Research";
 type SortOrder = "newest" | "oldest";
 type ProjectMedia =
+  | { type: "placeholder"; alt: string }
   | { type: "image"; src: string; alt: string; poster?: string }
   | { type: "video"; src: string; alt: string; poster: string };
 type Project = {
@@ -24,6 +26,15 @@ type Project = {
 };
 
 const projects: Project[] = [
+    {
+      title: arizonaScienceCenter.title,
+      description: "Nine people tested the Arizona Science Center website. All nine got through the ticket task. Then we asked them to find an event on a date.",
+      tags: arizonaScienceCenter.tags,
+      category: "UX Research",
+      year: "2026",
+      link: "/case-studies/arizona-science-center",
+      media: { type: "placeholder", alt: arizonaScienceCenterHomepage.alt },
+    },
     {
       title: "Design through the decades",
       description: "Exploring the evolution of design principles and methodologies across different eras, creating a comprehensive visual journey through design history.",
@@ -111,7 +122,7 @@ const projects: Project[] = [
     },
   ];
 
-const categories = ["All", "Customer-Facing", "Academic", "Personal"] as const;
+const categories = ["All", "Customer-Facing", "Academic", "Personal", "UX Research"] as const;
 const sortOptions: { value: SortOrder; label: string }[] = [
   { value: "newest", label: "Newest first" },
   { value: "oldest", label: "Oldest first" },
@@ -230,7 +241,11 @@ function ProjectCover({ project, eager }: { project: Project; eager: boolean }) 
   const media = project.media;
   return (
     <div className="aspect-[4/5] overflow-hidden rounded-card bg-espresso sm:aspect-[16/10]">
-      {!media || failed ? <PlaceholderCover title={project.title} /> : media.type === "video" ? (
+      {media?.type === "placeholder" ? (
+        <div role="img" aria-label={media.alt} className="grid size-full place-items-center bg-espresso">
+          <span className="font-mono text-xs text-muted-foreground">Image to come</span>
+        </div>
+      ) : !media || failed ? <PlaceholderCover title={project.title} /> : media.type === "video" ? (
         <VideoCover media={media} title={project.title} />
       ) : (
         <img src={media.src} alt={media.alt} loading={eager ? "eager" : "lazy"} decoding="async" className={mediaStyle} onError={() => setFailed(true)} />
@@ -270,11 +285,11 @@ function ProjectTile({ project, eager }: { project: Project; eager: boolean }) {
       <div className="px-3 pb-4 pt-5 sm:px-6 sm:pb-6 sm:pt-8 lg:px-8">
         <p className="type-label text-muted-foreground">{project.category} · {project.year}</p>
         <h2 id={titleId} className="mt-2 break-words text-balance">{project.title}</h2>
-        <p className="mt-3 line-clamp-2 max-w-[66ch] text-base leading-relaxed text-muted-foreground sm:text-lg">{project.description}</p>
+        <p className={cn("mt-3 max-w-[66ch] text-base leading-relaxed text-muted-foreground sm:text-lg", project.category !== "UX Research" && "line-clamp-2")}>{project.description}</p>
         <div className="mt-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-5 sm:mt-7">
           <ul className="flex flex-wrap gap-2 self-center">
             {project.tags.map((tag) => (
-              <li key={tag} className="rounded-button border bg-espresso px-2 py-1 font-mono text-xs text-muted-foreground">{tag}</li>
+              <li key={tag} className={project.category === "UX Research" ? "py-1 pr-2 font-mono text-xs text-muted-foreground" : "rounded-button border bg-espresso px-2 py-1 font-mono text-xs text-muted-foreground"}>{tag}</li>
             ))}
           </ul>
           <Link to={project.link} aria-labelledby={`${linkLabelId} ${titleId}`} className="action-primary inline-flex min-h-11 items-center rounded-button px-4 text-sm font-semibold underline-offset-4 after:absolute after:inset-0 after:rounded-card group-hover:underline focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-[3px] focus-visible:after:outline-primary">

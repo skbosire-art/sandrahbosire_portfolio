@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] Add Arizona Science Center with exact copy, five image slots, listing filter and section navigation. Verify desktop and phone presentation.
+
 - [x] Give Brownie clickable recommendations and verified knowledge of every portfolio project.
 
 - [x] Add and verify section navigation on shared-layout case studies without publishing or changing content.

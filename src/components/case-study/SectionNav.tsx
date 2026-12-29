@@ -7,7 +7,7 @@ export const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-
 
 type Item = { id: string; title: string; heading: HTMLElement };
 
-const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>; title: string }) => {
+const SectionNav = ({ articleRef, title, touchTargets = false }: { articleRef: RefObject<HTMLElement>; title: string; touchTargets?: boolean }) => {
   const [items, setItems] = useState<Item[]>([]);
   const [activeId, setActiveId] = useState("case-study-title");
   const [visible, setVisible] = useState(false);
@@ -122,7 +122,7 @@ const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>;
         aria-current={activeId === item.id ? "location" : undefined}
         className={cn(
           "text-sm underline-offset-4 hover:underline motion-safe:transition-colors focus-visible:outline-offset-[-3px]",
-          mobile ? "block min-h-11 px-5 py-3" : "group/item flex min-h-8 items-center gap-3 rounded-sm px-2 py-1.5",
+          mobile ? "block min-h-11 px-5 py-3" : `group/item flex ${touchTargets ? "min-h-11" : "min-h-8"} items-center gap-3 rounded-sm px-2 py-1.5`,
           activeId === item.id ? "font-bold text-foreground" : "text-muted-foreground hover:text-foreground",
         )}
       >

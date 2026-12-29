@@ -1,11 +1,13 @@
 import { designThroughDecades } from "@/content/case-studies/designThroughDecades";
 import { lasercraft } from "@/content/case-studies/lasercraft";
 import { sportx } from "@/content/case-studies/sportx";
+import { arizonaScienceCenter } from "@/content/case-studies/arizonaScienceCenter";
 
 export const SITE_NAME = "Sandrah Bosire";
 export const DEFAULT_DESCRIPTION = "Portfolio showcasing UX design and research work, with case studies and contact information";
 
 const caseStudies: Record<string, { title: string; description: string }> = {
+  "/case-studies/arizona-science-center": { title: arizonaScienceCenter.title, description: arizonaScienceCenter.description },
   "/case-studies/design-through-decades": { title: designThroughDecades.title, description: designThroughDecades.description },
   "/case-studies/lasercraft": { title: lasercraft.title, description: lasercraft.description },
   "/case-studies/shambatech": { title: "ShambaTech", description: "How might we utilize IoT and cloud services to instill confidence in farmers when monitoring their crops?" },
