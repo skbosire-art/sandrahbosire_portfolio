@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent, type RefObject } from "react";
+import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -120,38 +121,73 @@ const SectionNav = ({ articleRef, title }: { articleRef: RefObject<HTMLElement>;
         onClick={(event) => jump(event, item)}
         aria-current={activeId === item.id ? "location" : undefined}
         className={cn(
-          "block text-sm underline-offset-4 hover:underline motion-safe:transition-colors focus-visible:outline-offset-[-3px]",
-          mobile ? "min-h-11 px-5 py-3" : "flex min-h-11 items-center py-2 pl-4 pr-1",
+          "text-sm underline-offset-4 hover:underline motion-safe:transition-colors focus-visible:outline-offset-[-3px]",
+          mobile ? "block min-h-11 px-5 py-3" : "group/item flex min-h-8 items-center gap-3 rounded-sm px-2 py-1.5",
           activeId === item.id ? "font-bold text-foreground" : "text-muted-foreground hover:text-foreground",
         )}
       >
-        {activeId === item.id && <span aria-hidden="true" className={cn("absolute inset-y-2 w-0.5 bg-cream", mobile ? "left-0" : "-left-px")} />}
-        {item.title}
+        {mobile ? (
+          <>
+            {activeId === item.id && <span aria-hidden="true" className="absolute inset-y-2 left-0 w-0.5 bg-primary" />}
+            {item.title}
+          </>
+        ) : (
+          <>
+            <span
+              aria-hidden="true"
+              className={cn(
+                "h-0.5 shrink-0 rounded-full motion-safe:transition-all motion-safe:duration-200",
+                activeId === item.id
+                  ? "w-6 bg-primary"
+                  : "w-3 bg-cream/30 group-hover/item:w-4 group-hover/item:bg-cream/70",
+              )}
+            />
+            <span
+              className={cn(
+                "min-w-0 leading-snug motion-safe:transition-opacity motion-safe:duration-200",
+                activeId === item.id
+                  ? "truncate opacity-100 group-hover/rail:whitespace-normal group-focus-within/rail:whitespace-normal"
+                  : "truncate opacity-0 group-hover/rail:whitespace-normal group-hover/rail:opacity-100 group-focus-within/rail:whitespace-normal group-focus-within/rail:opacity-100",
+              )}
+            >
+              {item.title}
+            </span>
+          </>
+        )}
       </a>
     </li>
   ));
 
   return (
     <>
-      <div className="absolute inset-y-0 left-[max(1rem,calc(50%-28rem-11rem))] hidden w-44 pt-16 xl:block">
-        <nav aria-label="On this page" className="sticky top-[calc(var(--header-h)+16px)] max-h-[calc(100dvh-var(--header-h)-32px)] overflow-y-auto p-1">
-          <ul className="border-l border-cream/[0.12]">{links(false)}</ul>
+      <div className="pointer-events-none absolute inset-y-0 left-[max(1rem,calc(50%-28rem-14rem))] z-30 hidden pt-16 xl:block">
+        <nav
+          aria-label="On this page"
+          className="group/rail pointer-events-auto sticky top-[calc(var(--header-h)+20px)] max-h-[calc(100dvh-var(--header-h)-40px)] w-44 overflow-y-auto rounded-card border border-transparent bg-transparent p-2 motion-safe:transition-[width,background-color,border-color,box-shadow] motion-safe:duration-200 hover:w-56 hover:border-cream/[0.14] hover:bg-surface/95 hover:shadow-lg hover:backdrop-blur-sm focus-within:w-56 focus-within:border-cream/[0.14] focus-within:bg-surface/95 focus-within:shadow-lg focus-within:backdrop-blur-sm"
+        >
+          <ul className="space-y-0.5">{links(false)}</ul>
         </nav>
       </div>
       {visible && (
-        <nav ref={mobileRef} aria-label="On this page" className="fixed inset-x-0 top-[var(--header-h)] z-40 bg-surface xl:hidden">
+        <nav ref={mobileRef} aria-label="On this page" className="fixed inset-x-0 top-[var(--header-h)] z-40 border-b border-cream/[0.12] bg-surface xl:hidden">
           <Button
             ref={buttonRef}
             variant="ghost"
             aria-expanded={open}
             aria-controls="case-study-section-list"
             onClick={() => setOpen((value) => !value)}
-            className="h-[var(--section-nav-h)] w-full justify-start px-4 text-left focus-visible:outline-offset-[-4px]"
+            className="h-[var(--section-nav-h)] w-full justify-between gap-3 rounded-none border-0 px-5 text-left focus-visible:outline-offset-[-4px] sm:px-6"
           >
-            <span className="shrink-0 text-sm font-normal text-muted-foreground">On this page</span>
-            <span className="min-w-0 flex-1 truncate font-bold text-foreground">{items.find((item) => item.id === activeId)?.title ?? title}</span>
+            <span className="flex min-w-0 items-center gap-2.5">
+              <span className="shrink-0 text-sm font-normal text-muted-foreground">On this page</span>
+              <span className="min-w-0 truncate text-sm font-bold text-foreground">{items.find((item) => item.id === activeId)?.title ?? title}</span>
+            </span>
+            <ChevronDown
+              aria-hidden="true"
+              className={cn("size-4 shrink-0 text-muted-foreground motion-safe:transition-transform motion-safe:duration-200", open && "rotate-180")}
+            />
           </Button>
-          <ul id="case-study-section-list" hidden={!open} className="absolute inset-x-0 top-full max-h-[calc(100dvh-var(--header-h)-var(--section-nav-h))] overflow-y-auto border-b bg-surface py-2">
+          <ul id="case-study-section-list" hidden={!open} className="absolute inset-x-0 top-full max-h-[calc(100dvh-var(--header-h)-var(--section-nav-h))] overflow-y-auto border-b border-cream/[0.12] bg-surface py-2 shadow-lg">
             {links(true)}
           </ul>
         </nav>

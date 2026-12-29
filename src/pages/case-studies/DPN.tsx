@@ -1,17 +1,21 @@
+import { useRef } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SectionNav, { sectionId } from "@/components/case-study/SectionNav";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 const DPN = () => {
+  const articleRef = useRef<HTMLElement>(null);
   return (
     <div className="min-h-screen">
       <Navigation />
 
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <article className="section-space px-5 sm:px-6">
-          <div className="container mx-auto max-w-4xl">
+        <article ref={articleRef} className="section-space relative px-5 sm:px-6">
+          <SectionNav articleRef={articleRef} title="Development Process Navigator" />
+          <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
             <Button asChild variant="ghost" className="mb-8">
               <Link to="/case-studies">
                 Back to Case Studies
@@ -19,14 +23,16 @@ const DPN = () => {
             </Button>
 
             <header className="mb-16">
+              <div data-case-study-intro>
               <div className="mb-5 flex flex-wrap items-baseline gap-4">
-                <h1 className="break-words">Development Process <em className="headline-accent">Navigator</em></h1>
+                <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor break-words">Development Process <em className="headline-accent">Navigator</em></h1>
                 <span className="type-label shrink-0 text-muted-foreground">2026, ongoing</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">UX Design</Badge>
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">EdTech</Badge>
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Product Spec</Badge>
+              </div>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 How might we help business students see a development process, not just read about it, so they can practice it in class?
@@ -37,8 +43,8 @@ const DPN = () => {
               <span className="text-muted-foreground">Add hero image: Development Process Navigator</span>
             </div>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Executive Summary</h4>
+            <section id={sectionId("Executive Summary")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Executive Summary</h2>
               <div className="grid md:grid-cols-3 gap-6">
                 {[
                   { label: "Role", text: "UX and requirements lead on the ASU Cloud Innovation Center team. I designed the interface, wrote the requirements and UI/UX spec, and wrote the instructor guide for handoff." },
@@ -56,8 +62,8 @@ const DPN = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Discovery &amp; Research</h4>
+            <section id={sectionId("Discovery & Research")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Discovery &amp; Research</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 W. P. Carey wanted students to understand a development process by working with it. Slides and text describe the stages. They do not let a student try to order them or place the work that belongs in each one.
               </p>
@@ -71,8 +77,8 @@ const DPN = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Iterative Design &amp; Architecture</h4>
+            <section id={sectionId("Iterative Design & Architecture")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Iterative Design &amp; Architecture</h2>
               <div className="space-y-4 mb-8">
                 {[
                   { title: "Two activities, one flow", line1: "The card sorting day gave us two activities. Students order the stages of a development process, then match items to the stages they belong to.", line2: "Each activity builds on the one before it." },
@@ -96,8 +102,8 @@ const DPN = () => {
               </p>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h4>
+            <section id={sectionId("Final Solution & Prototypes")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h2>
               <p className="text-muted-foreground leading-relaxed mb-8">
                 The Development Process Navigator is a browser-based drag-and-drop tool. In the first activity a student puts the stages of a development process in order. In the second, they match items to the stages they belong to. Lecturers run it in class with the instructor guide.
               </p>
@@ -121,8 +127,8 @@ const DPN = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Reflections &amp; Outcomes</h4>
+            <section id={sectionId("Reflections & Outcomes")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Reflections &amp; Outcomes</h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                 Lecturers and students used the tool live in a real class, and the client and instructors gave positive feedback. I have no measured learning results. The evidence so far is what we saw in the room.
               </p>

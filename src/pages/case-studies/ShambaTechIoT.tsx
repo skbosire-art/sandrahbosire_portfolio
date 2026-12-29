@@ -1,5 +1,7 @@
+import { useRef } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SectionNav, { sectionId } from "@/components/case-study/SectionNav";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
@@ -25,12 +27,14 @@ const next = [
 ];
 
 const ShambaTechIoT = () => {
+  const articleRef = useRef<HTMLElement>(null);
   return (
     <div className="min-h-screen">
       <Navigation />
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <article className="section-space px-5 sm:px-6">
-          <div className="container mx-auto max-w-4xl">
+        <article ref={articleRef} className="section-space relative px-5 sm:px-6">
+          <SectionNav articleRef={articleRef} title="ShambaTech" />
+          <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
             <Button asChild variant="ghost" className="mb-8">
               <Link to="/case-studies">
                 Back to Case Studies
@@ -38,14 +42,16 @@ const ShambaTechIoT = () => {
             </Button>
 
             <header className="mb-16">
+              <div data-case-study-intro>
               <div className="mb-5 flex flex-wrap items-baseline gap-4">
-                <h1>Shamba<em className="headline-accent">Tech</em></h1>
+                <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor">Shamba<em className="headline-accent">Tech</em></h1>
                 <span className="type-label text-muted-foreground">2022 to 2023</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">IoT</Badge>
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">AgriTech</Badge>
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">System Design</Badge>
+              </div>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 How might we use low-cost IoT hardware and cloud services to give people reliable, remote control over scarce resources, first water in the home, then crops on the farm?
@@ -56,8 +62,8 @@ const ShambaTechIoT = () => {
               <span className="text-muted-foreground">Add hero photo of the hardware setup</span>
             </div>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Executive Summary</h4>
+            <section id={sectionId("Executive Summary")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Executive Summary</h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {summary.map((s, i) => (
                   <div key={s.title} className="text-center">
@@ -71,8 +77,8 @@ const ShambaTechIoT = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
+            <section id={sectionId("Tools Used")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Tools Used</h2>
               <div className="flex flex-wrap gap-6">
                 <div className="flex items-start gap-3">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -83,7 +89,7 @@ const ShambaTechIoT = () => {
                 </div>
                 <div className="flex items-start gap-3">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M8 3v2.5M12 3v2.5M16 3v2.5M8 18.5V21M12 18.5V21M16 18.5V21M3 8h2.5M3 12h2.5M3 16h2.5M18.5 8H21M18.5 12H21M18.5 16H21" stroke="#00599C" stroke-width="1.5" strokeLinecap="round"/>
+                    <path d="M8 3v2.5M12 3v2.5M16 3v2.5M8 18.5V21M12 18.5V21M16 18.5V21M3 8h2.5M3 12h2.5M3 16h2.5M18.5 8H21M18.5 12H21M18.5 16H21" stroke="#00599C" strokeWidth="1.5" strokeLinecap="round"/>
                     <rect x="5.5" y="5.5" width="13" height="13" rx="2.5" fill="#00599C"/>
                     <rect x="9" y="9" width="6" height="6" rx="1" fill="#7FC4F0"/>
                   </svg>
@@ -108,7 +114,7 @@ const ShambaTechIoT = () => {
                 <div className="flex items-start gap-3">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect width="24" height="24" rx="4" fill="#0064A4"/>
-                    <path d="M6 16v-5M10.5 16V7M15 16v-6M19.5 16V9" stroke="#FFFFFF" stroke-width="2" strokeLinecap="round"/>
+                    <path d="M6 16v-5M10.5 16V7M15 16v-6M19.5 16V9" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round"/>
                   </svg>
                   <span className="font-medium">ThingSpeak</span>
                 </div>
@@ -131,8 +137,8 @@ const ShambaTechIoT = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Discovery & Research</h4>
+            <section id={sectionId("Discovery & Research")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Discovery & Research</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 This project started small and grew. Each version taught me what the next one needed to be.
               </p>
@@ -159,8 +165,8 @@ const ShambaTechIoT = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Iterative Design & Architecture</h4>
+            <section id={sectionId("Iterative Design & Architecture")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Iterative Design & Architecture</h2>
               <div className="space-y-4 mb-8">
                 {decisions.map((d, i) => (
                   <div key={d.title} className="flex items-start gap-4">
@@ -181,8 +187,8 @@ const ShambaTechIoT = () => {
               </ul>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Final Solution & Prototypes</h4>
+            <section id={sectionId("Final Solution & Prototypes")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Final Solution & Prototypes</h2>
               <p className="text-muted-foreground leading-relaxed mb-8">
                 Version 2 delivered a working remote monitoring system. The NodeMCU collected temperature, humidity, and soil moisture readings, ThingSpeak stored and visualized them, and a web page and the Blynk app let users view live data and start sensors.
               </p>
@@ -195,8 +201,8 @@ const ShambaTechIoT = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Reflections & Outcomes</h4>
+            <section id={sectionId("Reflections & Outcomes")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Reflections & Outcomes</h2>
               <div className="mb-8 space-y-4">
                 <p className="text-muted-foreground leading-relaxed">The prototype was sold to KALRO so it could be tested with real farmers.</p>
                 <p className="text-muted-foreground leading-relaxed">I was not involved after the sale, so I never received feedback from the field. I cannot claim results I did not see.</p>

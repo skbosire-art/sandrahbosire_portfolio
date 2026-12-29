@@ -1,16 +1,20 @@
+import { useRef } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SectionNav, { sectionId } from "@/components/case-study/SectionNav";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Monitor, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 const DeJure = () => {
+  const articleRef = useRef<HTMLElement>(null);
   return <div className="min-h-screen">
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-      <article className="section-space px-5 sm:px-6">
-        <div className="container mx-auto max-w-4xl">
+      <article ref={articleRef} className="section-space relative px-5 sm:px-6">
+        <SectionNav articleRef={articleRef} title="De Jure Website" />
+        <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
           <Button asChild variant="ghost" className="mb-8">
             <Link to="/case-studies">
               Back to Case Studies
@@ -19,14 +23,16 @@ const DeJure = () => {
 
           {/* Header */}
           <header className="mb-16">
+            <div data-case-study-intro>
             <div className="mb-5 flex flex-wrap items-baseline gap-4">
-              <h1>De Jure <em className="headline-accent">Website</em></h1>
+              <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor">De Jure <em className="headline-accent">Website</em></h1>
               <span className="type-label text-muted-foreground">2023</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Web Design</Badge>
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Information Architecture</Badge>
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Stakeholder Research</Badge>
+            </div>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
               How might we develop a dedicated website for De Jure that establishes an independent online presence from the World Bank's main page to effectively communicate the organization's mission and achievements?
@@ -39,8 +45,8 @@ const DeJure = () => {
           </div>
 
           {/* Project Overview */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Project Overview</h4>
+          <section id={sectionId("Project Overview")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Project Overview</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               During my internship at the World Bank, I was given the responsibility of designing and creating prototypes for the De Jure department's independent website. The goal was to develop a separate website that would enable easy accessibility and discovery of the department's information online.
             </p>
@@ -53,8 +59,8 @@ const DeJure = () => {
           </section>
 
           {/* Tools Used */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
+          <section id={sectionId("Tools Used")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Tools Used</h2>
             <div className="flex flex-wrap gap-6">
               <div className="flex items-start gap-3">
                 <svg width="24" height="24" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -87,16 +93,16 @@ const DeJure = () => {
           </section>
 
           {/* Problem Statement */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Problem Statement</h4>
+          <section id={sectionId("Problem Statement")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Problem Statement</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
               The existing De Jure content on the World Bank and DIME pages were not easily accessible and majority of the content was generic, outdated and unhelpful.
             </p>
           </section>
 
           {/* Objectives */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
+          <section id={sectionId("Objectives")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Objectives</h2>
             <p className="text-muted-foreground mb-8">
               To build a centralized presence for people with a targeted interest in justice reform to directly access the most relevant material. Create a web presence that will amplify De Jure's web presence in the following 3 ways:
             </p>
@@ -126,8 +132,8 @@ const DeJure = () => {
           </section>
 
           {/* Research Methods */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
+          <section id={sectionId("Research Methods")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Research Methods</h2>
             <div className="grid md:grid-cols-2 gap-6 mb-8 text-lg">
               <div className="flex items-start gap-4">
                 <div className="study-marker size-12">
@@ -154,8 +160,8 @@ const DeJure = () => {
           </section>
 
           {/* Solution */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Solution</h4>
+          <section id={sectionId("Solution")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Solution</h2>
             <p className="text-muted-foreground leading-relaxed mb-8">
               The proposed solution for De Jure is to create a dedicated web page. This page would consist of 5-6 content areas, each contributing to the achievement of key objectives:
             </p>

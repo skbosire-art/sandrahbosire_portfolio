@@ -1,18 +1,22 @@
+import { useRef } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SectionNav, { sectionId } from "@/components/case-study/SectionNav";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Monitor, Users, Eye, LayoutGrid, UserCircle, ClipboardList } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const EMasomo = () => {
+  const articleRef = useRef<HTMLElement>(null);
   return (
     <div className="min-h-screen">
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-      <article className="section-space px-5 sm:px-6">
-        <div className="container mx-auto max-w-4xl">
+      <article ref={articleRef} className="section-space relative px-5 sm:px-6">
+        <SectionNav articleRef={articleRef} title="E-Masomo" />
+        <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
           <Button asChild variant="ghost" className="mb-8">
             <Link to="/case-studies">
               Back to Case Studies
@@ -21,14 +25,16 @@ const EMasomo = () => {
 
           {/* Header */}
           <header className="mb-16">
+            <div data-case-study-intro>
             <div className="mb-5 flex flex-wrap items-baseline gap-4">
-              <h1>E-<em className="headline-accent">Masomo</em></h1>
+              <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor">E-<em className="headline-accent">Masomo</em></h1>
               <span className="type-label text-muted-foreground">2022</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">EdTech</Badge>
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">User Research</Badge>
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Interactive Design</Badge>
+            </div>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
               How might we address the issues concerning engagement of lecturers and instructors in the virtual classroom environment in order to enhance the interactive nature of online learning to mitigate the impact of the COVID-19 pandemic on students' educational experiences?
@@ -45,16 +51,16 @@ const EMasomo = () => {
           </div>
 
           {/* Project Overview */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Project Description</h4>
+          <section id={sectionId("Project Description")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Project Description</h2>
             <p className="text-muted-foreground leading-relaxed">
               Amidst the disruptions caused by the COVID-19 pandemic, traditional in-person learning has given way to online education. While certain institutions smoothly embraced this shift, others encountered obstacles during the adaptation process. In response to these challenges, my friends and I initiated a personal project to design an innovative, interactive learning platform tailored to meet the diverse needs of both graduate and undergraduate students. I acted as the project lead throughout the entire process.
             </p>
           </section>
 
           {/* Tools Used */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
+          <section id={sectionId("Tools Used")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Tools Used</h2>
             <div className="flex flex-wrap gap-6">
               <div className="flex items-start gap-3">
                 <svg width="24" height="24" viewBox="0 0 38 57" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -87,16 +93,16 @@ const EMasomo = () => {
           </section>
 
           {/* Problem Statement */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Problem Statement</h4>
+          <section id={sectionId("Problem Statement")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Problem Statement</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
               The shift from traditional face-to-face learning to online education due to the COVID-19 pandemic has presented challenges for students and institutions alike. While some seamlessly transitioned to virtual platforms, others faced difficulties, leading to a widespread declaration of academic years being conducted purely online. As students strive to adapt, they grapple with creating conducive learning environments amidst household responsibilities, time-zone disparities, and the need for self-motivation. Moreover, the increase of students refraining from turning on their cameras during online classes to conserve bandwidth has resulted in reduced interactive learning. Consequently, there is a pressing need to address how to enhance interactivity in virtual classrooms that mirrors the physical experience as well as assess the engagement of lecturers and instructors in this online learning landscape.
             </p>
           </section>
 
           {/* Objectives */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
+          <section id={sectionId("Objectives")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Objectives</h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="study-marker mx-auto mb-4 size-12">
@@ -123,15 +129,15 @@ const EMasomo = () => {
           </section>
 
           {/* Research Methods */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
+          <section id={sectionId("Research Methods")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Research Methods</h2>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="flex items-start gap-4">
                 <div className="study-marker size-12">
                   <Monitor className="size-6" />
                 </div>
                 <div>
-                  <h2 className="font-semibold text-xl">Desktop Research</h2>
+                  <h3 className="font-semibold text-xl">Desktop Research</h3>
                   <p className="text-sm text-muted-foreground">Online learning landscape analysis</p>
                 </div>
               </div>
@@ -140,7 +146,7 @@ const EMasomo = () => {
                   <Users className="size-6" />
                 </div>
                 <div>
-                  <h2 className="font-semibold text-xl">Interviews</h2>
+                  <h3 className="font-semibold text-xl">Interviews</h3>
                   <p className="text-sm text-muted-foreground">Direct user engagement</p>
                 </div>
               </div>
@@ -149,7 +155,7 @@ const EMasomo = () => {
                   <Eye className="size-6" />
                 </div>
                 <div>
-                  <h2 className="font-semibold text-xl">Observation</h2>
+                  <h3 className="font-semibold text-xl">Observation</h3>
                   <p className="text-sm text-muted-foreground">User behavior study</p>
                 </div>
               </div>
@@ -158,7 +164,7 @@ const EMasomo = () => {
                   <LayoutGrid className="size-6" />
                 </div>
                 <div>
-                  <h2 className="font-semibold text-xl">Affinity Mapping</h2>
+                  <h3 className="font-semibold text-xl">Affinity Mapping</h3>
                   <p className="text-sm text-muted-foreground">Data synthesis & patterns</p>
                 </div>
               </div>
@@ -167,7 +173,7 @@ const EMasomo = () => {
                   <UserCircle className="size-6" />
                 </div>
                 <div>
-                  <h2 className="font-semibold text-xl">Persona</h2>
+                  <h3 className="font-semibold text-xl">Persona</h3>
                   <p className="text-sm text-muted-foreground">User archetype creation</p>
                 </div>
               </div>
@@ -176,7 +182,7 @@ const EMasomo = () => {
                   <ClipboardList className="size-6" />
                 </div>
                 <div>
-                  <h2 className="font-semibold text-xl">Surveys</h2>
+                  <h3 className="font-semibold text-xl">Surveys</h3>
                   <p className="text-sm text-muted-foreground">Quantitative data collection</p>
                 </div>
               </div>
@@ -184,8 +190,8 @@ const EMasomo = () => {
           </section>
 
           {/* Findings from Research */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Findings from Research</h4>
+          <section id={sectionId("Findings from Research")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Findings from Research</h2>
             <div className="space-y-4">
               <div className="flex items-start gap-4">
                 <div className="study-marker size-8">1</div>
@@ -233,8 +239,8 @@ const EMasomo = () => {
           </section>
 
           {/* Solution */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Proposed Solution</h4>
+          <section id={sectionId("Proposed Solution")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Proposed Solution</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               The proposed solution was to design an online learning platform named E-Masomo that would cater to the specific needs of undergraduate and graduate students. Recognizing that both groups have similar yet distinct requirements, the platform would offer separate logins for each category. Furthermore, the design of E-Masomo would incorporate the features that were recommended based on user research.
             </p>
@@ -247,8 +253,8 @@ const EMasomo = () => {
           </section>
 
           {/* Learnings */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Learnings</h4>
+          <section id={sectionId("Learnings")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Learnings</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Online learning has provided a great deal of flexibility for learners and instructors. However, many of us have been missing out on the interactions and engagement that a physical classroom offers. Despite efforts like turning on cameras and engaging in games, it simply isn't the same as being able to experience someone's gestures and expressions in person. With the advent of COVID, online learning has undergone a lot of adaptation, and there are still many nuances to be explored in order to improve virtual interaction.
             </p>

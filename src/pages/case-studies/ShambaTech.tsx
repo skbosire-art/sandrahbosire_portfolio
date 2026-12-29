@@ -1,18 +1,22 @@
+import { useRef } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SectionNav, { sectionId } from "@/components/case-study/SectionNav";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Monitor, Users, Eye, LayoutGrid, Target, Cpu, Layers, Lightbulb, TrendingUp } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const ShambaTech = () => {
+  const articleRef = useRef<HTMLElement>(null);
   return (
     <div className="min-h-screen">
       <Navigation />
       
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-      <article className="section-space px-5 sm:px-6">
-        <div className="container mx-auto max-w-4xl">
+      <article ref={articleRef} className="section-space relative px-5 sm:px-6">
+        <SectionNav articleRef={articleRef} title="ShambaTech" />
+        <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
           <Button asChild variant="ghost" className="mb-8">
             <Link to="/case-studies">
               Back to Case Studies
@@ -21,14 +25,16 @@ const ShambaTech = () => {
 
           {/* Header */}
           <header className="mb-16">
+            <div data-case-study-intro>
             <div className="mb-5 flex flex-wrap items-baseline gap-4">
-              <h1>Shamba<em className="headline-accent">Tech</em></h1>
+              <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor">Shamba<em className="headline-accent">Tech</em></h1>
               <span className="type-label text-muted-foreground">2023</span>
             </div>
             <div className="flex flex-wrap gap-2 mb-8">
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">IoT</Badge>
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">AgriTech</Badge>
               <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">System Design</Badge>
+            </div>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
               How might we leverage IoT technology and cloud services to help Kenyan farmers implement precision farming practices and remotely monitor their crops for optimal productivity?
@@ -45,16 +51,16 @@ const ShambaTech = () => {
           </div>
 
           {/* Project Description */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Project Description</h4>
+          <section id={sectionId("Project Description")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Project Description</h2>
             <p className="text-muted-foreground leading-relaxed">
               During my senior year of undergraduate studies, I designed a system for remotely monitoring crop farming utilizing Internet of Things (IoT) technology and cloud services. This innovation aims to assist farmers in implementing precision farming practices.
             </p>
           </section>
 
           {/* Tools Used */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Tools Used</h4>
+          <section id={sectionId("Tools Used")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Tools Used</h2>
             <div className="flex flex-wrap gap-6">
               <div className="flex items-start gap-3">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -90,8 +96,8 @@ const ShambaTech = () => {
           </section>
 
           {/* Problem Statement */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Problem Statement</h4>
+          <section id={sectionId("Problem Statement")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Problem Statement</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               The current state of large-scale farming in many areas in Kenya is characterized by outdated and unreliable methods, leading to significant challenges for farmers who lack essential knowledge. Predictive models often fail, resulting in substantial financial losses for the farmer. Crucial factors like soil moisture, air quality, and precise irrigation are not systematically addressed, with many farmers relying on intuition rather than adopting precision farming techniques.
             </p>
@@ -101,8 +107,8 @@ const ShambaTech = () => {
           </section>
 
           {/* Objectives */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Objectives</h4>
+          <section id={sectionId("Objectives")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Objectives</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="study-marker mx-auto mb-4 size-12">
@@ -143,8 +149,8 @@ const ShambaTech = () => {
           </section>
 
           {/* Research Methods */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Research Methods</h4>
+          <section id={sectionId("Research Methods")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Research Methods</h2>
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <div className="flex items-start gap-4">
                 <div className="study-marker size-12">
@@ -189,8 +195,8 @@ const ShambaTech = () => {
           </section>
 
           {/* Solution */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Proposed Solution</h4>
+          <section id={sectionId("Proposed Solution")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Proposed Solution</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               The proposed solution suggests having two stations for the farmer's convenience:
             </p>
@@ -213,8 +219,8 @@ const ShambaTech = () => {
           </section>
 
           {/* Design Methods */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Design Methods</h4>
+          <section id={sectionId("Design Methods")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Design Methods</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               The proposed solution led to a comprehensive requirements analysis for the system, followed by the creation of system design elements such as use case models, flow of events, sequence flow models, and more. These steps were taken to provide clear guidance for the systematic development of the system. Iteration is key during this process.
             </p>
@@ -230,8 +236,8 @@ const ShambaTech = () => {
           </section>
 
           {/* Outcomes */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Outcomes</h4>
+          <section id={sectionId("Outcomes")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Outcomes</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               The project implemented a comprehensive remote monitoring system utilizing ESP8266 Wi-Fi Module that uses NodeMCU as the central controller, seamlessly interfacing with various sensors including the DHT11 for temperature and humidity and a soil moisture sensor.
             </p>
@@ -261,16 +267,16 @@ const ShambaTech = () => {
           </section>
 
           {/* Learnings */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Learnings</h4>
+          <section id={sectionId("Learnings")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Learnings</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
               The project successfully developed a remote plant monitoring system using the NodeMCU IoT platform, integrating various sensors, data transmission to ThingSpeak, and a dedicated web page for real-time monitoring of temperature, humidity, and soil moisture levels. The NodeMCU proved to be a reliable and cost-effective solution for data processing and communication. The project demonstrated effective remote plant monitoring, emphasizing informed decision-making in plant care through secure cloud-based data storage and user-friendly data visualization.
             </p>
           </section>
 
           {/* Recommendations */}
-          <section className="mb-16">
-            <h4 className="text-3xl font-semibold mb-6">Recommendations</h4>
+          <section id={sectionId("Recommendations")} className="section-anchor mb-16">
+            <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Recommendations</h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Looking forward, it would be beneficial incorporating machine learning or AI techniques for enhanced capabilities and intelligent plant care:
             </p>

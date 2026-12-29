@@ -1,18 +1,22 @@
+import { useRef } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SectionNav, { sectionId } from "@/components/case-study/SectionNav";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { petroglyph } from "@/content/case-studies/petroglyph";
 
 const CDAPetroglyph = () => {
+  const articleRef = useRef<HTMLElement>(null);
   return (
     <div className="min-h-screen">
       <Navigation />
 
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <article className="section-space px-5 sm:px-6">
-          <div className="container mx-auto max-w-4xl">
+        <article ref={articleRef} className="section-space relative px-5 sm:px-6">
+          <SectionNav articleRef={articleRef} title="Petroglyph Analyzer" />
+          <div className="container mx-auto max-w-4xl max-xl:[&_:is(a,button,video)]:scroll-mt-[var(--section-nav-h)]">
             <Button asChild variant="ghost" className="mb-8">
               <Link to="/case-studies">
                 Back to Case Studies
@@ -20,14 +24,16 @@ const CDAPetroglyph = () => {
             </Button>
 
             <header className="mb-16">
+              <div data-case-study-intro>
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
-                <h1 className="break-words">Petroglyph <em className="headline-accent">Analyzer</em></h1>
+                <h1 id="case-study-title" data-section-nav tabIndex={-1} className="section-anchor break-words">Petroglyph <em className="headline-accent">Analyzer</em></h1>
                 <span className="type-label text-muted-foreground shrink-0">{petroglyph.timeline}</span>
               </div>
               <div className="flex flex-wrap gap-2 mb-8">
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">UX Design</Badge>
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">AI Product</Badge>
                 <Badge variant="outline" className="border-0 pl-0 text-muted-foreground">Research Tool</Badge>
+              </div>
               </div>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 How might we help archaeologists review hundreds of petroglyph panels with AI, without the interface ever telling them what a carving means?
@@ -38,8 +44,8 @@ const CDAPetroglyph = () => {
               <span className="text-muted-foreground">Add hero image: Petroglyph Analyzer review screen</span>
             </div>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Executive Summary</h4>
+            <section id={sectionId("Executive Summary")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Executive Summary</h2>
               <div className="grid md:grid-cols-3 gap-6">
                 {[
                   { label: "Role", text: `${petroglyph.role} on the ASU AI Cloud Innovation Center team, powered by AWS. I started on the design work, then took over as lead around the midpoint when the original lead designer moved to other work. I worked remotely, 10 hours apart from the team.` },
@@ -57,8 +63,8 @@ const CDAPetroglyph = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Discovery &amp; Research</h4>
+            <section id={sectionId("Discovery & Research")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Discovery &amp; Research</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 The Center for Digital Antiquity documents thousands of petroglyphs. Coding one panel by hand took about 30 minutes, and the results varied between field teams because the coding schema is complex. Photos came in faster than anyone could process them.
               </p>
@@ -75,8 +81,8 @@ const CDAPetroglyph = () => {
               </p>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Iterative Design &amp; Architecture</h4>
+            <section id={sectionId("Iterative Design & Architecture")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Iterative Design &amp; Architecture</h2>
               <div className="space-y-4 mb-8">
                 {[
                   { title: "From one panel to batch", lines: ["The first version took one panel at a time. Researchers told me they usually work with many images and that uploading one by one would be tedious.", "I redesigned it around batch upload. The final tool handles batches of 75 to 300 panels."] },
@@ -103,8 +109,8 @@ const CDAPetroglyph = () => {
               </div>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h4>
+            <section id={sectionId("Final Solution & Prototypes")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Final Solution &amp; Prototypes</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 The Petroglyph Analyzer lets a researcher upload a batch of panel images, review what the model found, correct it, and flag anything that needs retraining. My work was the experience around the models: the upload flow, the review and edit screens, and the wording that keeps the output descriptive.
               </p>
@@ -132,8 +138,8 @@ const CDAPetroglyph = () => {
               <p className="text-xs text-muted-foreground mt-2">Links pending</p>
             </section>
 
-            <section className="mb-16">
-              <h4 className="text-3xl font-semibold mb-6">Reflections &amp; Outcomes</h4>
+            <section id={sectionId("Reflections & Outcomes")} className="section-anchor mb-16">
+              <h2 data-section-nav tabIndex={-1} className="section-anchor text-3xl font-semibold mb-6">Reflections &amp; Outcomes</h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                 Per the ASU blog, the team reports review time per panel dropping from about 30 minutes to about 5. It also reports about $530 a month saved on idle GPU cost and about 50% lower classification cost with batch inference. Those figures come from the team's engineering, not from a study of my design.
               </p>
